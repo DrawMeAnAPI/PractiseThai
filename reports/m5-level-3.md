@@ -4,7 +4,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 
 | Word | Paiboon | Thai | English | Source |
 |---|---|---|---|---|
-| dtɔɔn-cháao | pǒm ɔ̀ɔk-gam-lang-gaai dtɔɔn-cháao kráp | ผมออกกำลังกายตอนเช้าครับ | I exercise in the morning. | original |
+| dtɔɔn-cháao | dtɔɔn-cháao kǎo bpai dtà-làat | ตอนเช้าเขาไปตลาด | She goes to the market in the morning. | original |
 | dtɔɔn-cháao | dtɔɔn-cháao pǒm dʉ̀ʉm gaa-fɛɛ | ตอนเช้าผมดื่มกาแฟ | In the morning I drink coffee. | original |
 | dtɔɔn-cháao | kǎo chɔ̂ɔp dəən-lên dtɔɔn-cháao | เขาชอบเดินเล่นตอนเช้า | She likes going for a stroll in the morning. | original |
 | dtɔɔn-sǎai | dtɔɔn-sǎai pǒm bpai dtà-làat | ตอนสายผมไปตลาด | In the late morning I go to the market. | original |
@@ -13,7 +13,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | dtɔɔn-tîang | pûak-rao gin kâao dtɔɔn-tîang | พวกเรากินข้าวตอนเที่ยง | We eat at noon. | original |
 | dtɔɔn-tîang | dtɔɔn-tîang aa-gàat rɔ́ɔn mâak | ตอนเที่ยงอากาศร้อนมาก | It is very hot at noon. | original |
 | dtɔɔn-tîang | pǒm jà jəə pʉ̂an dtɔɔn-tîang | ผมจะเจอเพื่อนตอนเที่ยง | I will meet a friend at noon. | original |
-| dtɔɔn-bàai | pǒm dʉ̀ʉm gaa-fɛɛ dtɔɔn-cháao lɛ́ dtɔɔn-bàai kráp | ผมดื่มกาแฟตอนเช้าและตอนบ่ายครับ | I drink coffee in the morning and in the afternoon. | notes |
+| dtɔɔn-bàai | dtɔɔn-bàai dèk lên nai sǔan | ตอนบ่ายเด็กเล่นในสวน | In the afternoon the children play in the park. | original |
 | dtɔɔn-bàai | dtɔɔn-bàai pǒm rian paa-sǎa tai | ตอนบ่ายผมเรียนภาษาไทย | In the afternoon I study Thai. | original |
 | dtɔɔn-bàai | kǎo ngûang dtɔɔn-bàai | เขาง่วงตอนบ่าย | He gets sleepy in the afternoon. | original |
 | dtɔɔn-yen | dtɔɔn-yen pǒm wîng tîi sǔan | ตอนเย็นผมวิ่งที่สวน | In the evening, before dark, I run in the park. | original |
@@ -24,7 +24,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | dtɔɔn-kâm | kǎo glàp-bâan dtɔɔn-kâm | เขากลับบ้านตอนค่ำ | He goes home in the evening after dark. | original |
 | dtɔɔn-glaang-wan | dtɔɔn-glaang-wan pǒm tam-ngaan | ตอนกลางวันผมทำงาน | I work in the daytime. | original |
 | dtɔɔn-glaang-wan | mɛɛo chɔ̂ɔp nɔɔn dtɔɔn-glaang-wan | แมวชอบนอนตอนกลางวัน | Cats like to sleep in the daytime. | original |
-| dtɔɔn-glaang-wan | dtɔɔn-glaang-wan aa-gàat rɔ́ɔn gəən-bpai | ตอนกลางวันอากาศร้อนเกินไป | It is too hot in the daytime. | original |
+| dtɔɔn-glaang-wan | dtɔɔn-glaang-wan kǎo mâi yùu bâan | ตอนกลางวันเขาไม่อยู่บ้าน | He isn't at home in the daytime. | original |
 | dtɔɔn-glaang-kʉʉn | pá-yaa-baan tam-ngaan dtɔɔn-glaang-kʉʉn | พยาบาลทำงานตอนกลางคืน | The nurse works at night. | original |
 | dtɔɔn-glaang-kʉʉn | dtɔɔn-glaang-kʉʉn aa-gàat nǎao | ตอนกลางคืนอากาศหนาว | It is cold at night. | original |
 | dtɔɔn-glaang-kʉʉn | pǒm mâi dʉ̀ʉm gaa-fɛɛ dtɔɔn-glaang-kʉʉn | ผมไม่ดื่มกาแฟตอนกลางคืน | I don't drink coffee at night. | original |
@@ -37,7 +37,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | moong | pǒm dtʉ̀ʉn jèt moong kráp | ผมตื่นเจ็ดโมงครับ | I wake up at 7 a.m. | original |
 | moong | dtɔɔn-níi sìp moong kráp | ตอนนี้สิบโมงครับ | It's 10 a.m. now. | original |
 | moong | dtɔɔn-níi gìi moong kráp | ตอนนี้กี่โมงครับ | What time is it now? | original |
-| tûm | bpòk-gà-dtì pǒm tam gaan-bâan sɔ̌ɔng tûm kráp | ปกติผมทำการบ้านสองทุ่มครับ | Normally I do my homework at 8 p.m. | original |
+| tûm | pûak-rao gin kâao nʉ̀ng tûm | พวกเรากินข้าวหนึ่งทุ่ม | We eat at 7 p.m. | original |
 | tûm | dtɔɔn-níi nʉ̀ng tûm | ตอนนี้หนึ่งทุ่ม | It is 7 p.m. now. | original |
 | tûm | pǒm nɔɔn sìi tûm | ผมนอนสี่ทุ่ม | I go to bed at 10 p.m. | original |
 | dtii | dtɔɔn-níi dtii sɔ̌ɔng | ตอนนี้ตีสอง | It is 2 a.m. now. | original |
@@ -49,15 +49,15 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | bàai | dtɔɔn-níi bàai sɔ̌ɔng moong | ตอนนี้บ่ายสองโมง | It is 2 p.m. now. | original |
 | bàai | pǒm rian paa-sǎa tai dtâng-dtɛ̀ɛ bàai sɔ̌ɔng moong | ผมเรียนภาษาไทยตั้งแต่บ่ายสองโมง | I study Thai from 2 p.m. | original |
 | bàai | kǎo tam-ngaan tʉ̌ng bàai sǎam moong | เขาทำงานถึงบ่ายสามโมง | She works until 3 p.m. | original |
-| bprà-maan | bprà-maan gâao moong cháao | ประมาณเก้าโมงเช้า | About 9 a.m. | notes |
+| bprà-maan | bprà-maan yîi-sìp kon kráp | ประมาณยี่สิบคนครับ | About twenty people. | original |
 | bprà-maan | bprà-maan nʉ̀ng chûa-moong kráp | ประมาณหนึ่งชั่วโมงครับ | About one hour. | original |
-| bprà-maan | pǒm rɔɔ bprà-maan sìp naa-tii | ผมรอประมาณสิบนาที | I waited for about ten minutes. | original |
+| bprà-maan | kǎo mii mɛɛo bprà-maan sìp dtua | เขามีแมวประมาณสิบตัว | She has about ten cats. | original |
 | dtrong | dtɔɔn-níi bpɛ̀ɛt moong dtrong | ตอนนี้แปดโมงตรง | It is exactly 8 a.m. now. | original |
 | dtrong | rót-fai maa gâao moong dtrong | รถไฟมาเก้าโมงตรง | The train comes at exactly 9 a.m. | original |
 | dtrong | kǎo glàp-bâan hâa moong dtrong | เขากลับบ้านห้าโมงตรง | He goes home at exactly 5 p.m. | original |
-| chûa-moong | pǒm rian paa-sǎa tai sǎam chûa-moong | ผมเรียนภาษาไทยสามชั่วโมง | I study Thai for three hours. | notes |
-| chûa-moong | bpòk-gà-dtì pǒm tam-ngaan bpɛ̀ɛt chûa-moong kráp | ปกติผมทำงานแปดชั่วโมงครับ | I usually work for eight hours. | notes |
-| chûa-moong | kun rian paa-sǎa tai gìi chûa-moong | คุณเรียนภาษาไทยกี่ชั่วโมง | How many hours do you study Thai? | notes |
+| chûa-moong | kǎo nɔɔn sìp chûa-moong | เขานอนสิบชั่วโมง | He sleeps for ten hours. | original |
+| chûa-moong | kàp-rót bpai chiang-mài bpɛ̀ɛt chûa-moong | ขับรถไปเชียงใหม่แปดชั่วโมง | It's an eight-hour drive to Chiang Mai. | original |
+| chûa-moong | pǒm dəən nai mʉang sɔ̌ɔng chûa-moong | ผมเดินในเมืองสองชั่วโมง | I walked around the city for two hours. | original |
 | naa-tii | rɔɔ sìp naa-tii dâai mǎi kráp | รอสิบนาทีได้ไหมครับ | Can you wait ten minutes? | original |
 | naa-tii | nʉ̀ng chûa-moong mii hòk sìp naa-tii | หนึ่งชั่วโมงมีหกสิบนาที | One hour has sixty minutes. | original |
 | naa-tii | jàak bâan bpai roong-rian yîi-sìp naa-tii | จากบ้านไปโรงเรียนยี่สิบนาที | It's twenty minutes from home to school. | original |
@@ -70,18 +70,18 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | naan | pǒm rɔɔ naan mâak | ผมรอนานมาก | I waited for a very long time. | original |
 | naan | kǎo àap-náam naan | เขาอาบน้ำนาน | She takes long showers. | original |
 | naan | kun yùu bprà-têet tai naan mǎi kráp | คุณอยู่ประเทศไทยนานไหมครับ | Have you been in Thailand long? | original |
-| cháao | bprà-maan bpɛ̀ɛt moong cháao | ประมาณแปดโมงเช้า | About 8 in the morning. | original |
-| cháao | pǒm dtʉ̀ʉn hòk moong cháao túk wan | ผมตื่นหกโมงเช้าทุกวัน | I wake up at 6 in the morning every day. | original |
+| cháao | kǎo maa bprà-maan jèt moong cháao | เขามาประมาณเจ็ดโมงเช้า | She comes at about 7 in the morning. | original |
+| cháao | pǒm bpai tam-ngaan gâao moong cháao | ผมไปทำงานเก้าโมงเช้า | I go to work at 9 in the morning. | original |
 | cháao | dtɔɔn-níi sìp moong cháao | ตอนนี้สิบโมงเช้า | It is 10 in the morning now. | original |
 | sǎai | bpòk-gà-dtì pǒm dtʉ̀ʉn sǎai kráp | ปกติผมตื่นสายครับ | Normally I wake up late. | original |
 | sǎai | kɔ̌ɔ-tôot kráp, pǒm maa sǎai | ขอโทษครับ ผมมาสาย | Sorry, I'm late. | original |
-| sǎai | nák-rian maa sǎai túk wan | นักเรียนมาสายทุกวัน | The student comes late every day. | original |
+| sǎai | wan-níi kruu maa sǎai | วันนี้ครูมาสาย | The teacher is late today. | original |
 | gɔ̀ɔn | gɔ̀ɔn nɔɔn pǒm àan nǎng-sʉ̌ʉ | ก่อนนอนผมอ่านหนังสือ | Before going to bed I read a book. | original |
-| gɔ̀ɔn | gɔ̀ɔn ɔ̀ɔk-gam-lang-gaai kun gin à-rai kráp | ก่อนออกกำลังกายคุณกินอะไรครับ | What do you eat before exercising? | notes |
-| gɔ̀ɔn | gɔ̀ɔn rian paa-sǎa tai, kun tam à-rai kráp | ก่อนเรียนภาษาไทย คุณทำอะไรครับ | What do you do before studying Thai? | notes |
+| gɔ̀ɔn | gɔ̀ɔn gin kâao dèk àap-náam | ก่อนกินข้าวเด็กอาบน้ำ | The child has a shower before eating. | original |
+| gɔ̀ɔn | gɔ̀ɔn bpai tam-ngaan pǒm dʉ̀ʉm gaa-fɛɛ | ก่อนไปทำงานผมดื่มกาแฟ | Before going to work I drink coffee. | original |
 | lǎng | lǎng lə̂ək ngaan pǒm bpai ɔ̀ɔk-gam-lang-gaai | หลังเลิกงานผมไปออกกำลังกาย | After work I go and exercise. | original |
 | lǎng | lǎng gin kâao pǒm dʉ̀ʉm gaa-fɛɛ | หลังกินข้าวผมดื่มกาแฟ | After eating I drink coffee. | original |
-| lǎng | bpòk-gà-dtì kun chɔ̂ɔp tam à-rai bâang lǎng lə̂ək rian | ปกติคุณชอบทำอะไรบ้างหลังเลิกเรียน | What do you usually like to do after class? | notes |
+| lǎng | lǎng àap-náam kǎo nɔɔn | หลังอาบน้ำเขานอน | After her shower she goes to bed. | original |
 | rɔɔ | pǒm rɔɔ pʉ̂an tîi sà-tǎa-nii | ผมรอเพื่อนที่สถานี | I'm waiting for a friend at the station. | original |
 | rɔɔ | rɔɔ tîi-nîi gàp pɔ̂ɔ kráp | รอที่นี่กับพ่อครับ | Wait here with Dad, please. | original |
 | rɔɔ | kun rɔɔ krai kráp | คุณรอใครครับ | Who are you waiting for? | original |
@@ -102,46 +102,46 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | jəə | prûng-níi jəə tîi-nǎi kráp | พรุ่งนี้เจอที่ไหนครับ | Where shall we meet tomorrow? | original |
 | sèt | pǒm tam-ngaan sèt lɛ́ɛo | ผมทำงานเสร็จแล้ว | I have finished working. | original |
 | sèt | gaan-bâan sèt lɛ́ɛo | การบ้านเสร็จแล้ว | The homework is finished. | original |
-| sèt | bpòk-gà-dtì pɔ̂ɔ tam-ngaan sèt gìi moong | ปกติพ่อทำงานเสร็จกี่โมง | What time does Dad usually finish working? | notes |
+| sèt | kǎo tam-aa-hǎan sèt lɛ́ɛo | เขาทำอาหารเสร็จแล้ว | He has finished cooking. | original |
 | lə̂ək | kun lə̂ək ngaan gìi moong kráp | คุณเลิกงานกี่โมงครับ | What time do you finish work? | original |
 | lə̂ək | nák-rian lə̂ək rian sǎam moong krʉ̂ng | นักเรียนเลิกเรียนสามโมงครึ่ง | Students finish school at 3:30 p.m. | original |
 | lə̂ək | wan-níi pǒm lə̂ək ngaan hâa moong yen | วันนี้ผมเลิกงานห้าโมงเย็น | Today I finish work at 5 p.m. | original |
-| wan-jan | wan-níi wan-jan kráp | วันนี้วันจันทร์ครับ | Today is Monday. | notes |
-| wan-jan | pǒm rə̂əm tam-ngaan wan-jan nâa | ผมเริ่มทำงานวันจันทร์หน้า | I start work next Monday. | original |
-| wan-jan | pǒm rian paa-sǎa tai dtâng-dtɛ̀ɛ wan-jan tʉ̌ng wan-sùk | ผมเรียนภาษาไทยตั้งแต่วันจันทร์ถึงวันศุกร์ | I study Thai from Monday to Friday. | original |
-| wan-ang-kaan | prûng-níi wan-ang-kaan kráp | พรุ่งนี้วันอังคารครับ | Tomorrow is Tuesday. | notes |
+| wan-jan | wan-jan pǒm dtɔ̂ng bpai tam-ngaan | วันจันทร์ผมต้องไปทำงาน | On Monday I have to go to work. | original |
+| wan-jan | wan-jan kǎo mâi tam-ngaan | วันจันทร์เขาไม่ทำงาน | She doesn't work on Monday. | original |
+| wan-jan | pûak-rao jà jəə kruu wan-jan | พวกเราจะเจอครูวันจันทร์ | We will meet the teacher on Monday. | original |
+| wan-ang-kaan | wan-ang-kaan pûak-rao rian paa-sǎa tai | วันอังคารพวกเราเรียนภาษาไทย | On Tuesday we study Thai. | original |
 | wan-ang-kaan | kǎo bpai dtà-làat túk wan-ang-kaan | เขาไปตลาดทุกวันอังคาร | She goes to the market every Tuesday. | original |
 | wan-ang-kaan | wan-ang-kaan pǒm mâi wâang | วันอังคารผมไม่ว่าง | I'm not free on Tuesday. | original |
-| wan-pút | pǒm rian bpia-noo túk wan-pút | ผมเรียนเปียโนทุกวันพุธ | I have piano lessons every Wednesday. | original |
+| wan-pút | wan-pút kǎo bpai wâai-náam | วันพุธเขาไปว่ายน้ำ | On Wednesday he goes swimming. | original |
 | wan-pút | mʉ̂a-waan wan-pút | เมื่อวานวันพุธ | Yesterday was Wednesday. | original |
 | wan-pút | wan-pút pûak-rao jà jəə kruu | วันพุธพวกเราจะเจอครู | On Wednesday we will meet the teacher. | original |
 | wan-pá-rʉ́-hàt-sà-bɔɔ-dii | pǒm gə̀ət wan-pá-rʉ́-hàt-sà-bɔɔ-dii kráp | ผมเกิดวันพฤหัสบดีครับ | I was born on a Thursday. | original |
 | wan-pá-rʉ́-hàt-sà-bɔɔ-dii | wan-níi wan-pá-rʉ́-hàt-sà-bɔɔ-dii | วันนี้วันพฤหัสบดี | Today is Thursday. | original |
-| wan-pá-rʉ́-hàt-sà-bɔɔ-dii | wan-pá-rʉ́-hàt-sà-bɔɔ-dii pǒm tam-ngaan táng wan | วันพฤหัสบดีผมทำงานทั้งวัน | On Thursday I work all day. | original |
-| wan-sùk | pǒm gə̀ət wan-sùk kráp | ผมเกิดวันศุกร์ครับ | I was born on a Friday. | notes |
-| wan-sùk | wan-sùk tîi-lɛ́ɛo kun tam à-rai bâang kráp | วันศุกร์ที่แล้วคุณทำอะไรบ้างครับ | What did you do last Friday? | notes |
-| wan-sùk | pǒm kít wâa jà bpai wan-sùk nâa kráp | ผมคิดว่าจะไปวันศุกร์หน้าครับ | I think I will go next Friday. | notes |
+| wan-pá-rʉ́-hàt-sà-bɔɔ-dii | wan-pá-rʉ́-hàt-sà-bɔɔ-dii pǒm lə̂ək ngaan sǎai | วันพฤหัสบดีผมเลิกงานสาย | On Thursday I finish work late. | original |
+| wan-sùk | wan-sùk pûak-rao bpai gin gǔai-dtǐao | วันศุกร์พวกเราไปกินก๋วยเตี๋ยว | On Friday we go out for noodle soup. | original |
+| wan-sùk | wan-sùk kǎo mâi wâang | วันศุกร์เขาไม่ว่าง | He isn't free on Friday. | original |
+| wan-sùk | wan-níi wan-sùk, pǒm nʉ̀ai mâak | วันนี้วันศุกร์ ผมเหนื่อยมาก | It's Friday today. I'm very tired. | original |
 | wan-sǎo | pǒm gə̀ət wan-sǎo kráp | ผมเกิดวันเสาร์ครับ | I was born on a Saturday. | original |
 | wan-sǎo | wan-sǎo pǒm tam-ngaan krʉ̂ng wan | วันเสาร์ผมทำงานครึ่งวัน | On Saturday I work half a day. | original |
-| wan-sǎo | túk wan-sǎo kǎo rian bpia-noo | ทุกวันเสาร์เขาเรียนเปียโน | She has piano lessons every Saturday. | original |
-| wan-aa-tít | mʉ̂a-waan wan-aa-tít kráp | เมื่อวานวันอาทิตย์ครับ | Yesterday was Sunday. | notes |
+| wan-sǎo | wan-sǎo pûak-rao duu nǎng tîi bâan | วันเสาร์พวกเราดูหนังที่บ้าน | On Saturday we watch a film at home. | original |
+| wan-aa-tít | wan-aa-tít hâang mii kon yə́ | วันอาทิตย์ห้างมีคนเยอะ | On Sunday there are a lot of people at the department store. | original |
 | wan-aa-tít | wan-aa-tít pǒm pák-pɔ̀n tîi bâan | วันอาทิตย์ผมพักผ่อนที่บ้าน | On Sunday I rest at home. | original |
 | wan-aa-tít | pǒm gə̀ət wan-aa-tít kráp | ผมเกิดวันอาทิตย์ครับ | I was born on a Sunday. | original |
-| wan-sǎo-aa-tít | pǒm chɔ̂ɔp wan-sǎo-aa-tít tîi-sùt prɔ́ bpen wan-yùt | ผมชอบวันเสาร์อาทิตย์ที่สุดเพราะเป็นวันหยุด | I like the weekend the most because it's a day off. | notes |
-| wan-sǎo-aa-tít | bpòk-gà-dtì wan-sǎo-aa-tít kun tam à-rai bâang | ปกติวันเสาร์อาทิตย์คุณทำอะไรบ้าง | What do you usually do on the weekend? | notes |
-| wan-sǎo-aa-tít | wan-sǎo-aa-tít tîi-lɛ́ɛo pǒm yûng mâak kráp | วันเสาร์อาทิตย์ที่แล้วผมยุ่งมากครับ | Last weekend I was very busy. | original |
-| wan | wan-níi wan à-rai kráp | วันนี้วันอะไรครับ | What day is it today? | notes |
+| wan-sǎo-aa-tít | wan-sǎo-aa-tít pǒm jà pák-pɔ̀n | วันเสาร์อาทิตย์ผมจะพักผ่อน | I will rest at the weekend. | original |
+| wan-sǎo-aa-tít | wan-sǎo-aa-tít kǎo dtʉ̀ʉn sǎai | วันเสาร์อาทิตย์เขาตื่นสาย | She wakes up late at the weekend. | original |
+| wan-sǎo-aa-tít | wan-sǎo-aa-tít chaai-hàat mii kon yə́ | วันเสาร์อาทิตย์ชายหาดมีคนเยอะ | There are a lot of people at the beach at the weekend. | original |
+| wan | nʉ̀ng wan mii yîi-sìp sìi chûa-moong | หนึ่งวันมียี่สิบสี่ชั่วโมง | One day has 24 hours. | original |
 | wan | nʉ̀ng aa-tít mii jèt wan | หนึ่งอาทิตย์มีเจ็ดวัน | One week has seven days. | original |
-| wan | kǎo mii wan-yùt gìi wan | เขามีวันหยุดกี่วัน | How many days off does he have? | notes |
-| wan-tîi | wan-níi wan-tîi tâo-rài kráp | วันนี้วันที่เท่าไหร่ครับ | What is the date today? | notes |
-| wan-tîi | wan-tîi yîi-sìp kráp | วันที่ยี่สิบครับ | It's the 20th. | notes |
-| wan-tîi | wan-gə̀ət kɔ̌ɔng kun wan-tîi tâo-rài | วันเกิดของคุณวันที่เท่าไหร่ | What date is your birthday? | notes |
-| prûng-níi | prûng-níi wan à-rai kráp | พรุ่งนี้วันอะไรครับ | What day is it tomorrow? | notes |
+| wan | pûak-rao jà yùu grung-têep hâa wan | พวกเราจะอยู่กรุงเทพฯห้าวัน | We will stay in Bangkok for five days. | original |
+| wan-tîi | wan-níi wan-tîi sìp kráp | วันนี้วันที่สิบครับ | Today is the 10th. | original |
+| wan-tîi | pǒm jà bpai wan-tîi yîi-sìp hâa | ผมจะไปวันที่ยี่สิบห้า | I will go on the 25th. | original |
+| wan-tîi | kǎo jà maa wan-tîi sǎam | เขาจะมาวันที่สาม | She will come on the 3rd. | original |
+| prûng-níi | prûng-níi pûak-rao jəə tîi sà-tǎa-nii | พรุ่งนี้พวกเราเจอที่สถานี | Tomorrow we'll meet at the station. | original |
 | prûng-níi | prûng-níi pǒm jà bpai grung-têep | พรุ่งนี้ผมจะไปกรุงเทพฯ | I will go to Bangkok tomorrow. | original |
 | prûng-níi | prûng-níi kun wâang mǎi kráp | พรุ่งนี้คุณว่างไหมครับ | Are you free tomorrow? | original |
-| mʉ̂a-waan | mʉ̂a-waan wan à-rai kráp | เมื่อวานวันอะไรครับ | What day was it yesterday? | notes |
+| mʉ̂a-waan | mʉ̂a-waan kǎo bpai wát | เมื่อวานเขาไปวัด | She went to the temple yesterday. | original |
 | mʉ̂a-waan | mʉ̂a-waan pǒm jəə pʉ̂an | เมื่อวานผมเจอเพื่อน | I met a friend yesterday. | original |
-| mʉ̂a-waan | mʉ̂a-waan fǒn dtòk táng wan | เมื่อวานฝนตกทั้งวัน | It rained all day yesterday. | original |
+| mʉ̂a-waan | mʉ̂a-waan rɔ́ɔn gwàa wan-níi | เมื่อวานร้อนกว่าวันนี้ | It was hotter yesterday than today. | original |
 | má-rʉʉn | má-rʉʉn pǒm jà bpai yîi-bpùn | มะรืนผมจะไปญี่ปุ่น | I'm going to Japan the day after tomorrow. | original |
 | má-rʉʉn | má-rʉʉn wan à-rai kráp | มะรืนวันอะไรครับ | What day is the day after tomorrow? | original |
 | má-rʉʉn | má-rʉʉn bpen wan-yùt | มะรืนเป็นวันหยุด | The day after tomorrow is a holiday. | original |
@@ -151,7 +151,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | wan-yùt | wan-níi bpen wan-yùt | วันนี้เป็นวันหยุด | Today is a holiday. | original |
 | wan-yùt | wan-yùt kun chɔ̂ɔp tam à-rai kráp | วันหยุดคุณชอบทำอะไรครับ | What do you like to do on your days off? | original |
 | wan-yùt | pǒm mii wan-yùt hâa wan | ผมมีวันหยุดห้าวัน | I have five days off. | original |
-| wan-gə̀ət | wan-gə̀ət kɔ̌ɔng pǒm yùu nai dʉan prʉ́t-sà-paa-kom | วันเกิดของผมอยู่ในเดือนพฤษภาคม | My birthday is in May. | original |
+| wan-gə̀ət | prûng-níi wan-gə̀ət kɔ̌ɔng kǎo | พรุ่งนี้วันเกิดของเขา | Tomorrow is her birthday. | original |
 | wan-gə̀ət | wan-níi bpen wan-gə̀ət kɔ̌ɔng mɛ̂ɛ | วันนี้เป็นวันเกิดของแม่ | Today is Mum's birthday. | original |
 | wan-gə̀ət | pǒm sʉ́ʉ kéek prɔ́ bpen wan-gə̀ət kɔ̌ɔng kǎo | ผมซื้อเค้กเพราะเป็นวันเกิดของเขา | I'm buying a cake because it's her birthday. | original |
 | wan-tam-má-daa | wan-tam-má-daa pǒm tam-ngaan | วันธรรมดาผมทำงาน | I work on weekdays. | original |
@@ -163,17 +163,17 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | táng | pǒm dtɔ̂ng tam-ngaan táng wan | ผมต้องทำงานทั้งวัน | I have to work all day. | original |
 | táng | mʉ̂a-waan pǒm nɔɔn táng wan | เมื่อวานผมนอนทั้งวัน | I slept all day yesterday. | original |
 | táng | táng krɔ̂ɔp-krua chɔ̂ɔp aa-hǎan tai | ทั้งครอบครัวชอบอาหารไทย | The whole family likes Thai food. | original |
-| aa-tít | pǒm rian paa-sǎa tai aa-tít lá sǎam wan kráp | ผมเรียนภาษาไทยอาทิตย์ละสามวันครับ | I study Thai three days per week. | notes |
-| aa-tít | aa-tít nâa bpen wan-yùt yaao kɔ̌ɔng pǒm | อาทิตย์หน้าเป็นวันหยุดยาวของผม | Next week is my long holiday. | original |
+| aa-tít | kǎo pák-pɔ̀n tîi bâan sɔ̌ɔng aa-tít | เขาพักผ่อนที่บ้านสองอาทิตย์ | He rested at home for two weeks. | original |
+| aa-tít | aa-tít níi pǒm mâi wâang | อาทิตย์นี้ผมไม่ว่าง | I'm not free this week. | original |
 | aa-tít | pǒm jà yùu chiang-mài nʉ̀ng aa-tít | ผมจะอยู่เชียงใหม่หนึ่งอาทิตย์ | I will stay in Chiang Mai for one week. | original |
 | tîi-lɛ́ɛo | aa-tít tîi-lɛ́ɛo pǒm yûng mâak | อาทิตย์ที่แล้วผมยุ่งมาก | I was very busy last week. | original |
 | tîi-lɛ́ɛo | dʉan tîi-lɛ́ɛo pǒm bpai chiang-mài | เดือนที่แล้วผมไปเชียงใหม่ | I went to Chiang Mai last month. | original |
-| tîi-lɛ́ɛo | dʉan tîi-lɛ́ɛo dʉan à-rai kráp | เดือนที่แล้วเดือนอะไรครับ | What month was last month? | notes |
+| tîi-lɛ́ɛo | bpii tîi-lɛ́ɛo kǎo yùu yîi-bpùn | ปีที่แล้วเขาอยู่ญี่ปุ่น | She was in Japan last year. | original |
 | nâa | aa-tít nâa pǒm jà bpai-tîao | อาทิตย์หน้าผมจะไปเที่ยว | Next week I will be travelling. | original |
-| nâa | dʉan nâa kun jà tam à-rai | เดือนหน้าคุณจะทำอะไร | What will you do next month? | notes |
-| nâa | bpii nâa kǎo jà rian-jòp | ปีหน้าเขาจะเรียนจบ | She will graduate next year. | original |
+| nâa | aa-tít nâa pûak-kǎo jà maa | อาทิตย์หน้าพวกเขาจะมา | They will come next week. | original |
+| nâa | bpii nâa pǒm jà sʉ́ʉ rót-yon | ปีหน้าผมจะซื้อรถยนต์ | I will buy a car next year. | original |
 | prɔ́ | pǒm chɔ̂ɔp wan-sǎo-aa-tít prɔ́ mâi dtɔ̂ng tam-ngaan | ผมชอบวันเสาร์อาทิตย์เพราะไม่ต้องทำงาน | I like weekends because I don't have to work. | original |
-| prɔ́ | kǎo mâi bpai prɔ́ fǒn dtòk | เขาไม่ไปเพราะฝนตก | He isn't going because it's raining. | original |
+| prɔ́ | kǎo mâi maa prɔ́ mâi-sà-baai | เขาไม่มาเพราะไม่สบาย | He isn't coming because he's unwell. | original |
 | prɔ́ | pǒm chɔ̂ɔp kǎo prɔ́ kǎo jai-dii | ผมชอบเขาเพราะเขาใจดี | I like her because she is kind. | original |
 | yûng | wan-níi pǒm yûng mâak | วันนี้ผมยุ่งมาก | I'm very busy today. | original |
 | yûng | kun yûng mǎi kráp | คุณยุ่งไหมครับ | Are you busy? | original |
@@ -182,9 +182,9 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | dtɔ̂ng | kun dtɔ̂ng pák-pɔ̀n | คุณต้องพักผ่อน | You must rest. | original |
 | dtɔ̂ng | prûng-níi pǒm dtɔ̂ng dtʉ̀ʉn hòk moong cháao | พรุ่งนี้ผมต้องตื่นหกโมงเช้า | I have to wake up at 6 a.m. tomorrow. | original |
 | kít | pǒm kít wâa kǎo sǔai | ผมคิดว่าเขาสวย | I think she is beautiful. | original |
-| kít | kun kít wâa aa-gàat tîi bprà-têet tai bpen yang-ngai | คุณคิดว่าอากาศที่ประเทศไทยเป็นยังไง | What do you think of the weather in Thailand? | notes |
-| kít | pǒm kít wâa aa-hǎan níi pèt gəən-bpai | ผมคิดว่าอาหารนี้เผ็ดเกินไป | I think this food is too spicy. | original |
-| wâa | pǒm kít wâa jà bpai ráan-gaa-fɛɛ glâi bâan kráp | ผมคิดว่าจะไปร้านกาแฟใกล้บ้านครับ | I think I will go to the coffee shop near my house. | notes |
+| kít | kun kít wâa kǎo bpen krai kráp | คุณคิดว่าเขาเป็นใครครับ | Who do you think he is? | original |
+| kít | pǒm kít wâa roong-rɛɛm níi pɛɛng | ผมคิดว่าโรงแรมนี้แพง | I think this hotel is expensive. | original |
+| wâa | kǎo kít wâa pǒm bpen kruu | เขาคิดว่าผมเป็นครู | She thinks that I'm a teacher. | original |
 | wâa | kǎo kít wâa paa-sǎa tai yâak | เขาคิดว่าภาษาไทยยาก | He thinks that Thai is difficult. | original |
 | wâa | pǒm kít wâa nǎng níi sà-nùk | ผมคิดว่าหนังนี้สนุก | I think that this film is fun. | original |
 | yîam | pǒm jà bpai yîam krɔ̂ɔp-krua | ผมจะไปเยี่ยมครอบครัว | I'm going to visit my family. | original |
@@ -192,9 +192,9 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | yîam | aa-tít nâa yaai jà maa yîam pǒm | อาทิตย์หน้ายายจะมาเยี่ยมผม | Grandmother will come to visit me next week. | original |
 | tam-kwaam-sà-àat | pǒm tam-kwaam-sà-àat bâan túk wan-sǎo | ผมทำความสะอาดบ้านทุกวันเสาร์ | I clean the house every Saturday. | original |
 | tam-kwaam-sà-àat | mɛ̂ɛ-bâan gam-lang tam-kwaam-sà-àat hɔ̂ng | แม่บ้านกำลังทำความสะอาดห้อง | The cleaner is cleaning the room. | original |
-| tam-kwaam-sà-àat | kun tam-kwaam-sà-àat bâan aa-tít lá gìi kráng kráp | คุณทำความสะอาดบ้านอาทิตย์ละกี่ครั้งครับ | How many times a week do you clean your house? | notes |
-| lá | pǒm tam-ngaan aa-tít lá hâa wan kráp | ผมทำงานอาทิตย์ละห้าวันครับ | I work five days per week. | notes |
-| lá | kun rian paa-sǎa tai aa-tít lá gìi wan kráp | คุณเรียนภาษาไทยอาทิตย์ละกี่วันครับ | How many days a week do you study Thai? | notes |
+| tam-kwaam-sà-àat | pûak-kǎo tam-kwaam-sà-àat hɔ̂ng-rian lɛ́ɛo | พวกเขาทำความสะอาดห้องเรียนแล้ว | They have already cleaned the classroom. | original |
+| lá | kǎo ɔ̀ɔk-gam-lang-gaai aa-tít lá sɔ̌ɔng wan | เขาออกกำลังกายอาทิตย์ละสองวัน | She exercises two days per week. | original |
+| lá | hɔ̂ng níi wan lá hòk rɔ́ɔi bàat kráp | ห้องนี้วันละหกร้อยบาทครับ | This room is 600 baht per day. | original |
 | lá | kǎo dʉ̀ʉm gaa-fɛɛ wan lá sɔ̌ɔng gɛ̂ɛo | เขาดื่มกาแฟวันละสองแก้ว | He drinks two glasses of coffee per day. | original |
 | kráng | pǒm ɔ̀ɔk-gam-lang-gaai aa-tít lá sǎam kráng | ผมออกกำลังกายอาทิตย์ละสามครั้ง | I exercise three times a week. | original |
 | kráng | pǒm kəəi bpai yîi-bpùn sɔ̌ɔng kráng | ผมเคยไปญี่ปุ่นสองครั้ง | I have been to Japan two times. | original |
@@ -208,26 +208,26 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | jing-rə̌ə | jing-rə̌ə kráp | จริงเหรอครับ | Really? | original |
 | jing-rə̌ə | jing-rə̌ə kráp, kun tam-ngaan túk wan mǎi kráp | จริงเหรอครับ คุณทำงานทุกวันไหมครับ | Really? Do you work every day? | original |
 | jing-rə̌ə | jing-rə̌ə kráp, pǒm yàak bpai gàp pʉ̂an | จริงเหรอครับ ผมอยากไปกับเพื่อน | Really? I want to go with friends. | original |
-| rʉ́-bplàao | aa-tít níi kun tam-ngaan túk wan rʉ́-bplàao | อาทิตย์นี้คุณทำงานทุกวันรึเปล่า | Are you working every day this week, or not? | original |
+| rʉ́-bplàao | prûng-níi kun jà bpai rʉ́-bplàao | พรุ่งนี้คุณจะไปรึเปล่า | Are you going tomorrow or not? | original |
 | rʉ́-bplàao | kun yûng rʉ́-bplàao | คุณยุ่งรึเปล่า | Are you busy or not? | original |
 | rʉ́-bplàao | kǎo bpen mɔ̌ɔ rʉ́-bplàao | เขาเป็นหมอรึเปล่า | Is she a doctor or not? | original |
 | dʉan | pǒm jà yùu bprà-têet tai sǎam dʉan | ผมจะอยู่ประเทศไทยสามเดือน | I will stay in Thailand for three months. | original |
 | dʉan | nʉ̀ng bpii mii sìp sɔ̌ɔng dʉan | หนึ่งปีมีสิบสองเดือน | One year has twelve months. | original |
 | dʉan | kun gə̀ət dʉan à-rai kráp | คุณเกิดเดือนอะไรครับ | What month were you born? | original |
 | mók-gà-raa-kom | pǒm gə̀ət dʉan mók-gà-raa-kom | ผมเกิดเดือนมกราคม | I was born in January. | original |
-| mók-gà-raa-kom | dʉan mók-gà-raa-kom aa-gàat yen sà-baai | เดือนมกราคมอากาศเย็นสบาย | In January the weather is nice and cool. | original |
-| mók-gà-raa-kom | dʉan mók-gà-raa-kom bpen dʉan rɛ̂ɛk kɔ̌ɔng bpii | เดือนมกราคมเป็นเดือนแรกของปี | January is the first month of the year. | original |
+| mók-gà-raa-kom | dʉan mók-gà-raa-kom nǎao gwàa dʉan mii-naa-kom | เดือนมกราคมหนาวกว่าเดือนมีนาคม | January is colder than March. | original |
+| mók-gà-raa-kom | dʉan mók-gà-raa-kom mii wan-yùt lǎai wan | เดือนมกราคมมีวันหยุดหลายวัน | January has several days off. | original |
 | gum-paa-pan | dʉan gum-paa-pan mii yîi-sìp bpɛ̀ɛt wan | เดือนกุมภาพันธ์มียี่สิบแปดวัน | February has 28 days. | original |
 | gum-paa-pan | kǎo jà dtɛ̀ng-ngaan dʉan gum-paa-pan | เขาจะแต่งงานเดือนกุมภาพันธ์ | She will get married in February. | original |
 | gum-paa-pan | dʉan níi dʉan gum-paa-pan | เดือนนี้เดือนกุมภาพันธ์ | This month is February. | original |
-| mii-naa-kom | dʉan tîi-lɛ́ɛo dʉan mii-naa-kom | เดือนที่แล้วเดือนมีนาคม | Last month was March. | notes |
+| mii-naa-kom | wan-gə̀ət kɔ̌ɔng kǎo yùu nai dʉan mii-naa-kom | วันเกิดของเขาอยู่ในเดือนมีนาคม | Her birthday is in March. | original |
 | mii-naa-kom | dʉan mii-naa-kom rə̂əm rɔ́ɔn | เดือนมีนาคมเริ่มร้อน | It starts to get hot in March. | original |
 | mii-naa-kom | pǒm jà bpai yîi-bpùn dʉan mii-naa-kom | ผมจะไปญี่ปุ่นเดือนมีนาคม | I will go to Japan in March. | original |
-| mee-sǎa-yon | dʉan níi dʉan mee-sǎa-yon kráp | เดือนนี้เดือนเมษายนครับ | This month is April. | notes |
+| mee-sǎa-yon | dʉan mee-sǎa-yon pǒm mâi dtɔ̂ng tam-ngaan | เดือนเมษายนผมไม่ต้องทำงาน | In April I don't have to work. | original |
 | mee-sǎa-yon | dʉan mee-sǎa-yon rɔ́ɔn tîi-sùt nai bprà-têet tai | เดือนเมษายนร้อนที่สุดในประเทศไทย | April is the hottest month in Thailand. | original |
 | mee-sǎa-yon | wan-gə̀ət kɔ̌ɔng pɔ̂ɔ yùu nai dʉan mee-sǎa-yon | วันเกิดของพ่ออยู่ในเดือนเมษายน | Dad's birthday is in April. | original |
-| prʉ́t-sà-paa-kom | dʉan nâa bpen dʉan prʉ́t-sà-paa-kom kráp | เดือนหน้าเป็นเดือนพฤษภาคมครับ | Next month is May. | notes |
-| prʉ́t-sà-paa-kom | rʉ́-duu-fǒn rə̂əm dʉan prʉ́t-sà-paa-kom | ฤดูฝนเริ่มเดือนพฤษภาคม | The rainy season starts in May. | original |
+| prʉ́t-sà-paa-kom | pûak-kǎo jà dtɛ̀ng-ngaan dʉan prʉ́t-sà-paa-kom | พวกเขาจะแต่งงานเดือนพฤษภาคม | They will get married in May. | original |
+| prʉ́t-sà-paa-kom | pǒm jà yîam pʉ̂an dʉan prʉ́t-sà-paa-kom | ผมจะเยี่ยมเพื่อนเดือนพฤษภาคม | I'm going to visit a friend in May. | original |
 | prʉ́t-sà-paa-kom | pǒm rə̂əm tam-ngaan dʉan prʉ́t-sà-paa-kom | ผมเริ่มทำงานเดือนพฤษภาคม | I start work in May. | original |
 | mí-tù-naa-yon | dʉan mí-tù-naa-yon mii fǒn yə́ | เดือนมิถุนายนมีฝนเยอะ | There is a lot of rain in June. | original |
 | mí-tù-naa-yon | kǎo gə̀ət dʉan mí-tù-naa-yon | เขาเกิดเดือนมิถุนายน | He was born in June. | original |
@@ -236,7 +236,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | gà-rá-gà-daa-kom | dʉan gà-rá-gà-daa-kom pǒm mii wan-yùt jèt wan | เดือนกรกฎาคมผมมีวันหยุดเจ็ดวัน | I have seven days off in July. | original |
 | gà-rá-gà-daa-kom | dʉan níi dʉan gà-rá-gà-daa-kom | เดือนนี้เดือนกรกฎาคม | This month is July. | original |
 | sǐng-hǎa-kom | pǒm gə̀ət wan-tîi yîi-sìp hâa dʉan sǐng-hǎa-kom | ผมเกิดวันที่ยี่สิบห้าเดือนสิงหาคม | I was born on 25 August. | original |
-| sǐng-hǎa-kom | dʉan sǐng-hǎa-kom fǒn dtòk yə́ | เดือนสิงหาคมฝนตกเยอะ | It rains a lot in August. | original |
+| sǐng-hǎa-kom | dʉan sǐng-hǎa-kom pûak-rao bpai-tîao tá-lee | เดือนสิงหาคมพวกเราไปเที่ยวทะเล | In August we travel to the sea. | original |
 | sǐng-hǎa-kom | wan-gə̀ət kɔ̌ɔng mɛ̂ɛ yùu nai dʉan sǐng-hǎa-kom | วันเกิดของแม่อยู่ในเดือนสิงหาคม | Mum's birthday is in August. | original |
 | gan-yaa-yon | dʉan tîi-lɛ́ɛo dʉan gan-yaa-yon | เดือนที่แล้วเดือนกันยายน | Last month was September. | original |
 | gan-yaa-yon | pǒm jà rian-jòp dʉan gan-yaa-yon | ผมจะเรียนจบเดือนกันยายน | I will graduate in September. | original |
@@ -256,36 +256,36 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | kɔɔ-sɔ̌ɔ | kǎo gə̀ət kɔɔ-sɔ̌ɔ sɔ̌ɔng pan | เขาเกิดค.ศ.สองพัน | He was born in AD 2000. (Western calendar) | original |
 | kɔɔ-sɔ̌ɔ | bpii níi kɔɔ-sɔ̌ɔ à-rai kráp | ปีนี้ค.ศ.อะไรครับ | What Western (AD) year is it this year? | original |
 | kɔɔ-sɔ̌ɔ | kɔɔ-sɔ̌ɔ sɔ̌ɔng pan yîi-sìp pǒm tam-ngaan tîi grung-têep | ค.ศ.สองพันยี่สิบผมทำงานที่กรุงเทพฯ | In AD 2020 I worked in Bangkok. | original |
-| pɔɔ-sɔ̌ɔ | pɔ̂ɔ gə̀ət pɔɔ-sɔ̌ɔ sɔ̌ɔng pan hâa rɔ́ɔi | พ่อเกิดพ.ศ.สองพันห้าร้อย | Father was born in BE 2500. (Buddhist calendar) | original |
+| pɔɔ-sɔ̌ɔ | nǎng-sʉ̌ʉ níi kǐan pɔɔ-sɔ̌ɔ sɔ̌ɔng pan hâa rɔ́ɔi | หนังสือนี้เขียนพ.ศ.สองพันห้าร้อย | This book says BE 2500. (Buddhist calendar) | original |
 | pɔɔ-sɔ̌ɔ | bpii níi pɔɔ-sɔ̌ɔ à-rai kráp | ปีนี้พ.ศ.อะไรครับ | What Buddhist (BE) year is it this year? | original |
 | pɔɔ-sɔ̌ɔ | kon tai kǐan pɔɔ-sɔ̌ɔ | คนไทยเขียนพ.ศ. | Thai people write the Buddhist (BE) year. | original |
-| gə̀ət | kun gə̀ət mʉ̂a-rài kráp | คุณเกิดเมื่อไหร่ครับ | When were you born? | notes |
+| gə̀ət | kǎo gə̀ət tîi roong-pá-yaa-baan níi | เขาเกิดที่โรงพยาบาลนี้ | She was born in this hospital. | original |
 | gə̀ət | pǒm gə̀ət tîi grung-têep | ผมเกิดที่กรุงเทพฯ | I was born in Bangkok. | original |
-| gə̀ət | pʉ̂an sà-nìt kɔ̌ɔng kun gə̀ət dʉan à-rai | เพื่อนสนิทของคุณเกิดเดือนอะไร | What month was your close friend born? | notes |
+| gə̀ət | pʉ̂an kɔ̌ɔng pǒm gə̀ət tîi yîi-bpùn | เพื่อนของผมเกิดที่ญี่ปุ่น | My friend was born in Japan. | original |
 | mʉ̂a-rài | kun jà maa mʉ̂a-rài kráp | คุณจะมาเมื่อไหร่ครับ | When will you come? | original |
-| mʉ̂a-rài | pɔ̂ɔ mɛ̂ɛ kɔ̌ɔng kun gə̀ət mʉ̂a-rài | พ่อแม่ของคุณเกิดเมื่อไหร่ | When were your parents born? | notes |
-| mʉ̂a-rài | kun maa bprà-têet tai kráng rɛ̂ɛk mʉ̂a-rài | คุณมาประเทศไทยครั้งแรกเมื่อไหร่ | When did you first come to Thailand? | original |
-| rʉ́-duu | bprà-têet tai mii gìi rʉ́-duu | ประเทศไทยมีกี่ฤดู | How many seasons are there in Thailand? | notes |
-| rʉ́-duu | kun chɔ̂ɔp rʉ́-duu à-rai mâak tîi-sùt | คุณชอบฤดูอะไรมากที่สุด | What season do you like the most? | original |
-| rʉ́-duu | mii sǎam rʉ́-duu kráp | มีสามฤดูครับ | There are three seasons. | notes |
+| mʉ̂a-rài | pûak-kǎo jà dtɛ̀ng-ngaan mʉ̂a-rài kráp | พวกเขาจะแต่งงานเมื่อไหร่ครับ | When will they get married? | original |
+| mʉ̂a-rài | kun rə̂əm rian paa-sǎa tai mʉ̂a-rài kráp | คุณเริ่มเรียนภาษาไทยเมื่อไหร่ครับ | When did you start studying Thai? | original |
+| rʉ́-duu | rʉ́-duu níi rɔ́ɔn mâak | ฤดูนี้ร้อนมาก | This season is very hot. | original |
+| rʉ́-duu | rʉ́-duu nǎi sǔai tîi-sùt kráp | ฤดูไหนสวยที่สุดครับ | Which season is the most beautiful? | original |
+| rʉ́-duu | nʉ̀ng bpii mii sìi rʉ́-duu | หนึ่งปีมีสี่ฤดู | One year has four seasons. | original |
 | rʉ́-duu-rɔ́ɔn | pǒm chɔ̂ɔp rʉ́-duu-rɔ́ɔn tîi-sùt | ผมชอบฤดูร้อนที่สุด | I like summer the most. | original |
 | rʉ́-duu-rɔ́ɔn | rʉ́-duu-rɔ́ɔn aa-gàat rɔ́ɔn mâak | ฤดูร้อนอากาศร้อนมาก | The weather is very hot in summer. | original |
 | rʉ́-duu-rɔ́ɔn | rʉ́-duu-rɔ́ɔn pǒm bpai tá-lee túk aa-tít | ฤดูร้อนผมไปทะเลทุกอาทิตย์ | In summer I go to the sea every week. | original |
 | rʉ́-duu-fǒn | pǒm chɔ̂ɔp rʉ́-duu-fǒn tîi-sùt kráp | ผมชอบฤดูฝนที่สุดครับ | I like the rainy season the most. | original |
-| rʉ́-duu-fǒn | rʉ́-duu-fǒn fǒn dtòk túk wan | ฤดูฝนฝนตกทุกวัน | In the rainy season it rains every day. | original |
+| rʉ́-duu-fǒn | rʉ́-duu-fǒn tà-nǒn sòk-gà-bpròk mâak | ฤดูฝนถนนสกปรกมาก | In the rainy season the roads are very dirty. | original |
 | rʉ́-duu-fǒn | rʉ́-duu-fǒn rə̂əm dʉan prʉ́t-sà-paa-kom | ฤดูฝนเริ่มเดือนพฤษภาคม | The rainy season starts in May. | original |
 | rʉ́-duu-nǎao | rʉ́-duu-nǎao aa-gàat nǎao mâak | ฤดูหนาวอากาศหนาวมาก | The weather is very cold in winter. | original |
-| rʉ́-duu-nǎao | rʉ́-duu-nǎao mii hì-má dtòk | ฤดูหนาวมีหิมะตก | In winter it snows. | original |
-| rʉ́-duu-nǎao | tîi bprà-têet kɔ̌ɔng kun aa-gàat nai rʉ́-duu-nǎao bpen yang-ngai | ที่ประเทศของคุณอากาศในฤดูหนาวเป็นยังไง | What is the weather like in winter in your country? | notes |
-| rʉ́-duu-bai-máai-plì | rʉ́-duu-bai-máai-plì aa-gàat yen sà-baai | ฤดูใบไม้ผลิอากาศเย็นสบาย | In spring the weather is nice and cool. | original |
+| rʉ́-duu-nǎao | rʉ́-duu-nǎao kǎo sài sʉ̂a-gan-nǎao | ฤดูหนาวเขาใส่เสื้อกันหนาว | In winter she wears a sweater. | original |
+| rʉ́-duu-nǎao | rʉ́-duu-nǎao tîi jiin nǎao mâak | ฤดูหนาวที่จีนหนาวมาก | Winter in China is very cold. | original |
+| rʉ́-duu-bai-máai-plì | pûak-rao jà bpai-tîao yîi-bpùn nai rʉ́-duu-bai-máai-plì | พวกเราจะไปเที่ยวญี่ปุ่นในฤดูใบไม้ผลิ | We will travel to Japan in spring. | original |
 | rʉ́-duu-bai-máai-plì | rʉ́-duu-bai-máai-plì tîi yîi-bpùn sǔai mâak | ฤดูใบไม้ผลิที่ญี่ปุ่นสวยมาก | Spring in Japan is very beautiful. | original |
 | rʉ́-duu-bai-máai-plì | bprà-têet tai mâi mii rʉ́-duu-bai-máai-plì | ประเทศไทยไม่มีฤดูใบไม้ผลิ | Thailand doesn't have spring. | original |
 | rʉ́-duu-bai-máai-rûang | rʉ́-duu-bai-máai-rûang rə̂əm dʉan gan-yaa-yon | ฤดูใบไม้ร่วงเริ่มเดือนกันยายน | Autumn starts in September. | original |
 | rʉ́-duu-bai-máai-rûang | pǒm yàak bpai gao-lǐi-dtâai nai rʉ́-duu-bai-máai-rûang | ผมอยากไปเกาหลีใต้ในฤดูใบไม้ร่วง | I want to go to South Korea in autumn. | original |
-| rʉ́-duu-bai-máai-rûang | rʉ́-duu-bai-máai-rûang aa-gàat rə̂əm nǎao | ฤดูใบไม้ร่วงอากาศเริ่มหนาว | In autumn it starts to get cold. | original |
+| rʉ́-duu-bai-máai-rûang | pǒm chɔ̂ɔp rʉ́-duu-bai-máai-rûang gwàa rʉ́-duu-rɔ́ɔn | ผมชอบฤดูใบไม้ร่วงกว่าฤดูร้อน | I like autumn more than summer. | original |
 | hì-má | hì-má sǐi-kǎao lɛ́ yen | หิมะสีขาวและเย็น | Snow is white and cold. | original |
 | hì-má | kǎo mâi chɔ̂ɔp hì-má | เขาไม่ชอบหิมะ | He doesn't like snow. | original |
-| hì-má | baang-kráng mii hì-má dtòk kráp | บางครั้งมีหิมะตกครับ | Sometimes it snows. | original |
+| hì-má | bon puu-kǎo mii hì-má yə́ | บนภูเขามีหิมะเยอะ | There is a lot of snow on the mountain. | original |
 | fǒn | wan-níi fǒn dtòk táng wan | วันนี้ฝนตกทั้งวัน | It has been raining all day today. | original |
 | fǒn | fǒn dtòk, pǒm mâi yàak bpai kâang-nɔ̂ɔk | ฝนตก ผมไม่อยากไปข้างนอก | It's raining. I don't want to go outside. | original |
 | fǒn | pǒm mâi chɔ̂ɔp fǒn | ผมไม่ชอบฝน | I don't like rain. | original |
@@ -295,19 +295,19 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | lom | lom tîi chaai-hàat yen mâak | ลมที่ชายหาดเย็นมาก | The wind on the beach is very cool. | original |
 | lom | wan-níi mii lom yə́ | วันนี้มีลมเยอะ | It is very windy today. | original |
 | lom | lom nǎao rə̂əm maa | ลมหนาวเริ่มมา | The cold wind is starting to come. | original |
-| mêek | wan-níi mii mêek lɛ́ aa-gàat yen sà-baai kráp | วันนี้มีเมฆและอากาศเย็นสบายครับ | It's cloudy and nice and cool today. | notes |
+| mêek | wan-níi mâi mii mêek | วันนี้ไม่มีเมฆ | There are no clouds today. | original |
 | mêek | mêek sǐi-kǎao lɛ́ yài | เมฆสีขาวและใหญ่ | The cloud is white and big. | original |
 | mêek | mêek sǐi-dam, fǒn jà dtòk | เมฆสีดำ ฝนจะตก | The clouds are black. It's going to rain. | original |
 | dɛ̀ɛt | wan-níi mii dɛ̀ɛt | วันนี้มีแดด | It is sunny today. | original |
 | dɛ̀ɛt | dɛ̀ɛt tîi chaai-hàat rɔ́ɔn mâak | แดดที่ชายหาดร้อนมาก | The sun is very hot on the beach. | original |
 | dɛ̀ɛt | mɛɛo chɔ̂ɔp nɔɔn nai dɛ̀ɛt | แมวชอบนอนในแดด | Cats like sleeping in the sun. | original |
-| aa-gàat | wan-níi aa-gàat tîi-nân bpen yang-ngai kráp | วันนี้อากาศที่นั่นเป็นยังไงครับ | How is the weather there today? | notes |
+| aa-gàat | aa-gàat tîi grung-têep rɔ́ɔn túk wan | อากาศที่กรุงเทพฯร้อนทุกวัน | The weather in Bangkok is hot every day. | original |
 | aa-gàat | aa-gàat wan-níi dii mâak | อากาศวันนี้ดีมาก | The weather is very good today. | original |
 | aa-gàat | pǒm chɔ̂ɔp aa-gàat tîi chiang-mài | ผมชอบอากาศที่เชียงใหม่ | I like the weather in Chiang Mai. | original |
 | sà-baai | soo-faa dtua níi sà-baai mâak | โซฟาตัวนี้สบายมาก | This sofa is very comfortable. | original |
 | sà-baai | wan-níi aa-gàat yen sà-baai | วันนี้อากาศเย็นสบาย | Today it is pleasantly cool. | original |
 | sà-baai | dtiang tîi roong-rɛɛm sà-baai mǎi kráp | เตียงที่โรงแรมสบายไหมครับ | Is the bed at the hotel comfortable? | original |
-| kɔ̂n-kâang | wan-níi aa-gàat kɔ̂n-kâang rɔ́ɔn kráp | วันนี้อากาศค่อนข้างร้อนครับ | It's quite hot today. | notes |
+| kɔ̂n-kâang | bâan kɔ̌ɔng kǎo kɔ̂n-kâang yài | บ้านของเขาค่อนข้างใหญ่ | His house is quite big. | original |
 | kɔ̂n-kâang | roong-rɛɛm níi kɔ̂n-kâang pɛɛng | โรงแรมนี้ค่อนข้างแพง | This hotel is quite expensive. | original |
 | kɔ̂n-kâang | paa-sǎa tai kɔ̂n-kâang yâak | ภาษาไทยค่อนข้างยาก | Thai is quite difficult. | original |
 | gəən-bpai | aa-hǎan níi pèt gəən-bpai | อาหารนี้เผ็ดเกินไป | This food is too spicy. | original |
@@ -328,9 +328,9 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | sà-nìt | kǎo bpen pʉ̂an sà-nìt kɔ̌ɔng pǒm | เขาเป็นเพื่อนสนิทของผม | He is my close friend. | original |
 | sà-nìt | pǒm mii pʉ̂an sà-nìt sɔ̌ɔng kon | ผมมีเพื่อนสนิทสองคน | I have two close friends. | original |
 | sà-nìt | pǒm sà-nìt gàp pîi-sǎao | ผมสนิทกับพี่สาว | I'm close to my older sister. | original |
-| pɔ̂ɔ | pɔ̂ɔ kɔ̌ɔng pǒm bpen nák-tú-rá-gìt kráp | พ่อของผมเป็นนักธุรกิจครับ | My father is a businessman. | notes |
+| pɔ̂ɔ | pɔ̂ɔ kɔ̌ɔng kǎo sǔung mâak | พ่อของเขาสูงมาก | Her father is very tall. | original |
 | pɔ̂ɔ | pɔ̂ɔ gam-lang àan nǎng-sʉ̌ʉ | พ่อกำลังอ่านหนังสือ | Dad is reading a book. | original |
-| pɔ̂ɔ | pɔ̂ɔ kɔ̌ɔng kun tam ngaan à-rai kráp | พ่อของคุณทำงานอะไรครับ | What is your father's job? | notes |
+| pɔ̂ɔ | pɔ̂ɔ bpai tam-ngaan túk wan | พ่อไปทำงานทุกวัน | Dad goes to work every day. | original |
 | mɛ̂ɛ | mɛ̂ɛ kɔ̌ɔng pǒm tam-aa-hǎan à-rɔ̀i mâak | แม่ของผมทำอาหารอร่อยมาก | My mother cooks very well. | original |
 | mɛ̂ɛ | mɛ̂ɛ tam-aa-hǎan túk wan | แม่ทำอาหารทุกวัน | Mum cooks every day. | original |
 | mɛ̂ɛ | mɛ̂ɛ kɔ̌ɔng pǒm bpen nák-don-dtrii kráp | แม่ของผมเป็นนักดนตรีครับ | My mother is a musician. | original |
@@ -340,10 +340,10 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | nɔ́ɔng | pǒm mii nɔ́ɔng nʉ̀ng kon | ผมมีน้องหนึ่งคน | I have one younger sibling. | original |
 | nɔ́ɔng | nɔ́ɔng kɔ̌ɔng pǒm gam-lang rian tîi má-hǎa-wít-tá-yaa-lai | น้องของผมกำลังเรียนที่มหาวิทยาลัย | My younger sibling is studying at university. | original |
 | nɔ́ɔng | pǒm dtɔ̂ng chûai nɔ́ɔng tam gaan-bâan | ผมต้องช่วยน้องทำการบ้าน | I have to help my younger sibling do homework. | original |
-| pîi-nɔ́ɔng | pǒm mâi mii pîi-nɔ́ɔng kráp | ผมไม่มีพี่น้องครับ | I don't have any siblings. | notes |
-| pîi-nɔ́ɔng | kǎo mii pîi-nɔ́ɔng gìi kon | เขามีพี่น้องกี่คน | How many siblings does he have? | notes |
-| pîi-nɔ́ɔng | kun mii pîi-nɔ́ɔng mǎi kráp | คุณมีพี่น้องไหมครับ | Do you have any siblings? | notes |
-| pîi-sǎao | kǎo mii pîi-sǎao mǎi | เขามีพี่สาวไหม | Does he have an older sister? | notes |
+| pîi-nɔ́ɔng | pîi-nɔ́ɔng kɔ̌ɔng pǒm jai-dii túk kon | พี่น้องของผมใจดีทุกคน | My brothers and sisters are all kind. | original |
+| pîi-nɔ́ɔng | pîi-nɔ́ɔng kɔ̌ɔng kun yùu tîi-nǎi kráp | พี่น้องของคุณอยู่ที่ไหนครับ | Where are your brothers and sisters? | original |
+| pîi-nɔ́ɔng | pǒm mii pîi-nɔ́ɔng sìi kon | ผมมีพี่น้องสี่คน | I have four brothers and sisters. | original |
+| pîi-sǎao | pîi-sǎao kɔ̌ɔng kǎo sǔai mâak | พี่สาวของเขาสวยมาก | His older sister is very beautiful. | original |
 | pîi-sǎao | pîi-sǎao kɔ̌ɔng pǒm bpen mɔ̌ɔ | พี่สาวของผมเป็นหมอ | My older sister is a doctor. | original |
 | pîi-sǎao | kǎo bpai-tîao tá-lee gàp pîi-sǎao | เขาไปเที่ยวทะเลกับพี่สาว | She is going to the sea with her older sister. | original |
 | nɔ́ɔng-sǎao | pǒm mii nɔ́ɔng-sǎao nʉ̀ng kon kráp | ผมมีน้องสาวหนึ่งคนครับ | I have one younger sister. | original |
@@ -355,19 +355,19 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | nɔ́ɔng-chaai | pǒm mii nɔ́ɔng-chaai sɔ̌ɔng kon | ผมมีน้องชายสองคน | I have two younger brothers. | original |
 | nɔ́ɔng-chaai | nɔ́ɔng-chaai kɔ̌ɔng pǒm chɔ̂ɔp lên fút-bɔn | น้องชายของผมชอบเล่นฟุตบอล | My younger brother likes playing football. | original |
 | nɔ́ɔng-chaai | nɔ́ɔng-chaai kɔ̌ɔng kǎo bpen nák-rian | น้องชายของเขาเป็นนักเรียน | Her younger brother is a student. | original |
-| lûuk | lûuk kɔ̌ɔng kun rian-jòp rʉ́-yang kráp | ลูกของคุณเรียนจบรึยังครับ | Has your child graduated yet? | original |
+| lûuk | lûuk kɔ̌ɔng pûak-kǎo rian gèng | ลูกของพวกเขาเรียนเก่ง | Their child is good at school. | original |
 | lûuk | kǎo mâi mii lûuk | เขาไม่มีลูก | She has no children. | original |
 | lûuk | pǒm mii lûuk sɔ̌ɔng kon | ผมมีลูกสองคน | I have two children. | original |
-| lûuk-sǎao | lûuk-sǎao kɔ̌ɔng kun aa-yú tâo-rài kráp | ลูกสาวของคุณอายุเท่าไหร่ครับ | How old is your daughter? | original |
+| lûuk-sǎao | lûuk-sǎao kɔ̌ɔng pûak-kǎo nâa-rák mâak | ลูกสาวของพวกเขาน่ารักมาก | Their daughter is very cute. | original |
 | lûuk-sǎao | lûuk-sǎao kɔ̌ɔng pǒm rian bpia-noo | ลูกสาวของผมเรียนเปียโน | My daughter is learning piano. | original |
 | lûuk-sǎao | kǎo mii lûuk-sǎao nʉ̀ng kon | เขามีลูกสาวหนึ่งคน | He has one daughter. | original |
-| lûuk-chaai | dtɔɔn-níi kǎo mii lûuk-chaai aa-yú hâa kùap | ตอนนี้เขามีลูกชายอายุห้าขวบ | Now he has a five-year-old son. | notes |
+| lûuk-chaai | lûuk-chaai kɔ̌ɔng kǎo chɔ̂ɔp lên fút-bɔn | ลูกชายของเขาชอบเล่นฟุตบอล | Her son likes playing football. | original |
 | lûuk-chaai | lûuk-chaai kɔ̌ɔng pǒm bpen tá-hǎan | ลูกชายของผมเป็นทหาร | My son is a soldier. | original |
 | lûuk-chaai | lûuk-chaai kɔ̌ɔng kun chʉ̂ʉ à-rai kráp | ลูกชายของคุณชื่ออะไรครับ | What is your son's name? | original |
 | lǎan-sǎao | lǎan-sǎao kɔ̌ɔng pǒm nâa-rák mâak | หลานสาวของผมน่ารักมาก | My niece is very cute. | original |
 | lǎan-sǎao | lǎan-sǎao kɔ̌ɔng pǒm chɔ̂ɔp sǐi-chom-puu | หลานสาวของผมชอบสีชมพู | My niece likes pink. | original |
 | lǎan-sǎao | pǒm mii lǎan-sǎao nʉ̀ng kon | ผมมีหลานสาวหนึ่งคน | I have one niece. | original |
-| lǎan-chaai | lǎan-chaai kɔ̌ɔng pǒm aa-yú sìi kùap | หลานชายของผมอายุสี่ขวบ | My nephew is four years old. | original |
+| lǎan-chaai | lǎan-chaai kɔ̌ɔng pǒm yàak bpen mɔ̌ɔ | หลานชายของผมอยากเป็นหมอ | My nephew wants to be a doctor. | original |
 | lǎan-chaai | pǒm lên fút-bɔn gàp lǎan-chaai | ผมเล่นฟุตบอลกับหลานชาย | I play football with my nephew. | original |
 | lǎan-chaai | kǎo mii lǎan-chaai sǎam kon | เขามีหลานชายสามคน | She has three nephews. | original |
 | bpùu | bpùu kɔ̌ɔng pǒm aa-yú bpɛ̀ɛt sìp bpii | ปู่ของผมอายุแปดสิบปี | My grandfather (father's father) is 80 years old. | original |
@@ -412,31 +412,31 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | kùap | lûuk-chaai kɔ̌ɔng pǒm aa-yú sǎam kùap | ลูกชายของผมอายุสามขวบ | My son is three years old. | original |
 | kùap | dèk kon níi aa-yú gìi kùap kráp | เด็กคนนี้อายุกี่ขวบครับ | How old is this child? | original |
 | kùap | lǎan-sǎao aa-yú hòk kùap | หลานสาวอายุหกขวบ | My niece is six years old. | original |
-| dtɛ̀ng-ngaan | kun dtɛ̀ng-ngaan rʉ́-yang kráp | คุณแต่งงานรึยังครับ | Are you married yet? | notes |
-| dtɛ̀ng-ngaan | pǒm yang mâi dtɛ̀ng-ngaan kráp | ผมยังไม่แต่งงานครับ | I'm not married yet. | notes |
+| dtɛ̀ng-ngaan | fɛɛn kɔ̌ɔng pǒm yàak dtɛ̀ng-ngaan | แฟนของผมอยากแต่งงาน | My partner wants to get married. | original |
+| dtɛ̀ng-ngaan | pûak-rao dtɛ̀ng-ngaan bpii tîi-lɛ́ɛo | พวกเราแต่งงานปีที่แล้ว | We got married last year. | original |
 | dtɛ̀ng-ngaan | pûak-kǎo jà dtɛ̀ng-ngaan dʉan nâa | พวกเขาจะแต่งงานเดือนหน้า | They will get married next month. | original |
 | dtɛ̀ng-ngaan-lɛ́ɛo | kǎo dtɛ̀ng-ngaan-lɛ́ɛo | เขาแต่งงานแล้ว | He is married. | original |
 | dtɛ̀ng-ngaan-lɛ́ɛo | pîi-sǎao kɔ̌ɔng pǒm dtɛ̀ng-ngaan-lɛ́ɛo | พี่สาวของผมแต่งงานแล้ว | My older sister is married. | original |
 | dtɛ̀ng-ngaan-lɛ́ɛo | pûak-kǎo dtɛ̀ng-ngaan-lɛ́ɛo | พวกเขาแต่งงานแล้ว | They are married. | original |
-| rʉ́-yang | kun gin kâao rʉ́-yang | คุณกินข้าวรึยัง | Have you eaten yet? | notes |
-| rʉ́-yang | kun mii fɛɛn rʉ́-yang | คุณมีแฟนรึยัง | Do you have a boyfriend or girlfriend yet? | notes |
-| rʉ́-yang | kǎo mii lûuk rʉ́-yang | เขามีลูกรึยัง | Does he have children yet? | notes |
+| rʉ́-yang | kun àap-náam rʉ́-yang kráp | คุณอาบน้ำรึยังครับ | Have you showered yet? | original |
+| rʉ́-yang | gaan-bâan sèt rʉ́-yang kráp | การบ้านเสร็จรึยังครับ | Is the homework finished yet? | original |
+| rʉ́-yang | kruu maa rʉ́-yang kráp | ครูมารึยังครับ | Has the teacher come yet? | original |
 | rian-jòp | pǒm rian-jòp lɛ́ɛo | ผมเรียนจบแล้ว | I have graduated. | original |
 | rian-jòp | kǎo jà rian-jòp bpii nâa | เขาจะเรียนจบปีหน้า | He will graduate next year. | original |
 | rian-jòp | lûuk-sǎao kɔ̌ɔng kǎo rian-jòp jàak má-hǎa-wít-tá-yaa-lai | ลูกสาวของเขาเรียนจบจากมหาวิทยาลัย | Her daughter graduated from university. | original |
-| sòot | kǎo sòot | เขาโสด | She is single. | notes |
+| sòot | pîi-chaai kɔ̌ɔng pǒm sòot | พี่ชายของผมโสด | My older brother is single. | original |
 | sòot | pǒm yang sòot yùu | ผมยังโสดอยู่ | I am still single. | original |
 | sòot | pʉ̂an kɔ̌ɔng kun sòot mǎi kráp | เพื่อนของคุณโสดไหมครับ | Is your friend single? | original |
-| lə̂ək-gan | pûak-kǎo lə̂ək-gan lɛ́ɛo | พวกเขาเลิกกันแล้ว | They broke up. | notes |
+| lə̂ək-gan | kǎo lə̂ək-gan gàp fɛɛn lɛ́ɛo | เขาเลิกกันกับแฟนแล้ว | She has broken up with her partner. | original |
 | lə̂ək-gan | tam-mai pûak-kǎo lə̂ək-gan kráp | ทำไมพวกเขาเลิกกันครับ | Why did they break up? | original |
 | lə̂ək-gan | pǒm gàp fɛɛn lə̂ək-gan dʉan tîi-lɛ́ɛo | ผมกับแฟนเลิกกันเดือนที่แล้ว | My partner and I broke up last month. | original |
-| yàa | pûak-kǎo yàa lɛ́ɛo | พวกเขาหย่าแล้ว | They are divorced. | original |
+| yàa | kǎo yàa sɔ̌ɔng kráng lɛ́ɛo | เขาหย่าสองครั้งแล้ว | He has been divorced twice. | original |
 | yàa | pɔ̂ɔ gàp mɛ̂ɛ yàa bpii tîi-lɛ́ɛo | พ่อกับแม่หย่าปีที่แล้ว | Dad and Mum divorced last year. | original |
 | yàa | kǎo mâi yàak yàa | เขาไม่อยากหย่า | She doesn't want to divorce. | original |
 | nák-rian | nák-rian gam-lang àan nǎng-sʉ̌ʉ | นักเรียนกำลังอ่านหนังสือ | The student is reading a book. | original |
 | nák-rian | nai hɔ̂ng-rian mii nák-rian sìp kon | ในห้องเรียนมีนักเรียนสิบคน | There are ten students in the classroom. | original |
 | nák-rian | pǒm bpen nák-rian kráp | ผมเป็นนักเรียนครับ | I am a student. | original |
-| nák-tú-rá-gìt | pɔ̂ɔ kɔ̌ɔng kǎo bpen nák-tú-rá-gìt | พ่อของเขาเป็นนักธุรกิจ | His father is a businessman. | original |
+| nák-tú-rá-gìt | kǎo yàak bpen nák-tú-rá-gìt | เขาอยากเป็นนักธุรกิจ | She wants to be a businesswoman. | original |
 | nák-tú-rá-gìt | nák-tú-rá-gìt yûng túk wan | นักธุรกิจยุ่งทุกวัน | The businesswoman is busy every day. | original |
 | nák-tú-rá-gìt | nák-tú-rá-gìt kon níi ruai mâak | นักธุรกิจคนนี้รวยมาก | This businessman is very rich. | original |
 | nák-don-dtrii | pîi-chaai kɔ̌ɔng pǒm bpen nák-don-dtrii | พี่ชายของผมเป็นนักดนตรี | My older brother is a musician. | original |
@@ -445,13 +445,13 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | nák-kǐan | kǎo bpen nák-kǐan kráp | เขาเป็นนักเขียนครับ | She is a writer. | original |
 | nák-kǐan | nák-kǐan gam-lang kǐan nǎng-sʉ̌ʉ mài | นักเขียนกำลังเขียนหนังสือใหม่ | The writer is writing a new book. | original |
 | nák-kǐan | pǒm chɔ̂ɔp nǎng-sʉ̌ʉ kɔ̌ɔng nák-kǐan kon níi | ผมชอบหนังสือของนักเขียนคนนี้ | I like this writer's books. | original |
-| mɔ̌ɔ | pǒm bpen mɔ̌ɔ | ผมเป็นหมอ | I am a doctor. | notes |
+| mɔ̌ɔ | mɔ̌ɔ kon níi jai-dii mâak | หมอคนนี้ใจดีมาก | This doctor is very kind. | original |
 | mɔ̌ɔ | mɔ̌ɔ tam-ngaan tîi roong-pá-yaa-baan | หมอทำงานที่โรงพยาบาล | The doctor works at the hospital. | original |
 | mɔ̌ɔ | kun dtɔ̂ng bpai jəə mɔ̌ɔ | คุณต้องไปเจอหมอ | You have to go and see a doctor. | original |
 | mɔ̌ɔ-fan | pǒm mâi chɔ̂ɔp bpai jəə mɔ̌ɔ-fan | ผมไม่ชอบไปเจอหมอฟัน | I don't like going to the dentist. | original |
 | mɔ̌ɔ-fan | mɔ̌ɔ-fan kon níi jai-dii mâak | หมอฟันคนนี้ใจดีมาก | This dentist is very kind. | original |
 | mɔ̌ɔ-fan | prûng-níi pǒm dtɔ̂ng bpai jəə mɔ̌ɔ-fan | พรุ่งนี้ผมต้องไปเจอหมอฟัน | I have to see the dentist tomorrow. | original |
-| pá-yaa-baan | pǒm bpen pá-yaa-baan kráp | ผมเป็นพยาบาลครับ | I am a nurse. | notes |
+| pá-yaa-baan | pîi-sǎao kɔ̌ɔng kǎo bpen pá-yaa-baan | พี่สาวของเขาเป็นพยาบาล | His older sister is a nurse. | original |
 | pá-yaa-baan | pá-yaa-baan tîi roong-pá-yaa-baan jai-dii mâak | พยาบาลที่โรงพยาบาลใจดีมาก | The nurses at the hospital are very kind. | original |
 | pá-yaa-baan | pá-yaa-baan tam-ngaan dtɔɔn-glaang-kʉʉn | พยาบาลทำงานตอนกลางคืน | The nurse works at night. | original |
 | dtam-rùat | dtam-rùat yùu kâang-nâa tá-naa-kaan | ตำรวจอยู่ข้างหน้าธนาคาร | The police officer is in front of the bank. | original |
@@ -487,8 +487,8 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | châang-dtàt-pǒm | pɔ̂ɔ kɔ̌ɔng pǒm bpen châang-dtàt-pǒm | พ่อของผมเป็นช่างตัดผม | My father is a hairdresser. | original |
 | châang-dtàt-pǒm | pǒm chɔ̂ɔp châang-dtàt-pǒm kon níi | ผมชอบช่างตัดผมคนนี้ | I like this hairdresser. | original |
 | châang-dtàt-pǒm | châang-dtàt-pǒm kon níi gèng mâak | ช่างตัดผมคนนี้เก่งมาก | This hairdresser is very good. | original |
-| dtaa | dtaa kɔ̌ɔng kǎo sǐi à-rai kráp | ตาของเขาสีอะไรครับ | What colour are his eyes? | notes |
-| dtaa | dtaa kɔ̌ɔng kǎo sǐi-kǐao kráp | ตาของเขาสีเขียวครับ | His eyes are green. | notes |
+| dtaa | dtaa kɔ̌ɔng dèk yài lɛ́ nâa-rák | ตาของเด็กใหญ่และน่ารัก | The child's eyes are big and cute. | original |
+| dtaa | kǎo mii dtaa sǐi-nám-dtaan | เขามีตาสีน้ำตาล | She has brown eyes. | original |
 | dtaa | dtaa kɔ̌ɔng mɛɛo sǔai | ตาของแมวสวย | The cat's eyes are beautiful. | original |
 | bpàak | bpàak kɔ̌ɔng kǎo lék | ปากของเขาเล็ก | Her mouth is small. | original |
 | bpàak | bpàak kɔ̌ɔng dèk sòk-gà-bpròk | ปากของเด็กสกปรก | The child's mouth is dirty. | original |
@@ -496,8 +496,8 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | pǐu | pǐu kɔ̌ɔng kǎo sǔai mâak | ผิวของเขาสวยมาก | Her skin is very beautiful. | original |
 | pǐu | rʉ́-duu-nǎao pǐu kɔ̌ɔng pǒm hɛ̂ɛng | ฤดูหนาวผิวของผมแห้ง | In winter my skin is dry. | original |
 | pǐu | kǎo mii pǐu dii | เขามีผิวดี | He has good skin. | original |
-| pǒm | kǎo mii pǒm sǐi à-rai kráp | เขามีผมสีอะไรครับ | What colour hair does she have? | notes |
-| pǒm | kǎo mii pǒm sǐi-dɛɛng kráp | เขามีผมสีแดงครับ | She has red hair. | notes |
+| pǒm | pǒm kɔ̌ɔng kruu sǐi-dam | ผมของครูสีดำ | The teacher's hair is black. | original |
+| pǒm | fɛɛn kɔ̌ɔng kǎo mii pǒm sân | แฟนของเขามีผมสั้น | His partner has short hair. | original |
 | pǒm | pǒm kɔ̌ɔng kǎo yaao mâak | ผมของเขายาวมาก | Her hair is very long. | original |
 | jà-mùuk | jà-mùuk kɔ̌ɔng kǎo lék lɛ́ nâa-rák | จมูกของเขาเล็กและน่ารัก | Her nose is small and cute. | original |
 | jà-mùuk | mǎa mii jà-mùuk sǐi-dam | หมามีจมูกสีดำ | The dog has a black nose. | original |
@@ -508,7 +508,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | nâa | nâa kɔ̌ɔng dèk sòk-gà-bpròk | หน้าของเด็กสกปรก | The child's face is dirty. | original |
 | nâa | nâa kɔ̌ɔng kǎo sǔai | หน้าของเขาสวย | Her face is pretty. | original |
 | nâa | kǎo chét nâa | เขาเช็ดหน้า | He is wiping his face. | original |
-| nâa-dtaa | kǎo nâa-dtaa bpen yang-ngai | เขาหน้าตาเป็นยังไง | What does she look like? (face) | notes |
+| nâa-dtaa | pʉ̂an mài kɔ̌ɔng kun nâa-dtaa bpen yang-ngai kráp | เพื่อนใหม่ของคุณหน้าตาเป็นยังไงครับ | What does your new friend look like? (face) | original |
 | nâa-dtaa | kǎo nâa-dtaa dii | เขาหน้าตาดี | He is good-looking. | original |
 | nâa-dtaa | fɛɛn kɔ̌ɔng kun nâa-dtaa bpen yang-ngai kráp | แฟนของคุณหน้าตาเป็นยังไงครับ | What does your partner look like? (face) | original |
 | rûup-râang | kǎo mii rûup-râang dii | เขามีรูปร่างดี | She has a good figure. | original |
@@ -520,12 +520,12 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | nám-nàk | nám-nàk kɔ̌ɔng kun tâo-rài kráp | น้ำหนักของคุณเท่าไหร่ครับ | What is your weight? | original |
 | nám-nàk | nám-nàk kɔ̌ɔng pǒm hòk sìp gì-loo-gram | น้ำหนักของผมหกสิบกิโลกรัม | My weight is 60 kilograms. | original |
 | nám-nàk | pǒm yàak lót nám-nàk | ผมอยากลดน้ำหนัก | I want to lose weight. | original |
-| nàk | pǒm nàk hâa sìp hâa gì-loo-gram kráp | ผมหนักห้าสิบห้ากิโลกรัมครับ | I weigh 55 kilograms. | notes |
+| nàk | glɔ̀ng níi nàk gwàa grà-bpǎo | กล่องนี้หนักกว่ากระเป๋า | This box is heavier than the bag. | original |
 | nàk | grà-bpǎo bai níi nàk mâak | กระเป๋าใบนี้หนักมาก | This bag is very heavy. | original |
-| nàk | kǎo nàk tâo-rài kráp | เขาหนักเท่าไหร่ครับ | How much does he weigh? | notes |
-| sen-dtì-méet | pǒm sǔung nʉ̀ng rɔ́ɔi jèt sìp sen-dtì-méet kráp | ผมสูงหนึ่งร้อยเจ็ดสิบเซนติเมตรครับ | I am 170 centimetres tall. | notes |
-| sen-dtì-méet | kǎo sǔung nʉ̀ng rɔ́ɔi bpɛ̀ɛt sìp sɔ̌ɔng sen-dtì-méet kráp | เขาสูงหนึ่งร้อยแปดสิบสองเซนติเมตรครับ | He is 182 centimetres tall. | notes |
+| nàk | nǎng-sʉ̌ʉ sìp lêm nàk mâak | หนังสือสิบเล่มหนักมาก | Ten books are very heavy. | original |
+| sen-dtì-méet | pîi-chaai kɔ̌ɔng pǒm sǔung nʉ̀ng rɔ́ɔi gâao sìp sen-dtì-méet | พี่ชายของผมสูงหนึ่งร้อยเก้าสิบเซนติเมตร | My older brother is 190 centimetres tall. | original |
+| sen-dtì-méet | pǒm kɔ̌ɔng kǎo yaao hòk sìp sen-dtì-méet | ผมของเขายาวหกสิบเซนติเมตร | Her hair is 60 centimetres long. | original |
 | sen-dtì-méet | dtó yaao nʉ̀ng rɔ́ɔi yîi-sìp sen-dtì-méet | โต๊ะยาวหนึ่งร้อยยี่สิบเซนติเมตร | The table is 120 centimetres long. | original |
-| gì-loo-gram | kǎo nàk bpɛ̀ɛt sìp gì-loo-gram kráp | เขาหนักแปดสิบกิโลกรัมครับ | He weighs 80 kilograms. | notes |
+| gì-loo-gram | mǔu dtua níi nàk sɔ̌ɔng rɔ́ɔi gì-loo-gram | หมูตัวนี้หนักสองร้อยกิโลกรัม | This pig weighs 200 kilograms. | original |
 | gì-loo-gram | mǎa kɔ̌ɔng pǒm nàk yîi-sìp gì-loo-gram | หมาของผมหนักยี่สิบกิโลกรัม | My dog weighs 20 kilograms. | original |
 | gì-loo-gram | grà-bpǎo nàk sìp gì-loo-gram | กระเป๋าหนักสิบกิโลกรัม | The bag weighs 10 kilograms. | original |
