@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+__pycache__/
+# School material never goes in the repo
+*.csv
+*.pdf
+*.gsheet
