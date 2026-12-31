@@ -28,6 +28,7 @@ To see the pace over 30 days with 90% correct answers: `SHOW_PACE=1 npx vitest r
 - `content/lessons.json`: the lesson titles.
 - `content/fillers.json`: very common small words. One card and one question each, and they don't count in the totals.
 - `content/emoji.json`: pictures for the word cards. Those of `content/games/food.json` are used too.
+- `content/order.json`: the order of the words when practising everything (`reports/new-order.md` shows it with the meanings). Chosen lessons follow the order of the lessons.
 - `content/overrides.json`: corrections by hand, as `{"word-id": {"paiboon": "..."}}`. They always win.
 - `content/sentences/level-1.json`, `-2`, `-3`: 3 sentences per word, written with word ids, so correcting a word corrects its sentences. `{I}`, `{polite}` and `{politeQ}` follow the speaker's gender, a comma is a pause.
 - `reports/m5-level-1.md`, `-2`, `-3`: every sentence in Paiboon, Thai and English, for proofreading.
