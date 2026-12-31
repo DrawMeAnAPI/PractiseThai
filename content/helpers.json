@@ -1,4 +1,6 @@
 [
   {"id": "sam", "thai": "แซม", "paiboon": "sɛɛm", "spoken": null, "english": "Sam (a name)"},
-  {"id": "ing-end", "thai": "อยู่", "paiboon": "yùu", "spoken": null, "english": "-ing (still going on)"}
+  {"id": "ing-end", "thai": "อยู่", "paiboon": "yùu", "spoken": null, "english": "-ing (still going on)"},
+  {"id": "midnight", "thai": "เที่ยงคืน", "paiboon": "tîang-kʉʉn", "spoken": null, "english": "midnight"},
+  {"id": "evening", "thai": "เย็น", "paiboon": "yen", "spoken": null, "english": "late afternoon, evening"}
 ]

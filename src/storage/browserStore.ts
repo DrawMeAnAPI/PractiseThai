@@ -1,4 +1,4 @@
-import { emptyData, isSaveData, type Store } from './store'
+import { emptyData, readSaveData, type Store } from './store'
 
 const KEY = 'practise-thai'
 
@@ -9,8 +9,8 @@ export function browserStore(storage: Pick<Storage, 'getItem' | 'setItem'> = loc
       const raw = storage.getItem(KEY)
       if (raw === null) return emptyData()
       try {
-        const data: unknown = JSON.parse(raw)
-        if (isSaveData(data)) return data
+        const data = readSaveData(JSON.parse(raw))
+        if (data) return data
       } catch {
         // handled below
       }
