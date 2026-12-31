@@ -1,5 +1,5 @@
 import { shuffle, type Random } from './choices'
-import { ALL_TIMES, formatClock, partOfDay, spokenTime, type ClockTime } from './clock'
+import { ALL_TIMES, describeTime, spokenTime, type ClockTime } from './clock'
 import type { Content, Helper } from './types'
 
 export type GameId = 'colours' | 'food' | 'time' | 'days' | 'months'
@@ -81,7 +81,7 @@ export function gameItems(game: GameId, content: Content, games: GameContent): G
           thai: words.map((w) => w.thai).join(''),
           paiboon: words.map((w) => w.paiboon).join(' '),
           spoken: null,
-          english: `${formatClock(time)} ${partOfDay(time.hour)}`,
+          english: describeTime(time),
           picture: { kind: 'clock', time },
           notWith: [],
           kind: game,

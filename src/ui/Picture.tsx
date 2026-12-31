@@ -7,7 +7,7 @@ export function PictureView({ picture, label }: { picture: Picture; label: strin
   return (
     <span className="clock">
       <ClockFace time={picture.time} />
-      <span className="clock-part">{partOfDay(picture.time.hour)}</span>
+      <span className="clock-part">{partOfDay(picture.time)}</span>
     </span>
   )
 }

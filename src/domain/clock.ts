@@ -25,7 +25,9 @@ export function spokenTime({ hour, minute }: ClockTime): string[] {
 }
 
 /** Shown with every clock: 8:00 alone could be morning or evening. */
-export function partOfDay(hour: number): string {
+export function partOfDay({ hour, minute }: ClockTime): string {
+  if (minute === 0 && hour === 0) return 'midnight'
+  if (minute === 0 && hour === 12) return 'noon'
   if (hour < 6 || hour >= 19) return 'at night'
   if (hour < 12) return 'in the morning'
   if (hour < 16) return 'in the afternoon'
@@ -33,6 +35,12 @@ export function partOfDay(hour: number): string {
 }
 
 export const formatClock = ({ hour, minute }: ClockTime) => `${hour % 12 || 12}:${String(minute).padStart(2, '0')}`
+
+/** "8:00 in the morning", but only "noon" and "midnight". */
+export function describeTime(time: ClockTime): string {
+  const part = partOfDay(time)
+  return part === 'noon' || part === 'midnight' ? part : `${formatClock(time)} ${part}`
+}
 
 /** Every hour and half hour, except 6:30. */
 export const ALL_TIMES: ClockTime[] = Array.from({ length: 48 }, (_, i): ClockTime => ({ hour: Math.floor(i / 2), minute: i % 2 ? 30 : 0 }))
