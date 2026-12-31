@@ -427,7 +427,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | sòot | pîi-chaai kɔ̌ɔng pǒm sòot | พี่ชายของผมโสด | My older brother is single. | original |
 | sòot | pǒm yang sòot yùu | ผมยังโสดอยู่ | I am still single. | original |
 | sòot | pʉ̂an kɔ̌ɔng kun sòot mǎi kráp | เพื่อนของคุณโสดไหมครับ | Is your friend single? | original |
-| lə̂ək-gan | kǎo lə̂ək-gan gàp fɛɛn lɛ́ɛo | เขาเลิกกันกับแฟนแล้ว | She has broken up with her partner. | original |
+| lə̂ək-gan | pʉ̂an kɔ̌ɔng pǒm gàp fɛɛn lə̂ək-gan lɛ́ɛo | เพื่อนของผมกับแฟนเลิกกันแล้ว | My friend and her partner have broken up. | original |
 | lə̂ək-gan | tam-mai pûak-kǎo lə̂ək-gan kráp | ทำไมพวกเขาเลิกกันครับ | Why did they break up? | original |
 | lə̂ək-gan | pǒm gàp fɛɛn lə̂ək-gan dʉan tîi-lɛ́ɛo | ผมกับแฟนเลิกกันเดือนที่แล้ว | My partner and I broke up last month. | original |
 | yàa | kǎo yàa sɔ̌ɔng kráng lɛ́ɛo | เขาหย่าสองครั้งแล้ว | He has been divorced twice. | original |
