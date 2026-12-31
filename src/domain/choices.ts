@@ -56,3 +56,20 @@ export function makeChoices(options: {
   if (picked.length < 4) throw new Error(`${sentence.id}: not enough wrong choices`)
   return shuffle(picked, random)
 }
+
+/**
+ * For a word that is only heard: 3 other meanings, of the same type of word when possible.
+ * Never a word that sounds the same or means nearly the same.
+ */
+export function makeMeaningChoices(target: Word, words: Word[], introduced: Set<string>, random: Random): Word[] {
+  const rank = (w: Word) => Number(!introduced.has(w.id)) * 4 + Number(w.pos !== target.pos) * 2 + Number(w.group !== target.group)
+  const sameSound = (a: Word, b: Word) => a.thai === b.thai || a.paiboon === b.paiboon || (a.spoken ?? a.paiboon) === (b.spoken ?? b.paiboon)
+  const candidates = shuffle(words.filter((w) => w.status === 'approved' && !w.filler), random).sort((a, b) => rank(a) - rank(b))
+  const picked: Word[] = [target]
+  for (const w of candidates) {
+    if (picked.length === 4) break
+    const clashes = picked.some((p) => p.id === w.id || p.english === w.english || sameSound(p, w) || p.confusableWith.includes(w.id) || w.confusableWith.includes(p.id))
+    if (!clashes) picked.push(w)
+  }
+  return shuffle(picked, random)
+}

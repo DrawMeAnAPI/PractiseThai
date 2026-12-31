@@ -39,6 +39,8 @@ export interface Sentence {
   choices?: string[]
   /** Words that would also be right here, never offered. */
   alsoFits?: string[]
+  /** 3 wrong words that don't fit even without the English: this sentence has one possible answer. */
+  alone?: string[]
 }
 
 export interface Lesson {

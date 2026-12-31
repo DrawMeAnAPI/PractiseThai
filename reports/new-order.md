@@ -1,4 +1,4 @@
-# New word order
+#     New word order
 
 For practising everything. Inside a chosen lesson or level, words keep the order of the lessons. A woman learns chǎn, kâ and pǒm, kráp in swapped places.
 
