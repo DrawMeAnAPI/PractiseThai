@@ -158,6 +158,8 @@ button.token:hover { background: var(--line); }
 .choice:hover:enabled, .choice[aria-pressed='true'] { border-color: var(--accent); }
 .choice:disabled { cursor: default; color: inherit; }
 .choice kbd { position: absolute; top: 0.6rem; left: 0.8rem; font: inherit; font-size: 0.9rem; color: var(--quiet); }
+.choice-meaning { font-size: 1.15rem; text-align: center; }
+.choice.faded .choice-meaning { color: var(--quiet); }
 .choice.right { border-color: var(--good); background: var(--good-bg); }
 .choice.wrong { border-color: var(--bad); background: var(--bad-bg); }
 .choice.faded { border-color: transparent; background: none; }

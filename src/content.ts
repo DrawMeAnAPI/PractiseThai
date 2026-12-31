@@ -10,6 +10,7 @@ import level1 from '../content/sentences/level-1.json'
 import level2 from '../content/sentences/level-2.json'
 import level3 from '../content/sentences/level-3.json'
 import words from '../content/words.json'
+import order from '../content/order.json'
 import type { GameContent } from './domain/games'
 import type { Content } from './domain/types'
 
@@ -17,7 +18,7 @@ const pictures: Record<string, string> = { ...Object.fromEntries(food.map((f) =>
 
 export const content = {
   lessons,
-  words: words.map((w) => ({ ...w, filler: fillers.includes(w.id), emoji: pictures[w.id] })),
+  words: words.map((w) => ({ ...w, place: order.indexOf(w.id) + 1, filler: fillers.includes(w.id), emoji: pictures[w.id] })),
   helpers,
   sentences: [...level1, ...level2, ...level3],
 } as Content

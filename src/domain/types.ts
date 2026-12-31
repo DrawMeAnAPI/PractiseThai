@@ -18,6 +18,8 @@ export interface Word extends Helper {
   classifiers: string[]
   confusableWith: string[]
   status: 'approved' | 'needsReview'
+  /** Place when practising everything. `order` is the place in the lessons. */
+  place: number
   /** Very common small word: one card and one question, then never the blank again. */
   filler?: boolean
   emoji?: string
@@ -37,6 +39,8 @@ export interface Sentence {
   choices?: string[]
   /** Words that would also be right here, never offered. */
   alsoFits?: string[]
+  /** 3 wrong words that don't fit even without the English: this sentence has one possible answer. */
+  alone?: string[]
 }
 
 export interface Lesson {

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { stopSpeech } from '../audio/speech'
-import { makeChoices } from '../domain/choices'
 import { orderedWords, sentencesOf } from '../domain/course'
+import { makeExercise } from '../domain/exercise'
 import { introduce, recordAnswer, type WordProgress } from '../domain/progress'
 import { resolveSentence, speakerOf, thaiText } from '../domain/sentence'
 import type { Outlook } from '../domain/practice'
@@ -37,6 +37,8 @@ export function SessionScreen(props: Props) {
   const [stepNumber, setStepNumber] = useState(0)
   const [right, setRight] = useState(0)
   const [answered, setAnswered] = useState(false)
+  /** For the rest of the session: no question that needs sound. */
+  const [silent, setSilent] = useState(false)
 
   useEffect(() => stopSpeech, [])
   useKeys({ Escape: onExit })
@@ -83,9 +85,11 @@ export function SessionScreen(props: Props) {
         />
       ) : (
         <Exercise
-          key={stepNumber}
+          key={`${stepNumber}-${silent}`}
           {...shared}
-          shown={progress[step.word.id].shown}
+          progress={progress[step.word.id]}
+          canListen={speak !== null && !silent}
+          onSilent={() => { stopSpeech(); setSilent(true) }}
           answered={answered}
           onAnswer={(correct) => answer(step.word, correct)}
           onNext={() => advance(session, progress)}
@@ -134,21 +138,20 @@ function Card({ content, gender, speak, introduced, word, onNext }: StepProps & 
   )
 }
 
-function Exercise({ content, gender, speak, introduced, word, shown, answered, onAnswer, onNext }: StepProps & {
-  shown: number
+function Exercise({ content, gender, speak, introduced, word, progress, canListen, onSilent, answered, onAnswer, onNext }: StepProps & {
+  progress: WordProgress
+  canListen: boolean
+  onSilent: () => void
   answered: boolean
   onAnswer: (correct: boolean) => void
   onNext: () => void
 }) {
   // Fixed for the whole question: answering changes the progress, not the sentence on screen.
-  const { sentence, parts, choices } = useMemo(() => {
-    const own = sentencesOf(word, content)
-    const sentence = own[shown % own.length]
-    const parts = resolveSentence(sentence, speakerOf(word, gender), content)
-    const used = parts.flatMap((p) => (p.kind === 'word' ? [p.entry.id] : []))
-    const choices = makeChoices({ target: word, sentence, used, words: orderedWords(content, gender), introduced, random: Math.random })
-    return { sentence, parts, choices }
-  }, [])
+  const { kind, sentence, parts, choices, hideEnglish } = useMemo(
+    () => makeExercise({ word, progress, canListen, content, gender, words: orderedWords(content, gender), introduced, random: Math.random }),
+    [],
+  )
+  const listening = kind === 'listen'
   const [picked, setPicked] = useState<Word | null>(null)
 
   const pick = (choice: Word | undefined) => {
@@ -156,7 +159,8 @@ function Exercise({ content, gender, speak, introduced, word, shown, answered, o
     setPicked(choice)
     onAnswer(choice.id === word.id)
   }
-  const play = speak && answered ? () => speak(thaiText(parts)) : undefined
+  const play = !speak ? undefined : answered ? () => speak(thaiText(parts)) : listening ? () => speak(word.thai) : undefined
+  useEffect(() => { if (listening) speak?.(word.thai) }, [])
   useKeys({
     '1': () => pick(choices[0]),
     '2': () => pick(choices[1]),
@@ -170,11 +174,18 @@ function Exercise({ content, gender, speak, introduced, word, shown, answered, o
   return (
     <>
       <section className="question">
-        <p className="label">Which word is missing?</p>
-        <Speaker word={word} />
-        <SentenceView parts={parts} target={word.id} blank={!answered} introduced={introduced} />
-        <p className="translation">{sentence.english}</p>
+        <p className="label">{listening ? 'Listen. What does it mean?' : 'Which word is missing?'}</p>
+        {(!listening || answered) && (
+          <>
+            <Speaker word={word} />
+            <SentenceView parts={parts} target={word.id} blank={!answered} introduced={introduced} />
+            {hideEnglish && !answered
+              ? <p className="quiet">The English comes after your answer.</p>
+              : <p className="translation">{sentence.english}</p>}
+          </>
+        )}
         {play && <PlayButton onPlay={play} />}
+        {listening && !answered && <button type="button" className="link" onClick={onSilent}>I can’t listen now</button>}
       </section>
       <div className="choices">
         {choices.map((choice, i) => {
@@ -188,7 +199,7 @@ function Exercise({ content, gender, speak, introduced, word, shown, answered, o
               onClick={(e) => { e.currentTarget.blur(); pick(choice) }}
             >
               <kbd>{i + 1}</kbd>
-              <Thai entry={choice} />
+              {listening ? <span className="choice-meaning">{choice.english}</span> : <Thai entry={choice} />}
             </button>
           )
         })}

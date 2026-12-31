@@ -174,7 +174,7 @@ describe('chosen lessons', () => {
   })
 
   it('teach nothing new when only doing the reviews due elsewhere', () => {
-    const { log } = play(known(others.slice(10, 13), start - 1), start, { from: others, mode: 'reviews' })
+    const { log } = play(known(others.filter((w) => !w.filler).slice(10, 13), start - 1), start, { from: others, mode: 'reviews' })
     expect(log.length).toBe(3)
     expect(log.every((l) => l.startsWith('exercise'))).toBe(true)
   })

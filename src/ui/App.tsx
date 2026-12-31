@@ -24,7 +24,11 @@ export function App({ store }: { store: Store }) {
   const { gender } = data
   const words = useMemo(() => (gender ? releasedWords(content, gender) : []), [gender])
 
-  const chosen = useMemo(() => chosenWords(words, data.lessons), [words, data.lessons])
+  // A choice of lessons follows the order of the lessons.
+  const chosen = useMemo(
+    () => (gender && data.lessons ? chosenWords(releasedWords(content, gender, 'order'), data.lessons) : words),
+    [gender, words, data.lessons],
+  )
   const others = useMemo(() => words.filter((w) => !chosen.includes(w)), [words, chosen])
 
   const update = (next: SaveData) => {
