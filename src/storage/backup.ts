@@ -1,5 +1,5 @@
 import { studyDay } from '../domain/progress'
-import { isSaveData, type SaveData } from './store'
+import { readSaveData, type SaveData } from './store'
 
 const APP = 'practise-thai'
 
@@ -21,9 +21,10 @@ export function readBackup(text: string): Backup {
   } catch {
     throw new Error('This file can’t be read. Choose a .json file exported from PractiseThai.')
   }
-  const { app, exportedAt, data } = (typeof value === 'object' && value !== null ? value : {}) as Record<string, unknown>
+  const { app, exportedAt, data: saved } = (typeof value === 'object' && value !== null ? value : {}) as Record<string, unknown>
   if (app !== APP || typeof exportedAt !== 'string' || Number.isNaN(Date.parse(exportedAt)))
     throw new Error('This file is not a PractiseThai export.')
-  if (!isSaveData(data)) throw new Error('This export is damaged, or comes from another version of the app.')
+  const data = readSaveData(saved)
+  if (!data) throw new Error('This export is damaged, or comes from another version of the app.')
   return { exportedAt, data }
 }

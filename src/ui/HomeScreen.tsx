@@ -5,11 +5,12 @@ import { describeReview, nextDue } from '../domain/stats'
 import type { Gender, Word } from '../domain/types'
 import { useKeys } from './useKeys'
 
-export function HomeScreen({ words, progress, gender, onStart, onGender, onProgress }: {
+export function HomeScreen({ words, progress, gender, onStart, onGames, onGender, onProgress }: {
   words: Word[]
   progress: Progress
   gender: Gender
   onStart: () => void
+  onGames: () => void
   onGender: () => void
   onProgress: () => void
 }) {
@@ -40,6 +41,7 @@ export function HomeScreen({ words, progress, gender, onStart, onGender, onProgr
         <div><dt>Learning</dt><dd>{learningCount(words, progress)}</dd></div>
         <div><dt>Known</dt><dd>{known}</dd></div>
       </dl>
+      <button type="button" className="secondary" onClick={onGames}>Mini-games</button>
       <button type="button" className="link" onClick={onProgress}>My progress and backup</button>
       <button type="button" className="link" onClick={onGender}>Sentences for a {gender === 'male' ? 'man' : 'woman'} · Change</button>
     </main>

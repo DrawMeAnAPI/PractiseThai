@@ -174,7 +174,52 @@ button.token:hover { background: var(--line); }
 .confirm { margin-top: 1rem; padding: 1rem 1.25rem; border: 1px solid var(--bad); border-radius: 0.75rem; background: var(--bad-bg); line-height: 1.5; }
 .danger { padding: 0.65rem 1.2rem; border: 0; border-radius: 0.75rem; background: var(--bad); color: var(--bg); font-weight: 600; }
 
+/* Mini-games */
+.menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.75rem; }
+.menu .choice { flex-direction: column; }
+.top.sticky { position: sticky; top: 0; z-index: 2; padding: 0.75rem 0; background: var(--bg); }
+.top.sticky h1 { flex: 1; }
+.top.sticky .primary { min-width: 8rem; }
+.swatch { display: inline-block; width: 6rem; height: 4rem; border-radius: 0.75rem; border: 1px solid var(--quiet); }
+.emoji { font-size: 3.25rem; line-height: 1.2; }
+.clock { display: inline-flex; flex-direction: column; align-items: center; gap: 0.35rem; }
+.clock svg { width: 6.5rem; height: 6.5rem; }
+.clock-part { font-weight: 600; }
+.clock-face { fill: var(--surface); stroke: var(--ink); stroke-width: 2.5; }
+.clock text { font-size: 10px; fill: var(--ink); }
+.hour-hand, .minute-hand { stroke: var(--ink); stroke-linecap: round; }
+.hour-hand { stroke-width: 5; }
+.minute-hand { stroke: var(--accent); stroke-width: 3; }
+.clock-centre { fill: var(--ink); }
+.big-picture .swatch { width: 12rem; height: 8rem; }
+.big-picture .emoji { font-size: 6.5rem; }
+.big-picture .clock svg { width: 11rem; height: 11rem; }
+.big-picture .clock-part { font-size: 1.2rem; }
+.english-prompt { font-size: 2.5rem; }
+.game-words, .missed ul { list-style: none; margin: 0; padding: 0; }
+.game-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); gap: 0.75rem; }
+.game-words li > * {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  width: 100%;
+  height: 100%;
+  padding: 1rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  text-align: center;
+}
+.game-words button:hover { border-color: var(--accent); }
+.game-words .paiboon { font-size: 1.2rem; }
+.game-words small { color: var(--quiet); font-size: 0.85rem; }
+.missed ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 2rem; margin-top: 1rem; }
+.missed li { display: flex; flex-direction: column; align-items: center; }
+
 @media (max-width: 30rem) {
+  .game-words { grid-template-columns: 1fr 1fr; }
   .words .paiboon { font-size: 1.1rem; }
   .words .review { display: none; }
   .paiboon { font-size: 1.35rem; }

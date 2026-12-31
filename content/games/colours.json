@@ -1,0 +1,14 @@
+[
+  {"word": "white", "hex": "#ffffff"},
+  {"word": "black", "hex": "#161616"},
+  {"word": "red", "hex": "#d62828"},
+  {"word": "yellow", "hex": "#ffd60a"},
+  {"word": "green", "hex": "#2a9d3f"},
+  {"word": "dark-blue", "hex": "#1d3a9e"},
+  {"word": "light-blue", "hex": "#7cc8f5"},
+  {"word": "orange-colour", "hex": "#f77f00"},
+  {"word": "grey", "hex": "#8d8d8d"},
+  {"word": "pink", "hex": "#f7a1c4"},
+  {"word": "purple", "hex": "#7b2cbf"},
+  {"word": "brown", "hex": "#7b4a21"}
+]

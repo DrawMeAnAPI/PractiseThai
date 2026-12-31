@@ -19,6 +19,7 @@ Pronunciations are partly from Wiktionary (CC BY-SA), through kaikki.org.
 - `content/overrides.json`: corrections by hand, as `{"word-id": {"paiboon": "..."}}`. They always win.
 - `content/sentences/level-1.json`: 3 sentences per word, written with word ids, so correcting a word corrects its sentences. `{I}`, `{polite}` and `{politeQ}` follow the speaker's gender, a comma is a pause.
 - `content/helpers.json`: words used in sentences but not taught.
+- `content/games/`: the colours, pictures, days and months of the mini-games.
 - `scripts/word_decisions.txt`: which words are taught, in which order.
 - `reports/m1-words.md`: corrections and doubtful words.
 
