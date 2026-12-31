@@ -7,7 +7,7 @@ A local web app to learn Thai words in full sentences, with Paiboon pronunciatio
     npm install
     npm run dev
 
-Then open http://localhost:5199. Always use this address: progress is saved in the browser, per address.
+Then open http://localhost:5199. Always use this address: progress is saved in the browser, per address. The progress page can export it to a file and import it again.
 
 Keys: 1 to 4 to answer, Enter for next, Space to listen, Escape to stop.
 

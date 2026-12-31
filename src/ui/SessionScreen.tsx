@@ -4,6 +4,7 @@ import { makeChoices } from '../domain/choices'
 import { orderedWords, sentencesOf } from '../domain/course'
 import { introduce, recordAnswer, type WordProgress } from '../domain/progress'
 import { resolveSentence, speakerOf, thaiText } from '../domain/sentence'
+import { describeReview, nextDue } from '../domain/stats'
 import { afterAnswer, afterCard, nextStep, SESSION_QUESTIONS, startSession, type Progress } from '../domain/session'
 import type { Content, Gender, Word } from '../domain/types'
 import { PlayButton, SentenceView, Thai } from './Thai'
@@ -45,7 +46,7 @@ export function SessionScreen({ content, words, gender, progress, speak, onProgr
     if (correct) setRight(right + 1)
   }
 
-  if (step.kind === 'done') return <Done right={right} total={session.questions} onExit={onExit} />
+  if (step.kind === 'done') return <Done right={right} total={session.questions} next={nextDue(words, progress)} onExit={onExit} />
 
   const introduced = new Set(Object.keys(progress))
   const shared = { content, gender, speak, introduced, word: step.word }
@@ -197,12 +198,14 @@ function Exercise({ content, gender, speak, introduced, word, shown, answered, o
   )
 }
 
-function Done({ right, total, onExit }: { right: number; total: number; onExit: () => void }) {
+function Done({ right, total, next, onExit }: { right: number; total: number; next: number | null; onExit: () => void }) {
+  const [now] = useState(Date.now)
   useKeys({ Enter: onExit })
   return (
     <main className="screen centred">
       <h1>{total === 0 ? 'Nothing to review' : 'Session done'}</h1>
       <p className="quiet">{total === 0 ? 'You know all the words so far. Come back later.' : `${right} of ${total} correct.`}</p>
+      {next !== null && <p className="quiet">Next review {describeReview(next, now)}.</p>}
       <button type="button" className="primary" onClick={onExit}>Finish</button>
     </main>
   )

@@ -6,6 +6,7 @@
   --line: #d3dedb;
   --accent: #205c54;
   --on-accent: #ffffff;
+  --learning: #d29a3a;
   --good: #1d6b3f;
   --good-bg: #e2f3e8;
   --bad: #a3341f;
@@ -24,6 +25,7 @@
     --line: #33443f;
     --accent: #7fcabb;
     --on-accent: #0d211d;
+    --learning: #d9aa57;
     --good: #8fdcab;
     --good-bg: #173524;
     --bad: #f3a48f;
@@ -144,7 +146,37 @@ button.token:hover { background: var(--line); }
 .good { color: var(--good); }
 .bad { color: var(--bad); }
 
+/* Progress page */
+.page { gap: 2.5rem; }
+.page h1 { font-size: 1.75rem; }
+.page h2 { margin: 0 0 0.75rem; font-size: 1.2rem; }
+.page .top { justify-content: space-between; }
+.level { padding: 0.9rem 0; border-top: 1px solid var(--line); }
+.level-title { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.5rem; }
+.bar { display: flex; height: 0.6rem; border-radius: 1rem; overflow: hidden; background: var(--line); }
+.bar .known { background: var(--accent); }
+.bar .learning { background: var(--learning); }
+.key { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-top: 0.5rem; font-size: 0.95rem; color: var(--quiet); }
+.key span::before { content: ''; display: inline-block; width: 0.7rem; height: 0.7rem; margin-right: 0.4rem; border-radius: 50%; background: var(--line); }
+.key .known::before { background: var(--accent); }
+.key .learning::before { background: var(--learning); }
+.words { width: 100%; border-collapse: collapse; }
+.words th { padding: 0.5rem; text-align: left; font-size: 0.9rem; font-weight: 600; color: var(--quiet); border-bottom: 1px solid var(--line); }
+.words td { padding: 0.6rem 0.5rem; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.words .number { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.words .thai-pair { align-items: flex-start; gap: 0; }
+.words .paiboon { font-size: 1.25rem; }
+.words .script { font-size: 1rem; }
+.words small { display: block; font-size: 0.85rem; color: var(--quiet); }
+.not-started td { color: var(--quiet); }
+.data-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+.secondary { padding: 0.65rem 1.2rem; border: 1px solid var(--accent); border-radius: 0.75rem; background: var(--surface); color: var(--accent); font-weight: 600; }
+.confirm { margin-top: 1rem; padding: 1rem 1.25rem; border: 1px solid var(--bad); border-radius: 0.75rem; background: var(--bad-bg); line-height: 1.5; }
+.danger { padding: 0.65rem 1.2rem; border: 0; border-radius: 0.75rem; background: var(--bad); color: var(--bg); font-weight: 600; }
+
 @media (max-width: 30rem) {
+  .words .paiboon { font-size: 1.1rem; }
+  .words .review { display: none; }
   .paiboon { font-size: 1.35rem; }
   .word .paiboon { font-size: 2.5rem; }
   .choice { padding: 0.9rem 0.6rem; }

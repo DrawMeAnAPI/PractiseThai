@@ -5,11 +5,12 @@ import { releasedWords } from '../domain/course'
 import type { Store, SaveData } from '../storage/store'
 import { GenderScreen } from './GenderScreen'
 import { HomeScreen } from './HomeScreen'
+import { ProgressScreen } from './ProgressScreen'
 import { SessionScreen } from './SessionScreen'
 
 export function App({ store }: { store: Store }) {
   const [data, setData] = useState(() => store.load())
-  const [screen, setScreen] = useState<'home' | 'session' | 'gender'>('home')
+  const [screen, setScreen] = useState<'home' | 'session' | 'gender' | 'progress'>('home')
   const [saveFailed, setSaveFailed] = useState(false)
   const speak = useThaiSpeech()
   const { gender } = data
@@ -46,8 +47,18 @@ export function App({ store }: { store: Store }) {
           onExit={() => setScreen('home')}
         />
       )
+    if (screen === 'progress')
+      return (
+        <ProgressScreen
+          allWords={content.words}
+          words={words}
+          data={data}
+          onImport={(imported) => { update(imported); setScreen('home') }}
+          onBack={() => setScreen('home')}
+        />
+      )
     return (
-      <HomeScreen words={words} progress={data.words} gender={gender} onStart={() => setScreen('session')} onGender={() => setScreen('gender')} />
+      <HomeScreen words={words} progress={data.words} gender={gender} onStart={() => setScreen('session')} onGender={() => setScreen('gender')} onProgress={() => setScreen('progress')} />
     )
   }
 
