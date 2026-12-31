@@ -18,8 +18,8 @@ function seeded(seed: number) {
 }
 
 describe('sentences', () => {
-  it('teaches the first 30 words, for a man and for a woman', () => {
-    const first = content.words.slice(0, 30).map((w) => w.id).sort()
+  it('teaches every word of Level 1, for a man and for a woman', () => {
+    const first = content.words.filter((w) => w.level === 1).map((w) => w.id).sort()
     for (const gender of genders) expect(releasedWords(content, gender).map((w) => w.id).sort()).toEqual(first)
     expect(releasedWords(content, 'male').slice(0, 2).map((w) => w.id)).toEqual(['i-male', 'polite-male'])
     expect(releasedWords(content, 'female').slice(0, 2).map((w) => w.id)).toEqual(['i-female', 'polite-female'])
