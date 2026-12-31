@@ -24,7 +24,8 @@ export function isSaveData(value: unknown): value is SaveData {
     if (typeof p !== 'object' || p === null) return false
     const w = p as Record<string, unknown>
     return (
-      ['seen', 'correct', 'streak', 'lastSeen', 'due', 'shown'].every((k) => Number.isFinite(w[k])) &&
+      ['seen', 'correct', 'streak', 'lastSeen', 'due', 'shown'].every((k) => Number.isSafeInteger(w[k]) && (w[k] as number) >= 0) &&
+      (w.correct as number) <= (w.seen as number) &&
       (w.streakDay === null || typeof w.streakDay === 'string') &&
       (w.status === 'learning' || w.status === 'known')
     )
