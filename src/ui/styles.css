@@ -1,0 +1,154 @@
+:root {
+  --bg: #f4f7f6;
+  --surface: #ffffff;
+  --ink: #17302c;
+  --quiet: #566b67;
+  --line: #d3dedb;
+  --accent: #205c54;
+  --on-accent: #ffffff;
+  --good: #1d6b3f;
+  --good-bg: #e2f3e8;
+  --bad: #a3341f;
+  --bad-bg: #fbe9e4;
+  color-scheme: light;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #101a18;
+    --surface: #1a2725;
+    --ink: #e6efec;
+    --quiet: #9db0ab;
+    --line: #33443f;
+    --accent: #7fcabb;
+    --on-accent: #0d211d;
+    --good: #8fdcab;
+    --good-bg: #173524;
+    --bad: #f3a48f;
+    --bad-bg: #40201a;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, p, dl, dd { margin: 0; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.screen {
+  max-width: 44rem;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 1.25rem 1.25rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+.centred { justify-content: center; align-items: center; text-align: center; }
+.centred h1 { font-size: 2rem; text-wrap: balance; }
+.quiet { color: var(--quiet); max-width: 34rem; line-height: 1.5; }
+.label, .speaker { color: var(--quiet); font-size: 0.95rem; }
+.speaker { font-weight: 600; color: var(--accent); }
+
+.primary {
+  min-width: 12rem;
+  padding: 0.85rem 1.75rem;
+  border: 0;
+  border-radius: 0.75rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.link { border: 0; background: none; color: var(--quiet); padding: 0.5rem; text-decoration: underline; text-underline-offset: 0.2em; }
+.warning { padding: 0.75rem 1rem; background: var(--bad-bg); color: var(--bad); text-align: center; }
+
+.counts { display: flex; gap: 2.5rem; }
+.counts dt { color: var(--quiet); font-size: 0.95rem; }
+.counts dd { font-size: 1.5rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.top { display: flex; align-items: center; gap: 1rem; }
+.top progress { flex: 1; height: 0.5rem; appearance: none; border: 0; border-radius: 1rem; overflow: hidden; background: var(--line); }
+.top progress::-webkit-progress-bar { background: var(--line); }
+.top progress::-webkit-progress-value { background: var(--accent); transition: width 0.2s; }
+.top progress::-moz-progress-bar { background: var(--accent); }
+
+/* The Mac system font puts the tone marks of ɔ and ʉ between two letters. These don't. */
+.paiboon, .pb { font-family: 'Lucida Grande', Tahoma, Arial, sans-serif; }
+
+/* Paiboon large, Thai smaller underneath */
+.thai-pair { display: inline-flex; flex-direction: column; align-items: center; gap: 0.15em; }
+.paiboon { font-size: 1.5rem; font-weight: 600; line-height: 1.3; }
+.script { font-size: 1.1rem; line-height: 1.6; color: var(--quiet); font-weight: 400; }
+
+.card, .example, .question { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; text-align: center; }
+.card { padding-top: 1rem; }
+.word { font-weight: 600; }
+.word .paiboon { font-size: 3.25rem; line-height: 1.2; }
+.word .script { font-size: 1.9rem; }
+.english-word { font-size: 1.35rem; }
+.example { padding: 1.5rem 1rem; border-radius: 1rem; background: var(--surface); border: 1px solid var(--line); }
+.translation { font-size: 1.15rem; line-height: 1.4; }
+
+.sentence { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 0.5rem 0.35rem; }
+.pause { width: 1rem; }
+.token { position: relative; padding: 0.1rem 0.3rem; border: 0; border-radius: 0.5rem; background: none; }
+button.token:hover { background: var(--line); }
+.unknown .paiboon { text-decoration: underline dotted var(--quiet) 2px; text-underline-offset: 0.3em; }
+.target .paiboon, .target .script { color: var(--accent); }
+.blank { width: 5rem; height: 2.1rem; border-bottom: 3px solid var(--accent); }
+.meaning {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.25rem);
+  transform: translateX(-50%);
+  z-index: 1;
+  width: max-content;
+  max-width: 14rem;
+  padding: 0.4rem 0.7rem;
+  border-radius: 0.5rem;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.95rem;
+}
+
+.play { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 1rem; border: 1px solid var(--line); border-radius: 2rem; background: var(--surface); color: var(--accent); }
+
+.choices { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+.gender { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+.gender .choice { width: 15rem; flex-direction: column; }
+.choice-title { font-size: 1.2rem; font-weight: 600; }
+.choice {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 6rem;
+  padding: 0.9rem 2rem;
+  border: 2px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+}
+.choice:hover:enabled, .choice[aria-pressed='true'] { border-color: var(--accent); }
+.choice:disabled { cursor: default; color: inherit; }
+.choice kbd { position: absolute; top: 0.6rem; left: 0.8rem; font: inherit; font-size: 0.9rem; color: var(--quiet); }
+.choice.right { border-color: var(--good); background: var(--good-bg); }
+.choice.wrong { border-color: var(--bad); background: var(--bad-bg); }
+.choice.faded { opacity: 0.55; }
+
+.actions { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.feedback { min-height: 3.2rem; text-align: center; line-height: 1.6; font-size: 1.05rem; }
+.good { color: var(--good); }
+.bad { color: var(--bad); }
+
+@media (max-width: 30rem) {
+  .paiboon { font-size: 1.35rem; }
+  .word .paiboon { font-size: 2.5rem; }
+  .choice { padding: 0.9rem 0.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}

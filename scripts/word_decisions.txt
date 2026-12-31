@@ -787,6 +787,7 @@
 ## confusable
 = i-male, i-female, hair
 = polite-male, polite-female, polite-female-question
+= he-she, they
 = question-word, or-not, yet
 = cool, cold
 = toast, grill, bake
