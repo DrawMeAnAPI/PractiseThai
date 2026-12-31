@@ -4,158 +4,158 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 
 | Word | Paiboon | Thai | English | Source |
 |---|---|---|---|---|
-| pǒm | pǒm maa jàak bprà-têet à-mee-rí-gaa kráp | ผมมาจากประเทศอเมริกาครับ | I come from America. | notes |
-| pǒm | pǒm chɔ̂ɔp gaa-fɛɛ kráp | ผมชอบกาแฟครับ | I like coffee. | original |
-| pǒm | pǒm rian paa-sǎa tai kráp | ผมเรียนภาษาไทยครับ | I study Thai. | original |
-| kráp | sà-wàt-dii kráp | สวัสดีครับ | Hello. | notes |
-| kráp | pǒm maa jàak bprà-têet sǐng-ká-bpoo kráp | ผมมาจากประเทศสิงคโปร์ครับ | I come from Singapore. | notes |
-| kráp | kun chʉ̂ʉ à-rai kráp | คุณชื่ออะไรครับ | What is your name? | notes |
-| kun | kun chʉ̂ʉ à-rai kráp | คุณชื่ออะไรครับ | What is your name? | notes |
-| kun | kun chɔ̂ɔp aa-hǎan tai mǎi kráp | คุณชอบอาหารไทยไหมครับ | Do you like Thai food? | notes |
-| kun | kun bpai tîi-nǎi kráp | คุณไปที่ไหนครับ | Where are you going? | original |
-| gin | bpòk-gà-dtì pǒm gin aa-hǎan tai | ปกติผมกินอาหารไทย | I usually eat Thai food. | notes |
-| gin | kǎo gam-lang gin glûai | เขากำลังกินกล้วย | He is eating a banana. | original |
-| gin | kun yàak gin à-rai kráp | คุณอยากกินอะไรครับ | What do you want to eat? | original |
-| chɔ̂ɔp | pǒm chɔ̂ɔp ɔ̀ɔk-gam-lang-gaai | ผมชอบออกกำลังกาย | I like to exercise. | notes |
-| chɔ̂ɔp | kǎo chɔ̂ɔp tam-aa-hǎan mǎi | เขาชอบทำอาหารไหม | Does she like cooking? | notes |
+| pǒm | pǒm bpai kráp | ผมไปครับ | I'm going. | original |
+| pǒm | pǒm chɔ̂ɔp kráp | ผมชอบครับ | I like it. | original |
+| pǒm | pǒm gin kráp | ผมกินครับ | I'll eat it. | original |
+| kráp | kɔ̀ɔp-kun kráp | ขอบคุณครับ | Thank you. | original |
+| kráp | dii kráp | ดีครับ | That's good. | original |
+| kráp | gin mǎi kráp | กินไหมครับ | Will you eat some? | original |
+| kun | kun chɔ̂ɔp mǎi kráp | คุณชอบไหมครับ | Do you like it? | original |
+| kun | pǒm chɔ̂ɔp kun kráp | ผมชอบคุณครับ | I like you. | original |
+| kun | kun gin mǎi kráp | คุณกินไหมครับ | Will you eat some? | original |
+| gin | kǎo gin kâao | เขากินข้าว | He eats rice. | original |
+| gin | pǒm gin glûai kráp | ผมกินกล้วยครับ | I'm eating a banana. | original |
+| gin | kun gin kâao mǎi kráp | คุณกินข้าวไหมครับ | Do you eat rice? | original |
+| chɔ̂ɔp | pǒm chɔ̂ɔp kâao kráp | ผมชอบข้าวครับ | I like rice. | original |
+| chɔ̂ɔp | kǎo chɔ̂ɔp gin glûai | เขาชอบกินกล้วย | She likes eating bananas. | original |
 | chɔ̂ɔp | pǒm chɔ̂ɔp mǎa kráp | ผมชอบหมาครับ | I like dogs. | original |
-| mâi | gaa-fɛɛ mâi rɔ́ɔn | กาแฟไม่ร้อน | The coffee is not hot. | notes |
-| mâi | pǒm mâi chɔ̂ɔp àap-náam | ผมไม่ชอบอาบน้ำ | I don't like taking a shower. | notes |
-| mâi | bâan mâi yài | บ้านไม่ใหญ่ | The house is not big. | notes |
-| gaa-fɛɛ | bpòk-gà-dtì pǒm dʉ̀ʉm gaa-fɛɛ | ปกติผมดื่มกาแฟ | Normally, I drink coffee. | notes |
+| mâi | pǒm mâi gin kâao | ผมไม่กินข้าว | I don't eat rice. | original |
+| mâi | pǒm mâi chɔ̂ɔp kráp | ผมไม่ชอบครับ | I don't like it. | original |
+| mâi | kǎo mâi bpai | เขาไม่ไป | He isn't going. | original |
+| gaa-fɛɛ | kǎo chɔ̂ɔp gaa-fɛɛ | เขาชอบกาแฟ | She likes coffee. | original |
 | gaa-fɛɛ | pǒm mâi dʉ̀ʉm gaa-fɛɛ kráp | ผมไม่ดื่มกาแฟครับ | I don't drink coffee. | original |
 | gaa-fɛɛ | kun ao gaa-fɛɛ mǎi kráp | คุณเอากาแฟไหมครับ | Would you like some coffee? | original |
-| dʉ̀ʉm | kun chɔ̂ɔp dʉ̀ʉm gaa-fɛɛ mǎi | คุณชอบดื่มกาแฟไหม | Do you like to drink coffee? | notes |
-| dʉ̀ʉm | kǎo gam-lang dʉ̀ʉm náam | เขากำลังดื่มน้ำ | He is drinking water. | original |
+| dʉ̀ʉm | kun dʉ̀ʉm náam mǎi kráp | คุณดื่มน้ำไหมครับ | Will you drink some water? | original |
+| dʉ̀ʉm | kǎo chɔ̂ɔp dʉ̀ʉm náam | เขาชอบดื่มน้ำ | He likes drinking water. | original |
 | dʉ̀ʉm | pǒm mâi dʉ̀ʉm bia kráp | ผมไม่ดื่มเบียร์ครับ | I don't drink beer. | original |
-| aa-hǎan | aa-hǎan tai à-rɔ̀i | อาหารไทยอร่อย | Thai food is delicious. | notes |
-| aa-hǎan | aa-hǎan à-rɔ̀i dtɛ̀ɛ pɛɛng | อาหารอร่อยแต่แพง | The food is delicious but expensive. | notes |
+| aa-hǎan | pǒm chɔ̂ɔp aa-hǎan tai | ผมชอบอาหารไทย | I like Thai food. | original |
+| aa-hǎan | pǒm mâi chɔ̂ɔp aa-hǎan pèt | ผมไม่ชอบอาหารเผ็ด | I don't like spicy food. | original |
 | aa-hǎan | kǎo chɔ̂ɔp aa-hǎan yîi-bpùn | เขาชอบอาหารญี่ปุ่น | She likes Japanese food. | original |
-| mǎi | kǎo sǔai mǎi | เขาสวยไหม | Is she beautiful? | notes |
-| mǎi | bpòk-gà-dtì kun dʉ̀ʉm gaa-fɛɛ mǎi | ปกติคุณดื่มกาแฟไหม | Do you usually drink coffee? | notes |
-| mǎi | kun pûut paa-sǎa tai dâai mǎi | คุณพูดภาษาไทยได้ไหม | Can you speak Thai? | notes |
-| bpai | kun jà bpai mǎi | คุณจะไปไหม | Will you go? | notes |
+| mǎi | kǎo chɔ̂ɔp gaa-fɛɛ mǎi | เขาชอบกาแฟไหม | Does she like coffee? | original |
+| mǎi | kǎo gin kâao mǎi | เขากินข้าวไหม | Does he eat rice? | original |
+| mǎi | kun yàak gin kâao mǎi kráp | คุณอยากกินข้าวไหมครับ | Do you want to eat? | original |
+| bpai | kun yàak bpai mǎi kráp | คุณอยากไปไหมครับ | Do you want to go? | original |
 | bpai | pǒm bpai roong-rian kráp | ผมไปโรงเรียนครับ | I'm going to school. | original |
-| bpai | pǒm chɔ̂ɔp bpai ráan-gaa-fɛɛ gàp pʉ̂an | ผมชอบไปร้านกาแฟกับเพื่อน | I like going to the coffee shop with friends. | original |
-| bâan | bâan kɔ̌ɔng pǒm | บ้านของผม | My house. | notes |
-| bâan | bâan yài mâak | บ้านใหญ่มาก | The house is very big. | notes |
+| bpai | kǎo yàak bpai dtà-làat | เขาอยากไปตลาด | She wants to go to the market. | original |
+| bâan | pǒm chɔ̂ɔp bâan yài | ผมชอบบ้านใหญ่ | I like big houses. | original |
+| bâan | kǎo yàak yùu bâan | เขาอยากอยู่บ้าน | She wants to stay at home. | original |
 | bâan | kǎo yùu bâan | เขาอยู่บ้าน | He is at home. | original |
-| roong-rian | roong-rian yài | โรงเรียนใหญ่ | The school is big. | notes |
-| roong-rian | roong-rian yùu tîi-nǎi | โรงเรียนอยู่ที่ไหน | Where is the school? | notes |
-| roong-rian | roong-rian kɔ̌ɔng kun bpen yang-ngai | โรงเรียนของคุณเป็นยังไง | How is your school? | notes |
-| kǎo | kǎo chʉ̂ʉ à-rai | เขาชื่ออะไร | What is his name? | notes |
-| kǎo | kǎo mâi chɔ̂ɔp dəən | เขาไม่ชอบเดิน | She doesn't like walking. | notes |
-| kǎo | kǎo bpen kruu | เขาเป็นครู | He is a teacher. | original |
-| chʉ̂ʉ | pǒm chʉ̂ʉ sɛɛm kráp | ผมชื่อแซมครับ | My name is Sam. | notes |
-| chʉ̂ʉ | kruu kɔ̌ɔng kun chʉ̂ʉ à-rai | ครูของคุณชื่ออะไร | What is your teacher's name? | notes |
-| chʉ̂ʉ | mǎa kɔ̌ɔng kun chʉ̂ʉ à-rai | หมาของคุณชื่ออะไร | What is your dog's name? | notes |
-| à-rai | kun chɔ̂ɔp tam à-rai kráp | คุณชอบทำอะไรครับ | What do you like to do? | notes |
-| à-rai | kǎo maa jàak bprà-têet à-rai | เขามาจากประเทศอะไร | What country is she from? | notes |
+| roong-rian | kǎo mâi chɔ̂ɔp bpai roong-rian | เขาไม่ชอบไปโรงเรียน | He doesn't like going to school. | original |
+| roong-rian | kun bpai roong-rian mǎi kráp | คุณไปโรงเรียนไหมครับ | Are you going to school? | original |
+| roong-rian | kǎo dʉ̀ʉm gaa-fɛɛ tîi roong-rian | เขาดื่มกาแฟที่โรงเรียน | He drinks coffee at school. | original |
+| kǎo | kǎo mâi dʉ̀ʉm gaa-fɛɛ | เขาไม่ดื่มกาแฟ | She doesn't drink coffee. | original |
+| kǎo | kǎo yàak bpai roong-rian | เขาอยากไปโรงเรียน | He wants to go to school. | original |
+| kǎo | kǎo mâi chɔ̂ɔp gaa-fɛɛ | เขาไม่ชอบกาแฟ | He doesn't like coffee. | original |
+| chʉ̂ʉ | kǎo chʉ̂ʉ sɛɛm | เขาชื่อแซม | His name is Sam. | original |
+| chʉ̂ʉ | kǎo chɔ̂ɔp chʉ̂ʉ sɛɛm | เขาชอบชื่อแซม | She likes the name Sam. | original |
+| chʉ̂ʉ | pǒm chɔ̂ɔp chʉ̂ʉ kɔ̌ɔng kun kráp | ผมชอบชื่อของคุณครับ | I like your name. | original |
+| à-rai | kun mâi gin à-rai kráp | คุณไม่กินอะไรครับ | What don't you eat? | original |
+| à-rai | kǎo yàak dʉ̀ʉm à-rai | เขาอยากดื่มอะไร | What does she want to drink? | original |
 | à-rai | nîi à-rai kráp | นี่อะไรครับ | What is this? | original |
-| kɔ̌ɔng | pʉ̂an kɔ̌ɔng kun chʉ̂ʉ à-rai | เพื่อนของคุณชื่ออะไร | What is your friend's name? | notes |
-| kɔ̌ɔng | roong-rian kɔ̌ɔng pǒm yài | โรงเรียนของผมใหญ่ | My school is big. | notes |
+| kɔ̌ɔng | bâan kɔ̌ɔng kun yài mǎi kráp | บ้านของคุณใหญ่ไหมครับ | Is your house big? | original |
+| kɔ̌ɔng | pǒm chɔ̂ɔp roong-rian kɔ̌ɔng pǒm | ผมชอบโรงเรียนของผม | I like my school. | original |
 | kɔ̌ɔng | nîi bâan kɔ̌ɔng kǎo | นี่บ้านของเขา | This is his house. | original |
-| pʉ̂an | pǒm mii pʉ̂an yə́ | ผมมีเพื่อนเยอะ | I have many friends. | notes |
-| pʉ̂an | pʉ̂an kɔ̌ɔng pǒm bpen kruu | เพื่อนของผมเป็นครู | My friend is a teacher. | original |
-| pʉ̂an | kǎo bpai-tîao gàp pʉ̂an | เขาไปเที่ยวกับเพื่อน | She is travelling with a friend. | original |
-| maa | kun maa jàak tîi-nǎi kráp | คุณมาจากที่ไหนครับ | Where do you come from? | notes |
+| pʉ̂an | pʉ̂an kɔ̌ɔng pǒm chʉ̂ʉ sɛɛm | เพื่อนของผมชื่อแซม | My friend's name is Sam. | original |
+| pʉ̂an | pǒm dʉ̀ʉm gaa-fɛɛ gàp pʉ̂an | ผมดื่มกาแฟกับเพื่อน | I drink coffee with a friend. | original |
+| pʉ̂an | pʉ̂an kɔ̌ɔng kǎo mâi dʉ̀ʉm gaa-fɛɛ | เพื่อนของเขาไม่ดื่มกาแฟ | Her friend doesn't drink coffee. | original |
+| maa | pʉ̂an kɔ̌ɔng pǒm yàak maa | เพื่อนของผมอยากมา | My friend wants to come. | original |
 | maa | kǎo maa gàp pʉ̂an | เขามากับเพื่อน | He came with a friend. | original |
-| maa | wan-níi kruu mâi maa | วันนี้ครูไม่มา | The teacher isn't coming today. | original |
+| maa | kǎo mâi maa roong-rian | เขาไม่มาโรงเรียน | He isn't coming to school. | original |
 | jàak | kǎo maa jàak chiang-mài | เขามาจากเชียงใหม่ | She comes from Chiang Mai. | original |
 | jàak | kun maa jàak bprà-têet à-rai kráp | คุณมาจากประเทศอะไรครับ | What country do you come from? | original |
-| jàak | gaa-fɛɛ níi maa jàak bprà-têet tai | กาแฟนี้มาจากประเทศไทย | This coffee comes from Thailand. | original |
-| tîi-nǎi | kun chɔ̂ɔp bpai tîi-nǎi | คุณชอบไปที่ไหน | Where do you like to go? | notes |
-| tîi-nǎi | roong-pá-yaa-baan yùu tîi-nǎi | โรงพยาบาลอยู่ที่ไหน | Where is the hospital? | notes |
-| tîi-nǎi | hɔ̂ng-náam yùu tîi-nǎi kráp | ห้องน้ำอยู่ที่ไหนครับ | Where is the bathroom? | original |
-| sà-wàt-dii | sà-wàt-dii kráp | สวัสดีครับ | Hello. | notes |
+| jàak | kǎo maa jàak roong-rian | เขามาจากโรงเรียน | She is coming from school. | original |
+| tîi-nǎi | kun gin kâao tîi-nǎi kráp | คุณกินข้าวที่ไหนครับ | Where do you eat? | original |
+| tîi-nǎi | bâan kɔ̌ɔng kun yùu tîi-nǎi kráp | บ้านของคุณอยู่ที่ไหนครับ | Where is your house? | original |
+| tîi-nǎi | kǎo maa jàak tîi-nǎi kráp | เขามาจากที่ไหนครับ | Where does he come from? | original |
+| sà-wàt-dii | sà-wàt-dii kráp, kun chʉ̂ʉ à-rai kráp | สวัสดีครับ คุณชื่ออะไรครับ | Hello, what is your name? | original |
 | sà-wàt-dii | sà-wàt-dii kráp, pǒm chʉ̂ʉ sɛɛm kráp | สวัสดีครับ ผมชื่อแซมครับ | Hello, my name is Sam. | original |
 | sà-wàt-dii | sà-wàt-dii kráp, sà-baai-dii mǎi kráp | สวัสดีครับ สบายดีไหมครับ | Hello, how are you? | original |
 | kɔ̀ɔp-kun | kɔ̀ɔp-kun kráp | ขอบคุณครับ | Thank you. | original |
-| kɔ̀ɔp-kun | mâi-bpen-rai kráp, kɔ̀ɔp-kun kráp | ไม่เป็นไรครับ ขอบคุณครับ | No, thank you. | notes |
+| kɔ̀ɔp-kun | mâi ao kráp, kɔ̀ɔp-kun kráp | ไม่เอาครับ ขอบคุณครับ | I don't want any, thank you. | original |
 | kɔ̀ɔp-kun | kɔ̀ɔp-kun mâak kráp | ขอบคุณมากครับ | Thank you very much. | original |
-| rian | pûak-kǎo gam-lang rian yùu | พวกเขากำลังเรียนอยู่ | They are studying. | notes |
-| rian | pǒm rian paa-sǎa tai tîi roong-rian | ผมเรียนภาษาไทยที่โรงเรียน | I study Thai at school. | original |
+| rian | kǎo yàak rian à-rai | เขาอยากเรียนอะไร | What does she want to study? | original |
+| rian | pǒm mâi yàak rian | ผมไม่อยากเรียน | I don't want to study. | original |
 | rian | kun rian à-rai kráp | คุณเรียนอะไรครับ | What do you study? | original |
-| paa-sǎa | paa-sǎa tai ngâai mâak | ภาษาไทยง่ายมาก | The Thai language is very easy. | notes |
-| paa-sǎa | pǒm pûut paa-sǎa tai dâai | ผมพูดภาษาไทยได้ | I can speak Thai. | notes |
-| paa-sǎa | paa-sǎa ang-grìt bpen yang-ngai | ภาษาอังกฤษเป็นยังไง | How is the English language? | notes |
-| tai | aa-hǎan tai à-rɔ̀i mâak | อาหารไทยอร่อยมาก | Thai food is very delicious. | notes |
-| tai | paa-sǎa tai mâi yâak | ภาษาไทยไม่ยาก | Thai is not difficult. | notes |
-| tai | kǎo bpen kon tai | เขาเป็นคนไทย | He is Thai. | original |
-| tam | kun gam-lang tam à-rai yùu | คุณกำลังทำอะไรอยู่ | What are you doing? | notes |
-| tam | pǒm gam-lang tam gaan-bâan yùu | ผมกำลังทำการบ้านอยู่ | I am doing homework. | notes |
-| tam | wan-níi kun tam à-rai kráp | วันนี้คุณทำอะไรครับ | What are you doing today? | original |
-| chǎn | chǎn maa jàak bprà-têet ang-grìt kâ | ฉันมาจากประเทศอังกฤษค่ะ | I come from England. | notes |
-| chǎn | chǎn chɔ̂ɔp dʉ̀ʉm gaa-fɛɛ | ฉันชอบดื่มกาแฟ | I like to drink coffee. | notes |
-| chǎn | chǎn chɔ̂ɔp tam-aa-hǎan | ฉันชอบทำอาหาร | I like cooking. | notes |
-| kâ | sà-wàt-dii kâ | สวัสดีค่ะ | Hello. | notes |
-| kâ | chǎn maa jàak bprà-têet maa-lee-sia kâ | ฉันมาจากประเทศมาเลเซียค่ะ | I come from Malaysia. | notes |
-| kâ | chǎn chɔ̂ɔp wâai-náam kâ | ฉันชอบว่ายน้ำค่ะ | I like swimming. | original |
-| ká | sʉ̂a tâo-rài ká | เสื้อเท่าไหร่คะ | How much is the shirt? | notes |
-| ká | dtà-làat yùu tîi-nǎi ká | ตลาดอยู่ที่ไหนคะ | Where is the market? | notes |
-| ká | kun chɔ̂ɔp tam à-rai bâang ká | คุณชอบทำอะไรบ้างคะ | What do you like to do? | notes |
-| nɔɔn-làp | dèk nɔɔn-làp lɛ́ɛo | เด็กนอนหลับแล้ว | The child is asleep already. | original |
-| nɔɔn-làp | mɛɛo nɔɔn-làp bon soo-faa | แมวนอนหลับบนโซฟา | The cat is asleep on the sofa. | original |
-| nɔɔn-làp | kǎo gam-lang nɔɔn-làp yùu | เขากำลังนอนหลับอยู่ | She is sleeping. | original |
+| paa-sǎa | pǒm rian paa-sǎa tai | ผมเรียนภาษาไทย | I study Thai. | original |
+| paa-sǎa | kǎo chɔ̂ɔp rian paa-sǎa | เขาชอบเรียนภาษา | She likes studying languages. | original |
+| paa-sǎa | kun rian paa-sǎa à-rai kráp | คุณเรียนภาษาอะไรครับ | What language do you study? | original |
+| tai | pǒm chɔ̂ɔp gin aa-hǎan tai | ผมชอบกินอาหารไทย | I like eating Thai food. | original |
+| tai | kun rian paa-sǎa tai mǎi kráp | คุณเรียนภาษาไทยไหมครับ | Do you study Thai? | original |
+| tai | pʉ̂an kɔ̌ɔng pǒm maa jàak bprà-têet tai | เพื่อนของผมมาจากประเทศไทย | My friend comes from Thailand. | original |
+| tam | pʉ̂an kɔ̌ɔng pǒm tam aa-hǎan tai | เพื่อนของผมทำอาหารไทย | My friend makes Thai food. | original |
+| tam | kǎo mâi chɔ̂ɔp tam gaan-bâan | เขาไม่ชอบทำการบ้าน | He doesn't like doing homework. | original |
+| tam | kun yàak tam à-rai kráp | คุณอยากทำอะไรครับ | What do you want to do? | original |
+| chǎn | chǎn chɔ̂ɔp aa-hǎan tai mâak kâ | ฉันชอบอาหารไทยมากค่ะ | I like Thai food very much. | original |
+| chǎn | chǎn yàak gin kâao kâ | ฉันอยากกินข้าวค่ะ | I want to eat. | original |
+| chǎn | chǎn mâi chɔ̂ɔp gaa-fɛɛ kâ | ฉันไม่ชอบกาแฟค่ะ | I don't like coffee. | original |
+| kâ | kɔ̀ɔp-kun kâ | ขอบคุณค่ะ | Thank you. | original |
+| kâ | chǎn maa jàak chiang-mài kâ | ฉันมาจากเชียงใหม่ค่ะ | I come from Chiang Mai. | original |
+| kâ | chǎn mâi yàak bpai kâ | ฉันไม่อยากไปค่ะ | I don't want to go. | original |
+| ká | aa-hǎan tâo-rài ká | อาหารเท่าไหร่คะ | How much is the food? | original |
+| ká | kun dʉ̀ʉm à-rai ká | คุณดื่มอะไรคะ | What are you drinking? | original |
+| ká | kun maa mǎi ká | คุณมาไหมคะ | Are you coming? | original |
+| nɔɔn-làp | pʉ̂an kɔ̌ɔng pǒm nɔɔn-làp | เพื่อนของผมนอนหลับ | My friend is asleep. | original |
+| nɔɔn-làp | mǎa nɔɔn-làp | หมานอนหลับ | The dog is asleep. | original |
+| nɔɔn-làp | kǎo nɔɔn-làp tîi roong-rian | เขานอนหลับที่โรงเรียน | He falls asleep at school. | original |
 | glûai | pǒm chɔ̂ɔp gin glûai | ผมชอบกินกล้วย | I like eating bananas. | original |
-| glûai | glûai lûuk níi wǎan mâak | กล้วยลูกนี้หวานมาก | This banana is very sweet. | original |
+| glûai | pʉ̂an kɔ̌ɔng pǒm mâi gin glûai | เพื่อนของผมไม่กินกล้วย | My friend doesn't eat bananas. | original |
 | glûai | glûai nʉ̀ng gì-loo tâo-rài kráp | กล้วยหนึ่งกิโลเท่าไหร่ครับ | How much is one kilo of bananas? | original |
-| krɔ̂ɔp-krua | krɔ̂ɔp-krua kɔ̌ɔng pǒm yài mâak | ครอบครัวของผมใหญ่มาก | My family is very big. | original |
-| krɔ̂ɔp-krua | kǎo yùu gàp krɔ̂ɔp-krua | เขาอยู่กับครอบครัว | He lives with his family. | original |
-| krɔ̂ɔp-krua | pǒm yàak bpai-tîao gàp krɔ̂ɔp-krua | ผมอยากไปเที่ยวกับครอบครัว | I want to travel with my family. | original |
+| krɔ̂ɔp-krua | krɔ̂ɔp-krua kɔ̌ɔng kun yài mǎi kráp | ครอบครัวของคุณใหญ่ไหมครับ | Is your family big? | original |
+| krɔ̂ɔp-krua | kǎo gin kâao gàp krɔ̂ɔp-krua | เขากินข้าวกับครอบครัว | She eats with her family. | original |
+| krɔ̂ɔp-krua | krɔ̂ɔp-krua kɔ̌ɔng pǒm maa jàak chiang-mài | ครอบครัวของผมมาจากเชียงใหม่ | My family comes from Chiang Mai. | original |
 | mǎa | mǎa kɔ̌ɔng pǒm nâa-rák | หมาของผมน่ารัก | My dog is cute. | original |
 | mǎa | pǒm mii mǎa sɔ̌ɔng dtua | ผมมีหมาสองตัว | I have two dogs. | original |
-| mǎa | mǎa gam-lang wîng nai sǔan | หมากำลังวิ่งในสวน | The dog is running in the park. | original |
+| mǎa | mǎa yàak dʉ̀ʉm náam | หมาอยากดื่มน้ำ | The dog wants to drink water. | original |
 | ngǎo | pǒm ngǎo mâak | ผมเหงามาก | I am very lonely. | original |
 | ngǎo | kǎo ngǎo prɔ́-wâa mâi mii pʉ̂an | เขาเหงาเพราะว่าไม่มีเพื่อน | She is lonely because she has no friends. | original |
 | ngǎo | kun ngǎo mǎi kráp | คุณเหงาไหมครับ | Are you lonely? | original |
-| nǎng-sʉ̌ʉ | pǒm gam-lang àan nǎng-sʉ̌ʉ yùu | ผมกำลังอ่านหนังสืออยู่ | I am reading a book. | original |
-| nǎng-sʉ̌ʉ | nǎng-sʉ̌ʉ lêm níi sà-nùk mâak | หนังสือเล่มนี้สนุกมาก | This book is very enjoyable. | original |
-| nǎng-sʉ̌ʉ | nǎng-sʉ̌ʉ yùu bon dtó | หนังสืออยู่บนโต๊ะ | The book is on the table. | original |
+| nǎng-sʉ̌ʉ | pǒm yàak àan nǎng-sʉ̌ʉ | ผมอยากอ่านหนังสือ | I want to read a book. | original |
+| nǎng-sʉ̌ʉ | pǒm mii nǎng-sʉ̌ʉ sɔ̌ɔng lêm | ผมมีหนังสือสองเล่ม | I have two books. | original |
+| nǎng-sʉ̌ʉ | kǎo chɔ̂ɔp nǎng-sʉ̌ʉ níi mâak | เขาชอบหนังสือนี้มาก | He likes this book very much. | original |
 | gàp | pǒm gin kâao gàp pʉ̂an | ผมกินข้าวกับเพื่อน | I eat with a friend. | original |
 | gàp | kun maa gàp krai kráp | คุณมากับใครครับ | Who did you come with? | original |
-| gàp | kǎo chɔ̂ɔp kui gàp kruu | เขาชอบคุยกับครู | He likes chatting with the teacher. | original |
+| gàp | kǎo rian gàp pʉ̂an | เขาเรียนกับเพื่อน | He studies with a friend. | original |
 | pûu-yǐng | kǎo bpen pûu-yǐng | เขาเป็นผู้หญิง | She is a woman. | original |
-| pûu-yǐng | pûu-yǐng kon nán bpen krai kráp | ผู้หญิงคนนั้นเป็นใครครับ | Who is that woman? | original |
-| pûu-yǐng | pûu-yǐng kon níi pûut paa-sǎa tai gèng | ผู้หญิงคนนี้พูดภาษาไทยเก่ง | This woman speaks Thai well. | original |
+| pûu-yǐng | pʉ̂an kɔ̌ɔng pǒm bpen pûu-yǐng | เพื่อนของผมเป็นผู้หญิง | My friend is a woman. | original |
+| pûu-yǐng | pǒm mii pʉ̂an pûu-yǐng sǎam kon | ผมมีเพื่อนผู้หญิงสามคน | I have three female friends. | original |
 | rɔ́ɔn | wan-níi rɔ́ɔn mâak | วันนี้ร้อนมาก | It is very hot today. | original |
-| rɔ́ɔn | pǒm chɔ̂ɔp dʉ̀ʉm gaa-fɛɛ rɔ́ɔn | ผมชอบดื่มกาแฟร้อน | I like drinking hot coffee. | original |
-| rɔ́ɔn | náam nai hɔ̂ng-náam mâi rɔ́ɔn | น้ำในห้องน้ำไม่ร้อน | The water in the bathroom is not hot. | original |
-| máa | kǎo kìi máa dâai | เขาขี่ม้าได้ | She can ride a horse. | original |
-| máa | máa wîng reo mâak | ม้าวิ่งเร็วมาก | Horses run very fast. | original |
-| máa | máa dtua níi yài lɛ́ sǔai | ม้าตัวนี้ใหญ่และสวย | This horse is big and beautiful. | original |
+| rɔ́ɔn | pǒm mâi chɔ̂ɔp dʉ̀ʉm náam rɔ́ɔn | ผมไม่ชอบดื่มน้ำร้อน | I don't like drinking hot water. | original |
+| rɔ́ɔn | kun rɔ́ɔn mǎi kráp | คุณร้อนไหมครับ | Are you hot? | original |
+| máa | kǎo chɔ̂ɔp máa mâak | เขาชอบม้ามาก | She likes horses very much. | original |
+| máa | máa yàak gin glûai | ม้าอยากกินกล้วย | The horse wants to eat a banana. | original |
+| máa | máa kɔ̌ɔng kǎo yài mâak | ม้าของเขาใหญ่มาก | His horse is very big. | original |
 | mâi-bpen-rai | mâi-bpen-rai kráp | ไม่เป็นไรครับ | Never mind. | original |
-| mâi-bpen-rai | mâi-bpen-rai kráp, pǒm rɔɔ dâai | ไม่เป็นไรครับ ผมรอได้ | Never mind, I can wait. | original |
-| mâi-bpen-rai | mâi-bpen-rai kráp, nîi mâi pɛɛng | ไม่เป็นไรครับ นี่ไม่แพง | Never mind, this isn't expensive. | original |
-| kɔ̌ɔ-tôot | kɔ̌ɔ-tôot kráp, mâi dâai kráp | ขอโทษครับ ไม่ได้ครับ | Sorry, I can't. | notes |
+| mâi-bpen-rai | mâi-bpen-rai kráp, pǒm mii náam | ไม่เป็นไรครับ ผมมีน้ำ | Never mind, I have water. | original |
+| mâi-bpen-rai | mâi-bpen-rai kráp, pǒm bpai gàp pʉ̂an | ไม่เป็นไรครับ ผมไปกับเพื่อน | Never mind, I'll go with a friend. | original |
+| kɔ̌ɔ-tôot | kɔ̌ɔ-tôot kráp, pǒm mâi mii náam | ขอโทษครับ ผมไม่มีน้ำ | Sorry, I don't have any water. | original |
 | kɔ̌ɔ-tôot | kɔ̌ɔ-tôot kráp, hɔ̂ng-náam yùu tîi-nǎi kráp | ขอโทษครับ ห้องน้ำอยู่ที่ไหนครับ | Excuse me, where is the bathroom? | original |
 | kɔ̌ɔ-tôot | kɔ̌ɔ-tôot kráp, pǒm maa sǎai | ขอโทษครับ ผมมาสาย | Sorry, I'm late. | original |
 | yin-dii-tîi-dâi-rúu-jàk | yin-dii-tîi-dâi-rúu-jàk kráp | ยินดีที่ได้รู้จักครับ | Nice to meet you. | original |
 | yin-dii-tîi-dâi-rúu-jàk | pǒm chʉ̂ʉ sɛɛm kráp, yin-dii-tîi-dâi-rúu-jàk kráp | ผมชื่อแซมครับ ยินดีที่ได้รู้จักครับ | My name is Sam. Nice to meet you. | original |
 | yin-dii-tîi-dâi-rúu-jàk | sà-wàt-dii kráp, yin-dii-tîi-dâi-rúu-jàk kráp | สวัสดีครับ ยินดีที่ได้รู้จักครับ | Hello, nice to meet you. | original |
-| lɛ́ɛo-kun-lâ | pǒm chʉ̂ʉ sɛɛm kráp, lɛ́ɛo-kun-lâ kráp | ผมชื่อแซมครับ แล้วคุณล่ะครับ | My name is Sam. And you? | original |
+| lɛ́ɛo-kun-lâ | pǒm rian paa-sǎa tai kráp, lɛ́ɛo-kun-lâ kráp | ผมเรียนภาษาไทยครับ แล้วคุณล่ะครับ | I study Thai. How about you? | original |
 | lɛ́ɛo-kun-lâ | pǒm sà-baai-dii kráp, lɛ́ɛo-kun-lâ kráp | ผมสบายดีครับ แล้วคุณล่ะครับ | I'm fine. How about you? | original |
 | lɛ́ɛo-kun-lâ | pǒm chɔ̂ɔp aa-hǎan tai, lɛ́ɛo-kun-lâ kráp | ผมชอบอาหารไทย แล้วคุณล่ะครับ | I like Thai food. How about you? | original |
-| pûak-rao | pûak-rao gam-lang nâng yùu | พวกเรากำลังนั่งอยู่ | We are sitting. | notes |
-| pûak-rao | pûak-rao jà mâi wâai-náam | พวกเราจะไม่ว่ายน้ำ | We will not swim. | notes |
+| pûak-rao | pûak-rao chɔ̂ɔp gin aa-hǎan tai | พวกเราชอบกินอาหารไทย | We like eating Thai food. | original |
+| pûak-rao | pûak-rao mâi dʉ̀ʉm gaa-fɛɛ | พวกเราไม่ดื่มกาแฟ | We don't drink coffee. | original |
 | pûak-rao | pûak-rao rian paa-sǎa tai gàp kruu | พวกเราเรียนภาษาไทยกับครู | We study Thai with a teacher. | original |
-| pûak-kǎo | pûak-kǎo chɔ̂ɔp àap-náam mǎi | พวกเขาชอบอาบน้ำไหม | Do they like taking a shower? | notes |
-| pûak-kǎo | pûak-kǎo gam-lang tam à-rai yùu | พวกเขากำลังทำอะไรอยู่ | What are they doing? | notes |
-| pûak-kǎo | pûak-kǎo jai-dii mǎi | พวกเขาใจดีไหม | Are they kind? | notes |
+| pûak-kǎo | pûak-kǎo yàak dʉ̀ʉm náam mǎi | พวกเขาอยากดื่มน้ำไหม | Do they want to drink water? | original |
+| pûak-kǎo | pûak-kǎo mâi yùu bâan | พวกเขาไม่อยู่บ้าน | They aren't at home. | original |
+| pûak-kǎo | pûak-kǎo mii mǎa sǎam dtua | พวกเขามีหมาสามตัว | They have three dogs. | original |
 | chʉ̂ʉ-jing | kun chʉ̂ʉ-jing à-rai kráp | คุณชื่อจริงอะไรครับ | What is your official first name? | original |
 | chʉ̂ʉ-jing | chʉ̂ʉ-jing kɔ̌ɔng kǎo yaao mâak | ชื่อจริงของเขายาวมาก | His official first name is very long. | original |
-| chʉ̂ʉ-jing | kon tai mii chʉ̂ʉ-jing lɛ́ chʉ̂ʉ-lên | คนไทยมีชื่อจริงและชื่อเล่น | Thai people have an official first name and a nickname. | original |
+| chʉ̂ʉ-jing | pʉ̂an kɔ̌ɔng pǒm mii chʉ̂ʉ-jing yaao mâak | เพื่อนของผมมีชื่อจริงยาวมาก | My friend has a very long official first name. | original |
 | naam-sà-gun | kun naam-sà-gun à-rai kráp | คุณนามสกุลอะไรครับ | What is your surname? | original |
-| naam-sà-gun | naam-sà-gun kɔ̌ɔng kǎo àan yâak | นามสกุลของเขาอ่านยาก | Her surname is hard to read. | original |
-| naam-sà-gun | naam-sà-gun kɔ̌ɔng kon tai yaao mâak | นามสกุลของคนไทยยาวมาก | Thai surnames are very long. | original |
+| naam-sà-gun | pûak-rao mii naam-sà-gun tai | พวกเรามีนามสกุลไทย | We have a Thai surname. | original |
+| naam-sà-gun | naam-sà-gun kɔ̌ɔng kǎo yaao mâak | นามสกุลของเขายาวมาก | Her surname is very long. | original |
 | chʉ̂ʉ-lên | kun chʉ̂ʉ-lên à-rai kráp | คุณชื่อเล่นอะไรครับ | What is your nickname? | original |
 | chʉ̂ʉ-lên | chʉ̂ʉ-lên kɔ̌ɔng kǎo nâa-rák | ชื่อเล่นของเขาน่ารัก | Her nickname is cute. | original |
 | chʉ̂ʉ-lên | kruu mii chʉ̂ʉ-lên mǎi kráp | ครูมีชื่อเล่นไหมครับ | Does the teacher have a nickname? | original |
-| kruu | kruu sài wɛ̂n-dtaa | ครูใส่แว่นตา | The teacher wears glasses. | notes |
+| kruu | kruu mâi yùu roong-rian | ครูไม่อยู่โรงเรียน | The teacher isn't at school. | original |
 | kruu | kruu kɔ̌ɔng pǒm jai-dii mâak | ครูของผมใจดีมาก | My teacher is very kind. | original |
 | kruu | kǎo yàak bpen kruu | เขาอยากเป็นครู | She wants to be a teacher. | original |
 | bpen | kǎo bpen mɔ̌ɔ | เขาเป็นหมอ | He is a doctor. | original |
-| bpen | kun bpen kon bprà-têet à-rai kráp | คุณเป็นคนประเทศอะไรครับ | What country are you from? | original |
+| bpen | kǎo bpen pʉ̂an kɔ̌ɔng pǒm | เขาเป็นเพื่อนของผม | He is my friend. | original |
 | bpen | pʉ̂an kɔ̌ɔng pǒm bpen nák-don-dtrii | เพื่อนของผมเป็นนักดนตรี | My friend is a musician. | original |
 | sà-baai-dii | pǒm sà-baai-dii kráp | ผมสบายดีครับ | I'm fine. | original |
 | sà-baai-dii | kun sà-baai-dii mǎi kráp | คุณสบายดีไหมครับ | How are you? | original |
@@ -163,22 +163,22 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | bâang | kun chɔ̂ɔp gin à-rai bâang kráp | คุณชอบกินอะไรบ้างครับ | What (things) do you like to eat? | original |
 | bâang | wan-níi kun tam à-rai bâang kráp | วันนี้คุณทำอะไรบ้างครับ | What (things) did you do today? | original |
 | bâang | kun yàak bpai tîi-nǎi bâang kráp | คุณอยากไปที่ไหนบ้างครับ | What places do you want to go to? | original |
-| bprà-têet | kun chɔ̂ɔp bprà-têet à-rai tîi-sùt kráp | คุณชอบประเทศอะไรที่สุดครับ | What country do you like the most? | original |
-| bprà-têet | pǒm yàak bpai-tîao bprà-têet yîi-bpùn | ผมอยากไปเที่ยวประเทศญี่ปุ่น | I want to travel to Japan. | original |
+| bprà-têet | bprà-têet kɔ̌ɔng kun rɔ́ɔn mǎi kráp | ประเทศของคุณร้อนไหมครับ | Is your country hot? | original |
+| bprà-têet | pǒm yàak bpai bprà-têet yîi-bpùn | ผมอยากไปประเทศญี่ปุ่น | I want to go to Japan. | original |
 | bprà-têet | bprà-têet tai rɔ́ɔn mâak | ประเทศไทยร้อนมาก | Thailand is very hot. | original |
 | rát | kun maa jàak rát à-rai kráp | คุณมาจากรัฐอะไรครับ | What state do you come from? | original |
 | rát | bprà-têet à-mee-rí-gaa mii hâa sìp rát | ประเทศอเมริกามีห้าสิบรัฐ | America has fifty states. | original |
 | rát | rát níi yài mâak | รัฐนี้ใหญ่มาก | This state is very big. | original |
 | jang-wàt | kun maa jàak jang-wàt à-rai kráp | คุณมาจากจังหวัดอะไรครับ | What province do you come from? | original |
 | jang-wàt | bprà-têet tai mii jèt sìp jèt jang-wàt | ประเทศไทยมีเจ็ดสิบเจ็ดจังหวัด | Thailand has 77 provinces. | original |
-| jang-wàt | jang-wàt níi mii puu-kǎo yə́ | จังหวัดนี้มีภูเขาเยอะ | This province has many mountains. | original |
-| mʉang | grung-têep bpen mʉang yài | กรุงเทพฯเป็นเมืองใหญ่ | Bangkok is a big city. | original |
+| jang-wàt | jang-wàt níi rɔ́ɔn mâak | จังหวัดนี้ร้อนมาก | This province is very hot. | original |
+| mʉang | pûak-rao chɔ̂ɔp mʉang níi mâak | พวกเราชอบเมืองนี้มาก | We like this city very much. | original |
 | mʉang | pǒm chɔ̂ɔp mʉang lék | ผมชอบเมืองเล็ก | I like small cities. | original |
 | mʉang | mʉang níi sǔai mâak | เมืองนี้สวยมาก | This city is very beautiful. | original |
 | ang-grìt | pǒm pûut paa-sǎa ang-grìt dâai | ผมพูดภาษาอังกฤษได้ | I can speak English. | original |
-| ang-grìt | kǎo maa jàak bprà-têet ang-grìt | เขามาจากประเทศอังกฤษ | He comes from England. | original |
-| ang-grìt | paa-sǎa ang-grìt ngâai gwàa paa-sǎa tai | ภาษาอังกฤษง่ายกว่าภาษาไทย | English is easier than Thai. | notes |
-| à-mee-rí-gaa | kǎo maa jàak bprà-têet à-mee-rí-gaa | เขามาจากประเทศอเมริกา | She comes from America. | original |
+| ang-grìt | kǎo chɔ̂ɔp nǎng ang-grìt | เขาชอบหนังอังกฤษ | He likes English films. | original |
+| ang-grìt | kǎo bpen kon ang-grìt | เขาเป็นคนอังกฤษ | She is English. | original |
+| à-mee-rí-gaa | kruu kɔ̌ɔng kǎo bpen kon à-mee-rí-gaa | ครูของเขาเป็นคนอเมริกา | His teacher is American. | original |
 | à-mee-rí-gaa | pǒm mii pʉ̂an yùu à-mee-rí-gaa | ผมมีเพื่อนอยู่อเมริกา | I have a friend in America. | original |
 | à-mee-rí-gaa | bprà-têet à-mee-rí-gaa yài mâak | ประเทศอเมริกาใหญ่มาก | America is very big. | original |
 | ɔ́s-dtree-lia | kǎo maa jàak bprà-têet ɔ́s-dtree-lia | เขามาจากประเทศออสเตรเลีย | He comes from Australia. | original |
@@ -189,34 +189,34 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | fà-ràng-sèet | kruu maa jàak bprà-têet fà-ràng-sèet | ครูมาจากประเทศฝรั่งเศส | The teacher comes from France. | original |
 | yəə-rá-man | pʉ̂an kɔ̌ɔng pǒm maa jàak bprà-têet yəə-rá-man | เพื่อนของผมมาจากประเทศเยอรมัน | My friend comes from Germany. | original |
 | yəə-rá-man | pǒm mâi pûut paa-sǎa yəə-rá-man | ผมไม่พูดภาษาเยอรมัน | I don't speak German. | original |
-| yəə-rá-man | rót-yon yəə-rá-man pɛɛng mâak | รถยนต์เยอรมันแพงมาก | German cars are very expensive. | original |
-| jiin | aa-hǎan jiin pèt nɔ́ɔi gwàa aa-hǎan tai | อาหารจีนเผ็ดน้อยกว่าอาหารไทย | Chinese food is less spicy than Thai food. | original |
+| yəə-rá-man | kruu kon níi bpen kon yəə-rá-man | ครูคนนี้เป็นคนเยอรมัน | This teacher is German. | original |
+| jiin | wan-níi pûak-rao jà tam-aa-hǎan jiin | วันนี้พวกเราจะทำอาหารจีน | Today we will cook Chinese food. | original |
 | jiin | kǎo gam-lang rian paa-sǎa jiin | เขากำลังเรียนภาษาจีน | He is studying Chinese. | original |
 | jiin | bprà-têet jiin yài mâak | ประเทศจีนใหญ่มาก | China is very big. | original |
-| yîi-bpùn | aa-hǎan tai pèt gwàa aa-hǎan yîi-bpùn | อาหารไทยเผ็ดกว่าอาหารญี่ปุ่น | Thai food is spicier than Japanese food. | notes |
+| yîi-bpùn | rót-yon yîi-bpùn mâi pɛɛng | รถยนต์ญี่ปุ่นไม่แพง | Japanese cars aren't expensive. | original |
 | yîi-bpùn | pǒm yàak bpai-tîao yîi-bpùn | ผมอยากไปเที่ยวญี่ปุ่น | I want to travel to Japan. | original |
 | yîi-bpùn | paa-sǎa yîi-bpùn yâak mǎi kráp | ภาษาญี่ปุ่นยากไหมครับ | Is Japanese difficult? | original |
 | gao-lǐi-dtâai | pǒm jà bpai-tîao gao-lǐi-dtâai gàp pʉ̂an | ผมจะไปเที่ยวเกาหลีใต้กับเพื่อน | I will travel to South Korea with friends. | original |
 | gao-lǐi-dtâai | kǎo maa jàak bprà-têet gao-lǐi-dtâai | เขามาจากประเทศเกาหลีใต้ | She comes from South Korea. | original |
 | gao-lǐi-dtâai | rʉ́-duu-nǎao tîi gao-lǐi-dtâai nǎao mâak | ฤดูหนาวที่เกาหลีใต้หนาวมาก | Winter in South Korea is very cold. | original |
-| maa-lee-sia | pǒm maa jàak bprà-têet maa-lee-sia kráp | ผมมาจากประเทศมาเลเซียครับ | I come from Malaysia. | notes |
+| maa-lee-sia | pʉ̂an kɔ̌ɔng pǒm tam-ngaan tîi maa-lee-sia | เพื่อนของผมทำงานที่มาเลเซีย | My friend works in Malaysia. | original |
 | maa-lee-sia | maa-lee-sia yùu glâi bprà-têet tai | มาเลเซียอยู่ใกล้ประเทศไทย | Malaysia is near Thailand. | original |
 | maa-lee-sia | pûak-rao bpai-tîao maa-lee-sia bɔ̀i | พวกเราไปเที่ยวมาเลเซียบ่อย | We often travel to Malaysia. | original |
-| sǐng-ká-bpoo | pǒm maa jàak bprà-têet sǐng-ká-bpoo kráp | ผมมาจากประเทศสิงคโปร์ครับ | I come from Singapore. | notes |
+| sǐng-ká-bpoo | kǎo bpai tam-ngaan tîi sǐng-ká-bpoo | เขาไปทำงานที่สิงคโปร์ | He goes to Singapore to work. | original |
 | sǐng-ká-bpoo | sǐng-ká-bpoo sà-àat mâak | สิงคโปร์สะอาดมาก | Singapore is very clean. | original |
 | sǐng-ká-bpoo | sǐng-ká-bpoo bpen bprà-têet lék | สิงคโปร์เป็นประเทศเล็ก | Singapore is a small country. | original |
 | bpen-yang-ngai-bâang | sà-wàt-dii kráp, bpen-yang-ngai-bâang kráp | สวัสดีครับ เป็นยังไงบ้างครับ | Hello, how are you doing? | original |
 | bpen-yang-ngai-bâang | wan-níi bpen-yang-ngai-bâang kráp | วันนี้เป็นยังไงบ้างครับ | How are you doing today? | original |
 | bpen-yang-ngai-bâang | krɔ̂ɔp-krua kɔ̌ɔng kun bpen-yang-ngai-bâang kráp | ครอบครัวของคุณเป็นยังไงบ้างครับ | How is your family doing? | original |
-| gin-kâao-rʉ́-yang | gin-kâao-rʉ́-yang kráp | กินข้าวรึยังครับ | Have you eaten yet? | original |
+| gin-kâao-rʉ́-yang | mɛ̂ɛ gin-kâao-rʉ́-yang kráp | แม่กินข้าวรึยังครับ | Mum, have you eaten yet? | original |
 | gin-kâao-rʉ́-yang | sà-wàt-dii kráp, gin-kâao-rʉ́-yang kráp | สวัสดีครับ กินข้าวรึยังครับ | Hello, have you eaten yet? | original |
-| gin-kâao-rʉ́-yang | kruu gin-kâao-rʉ́-yang kráp | ครูกินข้าวรึยังครับ | Teacher, have you eaten yet? | original |
+| gin-kâao-rʉ́-yang | gin-kâao-rʉ́-yang kráp, pǒm jà sʉ́ʉ aa-hǎan | กินข้าวรึยังครับ ผมจะซื้ออาหาร | Have you eaten yet? I'm going to buy some food. | original |
 | gɔ̂-dii | aa-hǎan tîi-nîi gɔ̂-dii kráp | อาหารที่นี่ก็ดีครับ | The food here is pretty good. | original |
 | gɔ̂-dii | roong-rɛɛm níi gɔ̂-dii | โรงแรมนี้ก็ดี | This hotel is pretty good. | original |
-| gɔ̂-dii | aa-gàat wan-níi gɔ̂-dii | อากาศวันนี้ก็ดี | The weather today is pretty good. | original |
+| gɔ̂-dii | gaa-fɛɛ níi gɔ̂-dii kráp | กาแฟนี้ก็ดีครับ | This coffee is pretty good. | original |
 | oo-kee | nʉ̀ng rɔ́ɔi sǎam sìp bàat oo-kee mǎi kráp | หนึ่งร้อยสามสิบบาทโอเคไหมครับ | 130 baht. Is that okay? | original |
-| oo-kee | oo-kee kráp, pǒm ao nîi | โอเคครับ ผมเอานี่ | Okay, I'll take this. | original |
-| oo-kee | wan-níi mâi dâai, prûng-níi oo-kee mǎi kráp | วันนี้ไม่ได้ พรุ่งนี้โอเคไหมครับ | Today isn't possible. Is tomorrow okay? | original |
+| oo-kee | oo-kee kráp, pǒm jà bpai | โอเคครับ ผมจะไป | Okay, I'll go. | original |
+| oo-kee | bpai gàp pǒm oo-kee mǎi kráp | ไปกับผมโอเคไหมครับ | Come with me, okay? | original |
 | ngán-ngán | nǎng ngán-ngán | หนังงั้นๆ | The film was so-so. | original |
 | ngán-ngán | aa-hǎan tîi roong-rɛɛm ngán-ngán | อาหารที่โรงแรมงั้นๆ | The food at the hotel is so-so. | original |
 | ngán-ngán | gaa-fɛɛ tîi-nîi ngán-ngán | กาแฟที่นี่งั้นๆ | The coffee here is so-so. | original |
@@ -224,84 +224,84 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | chə̌əi-chə̌əi | aa-hǎan yîi-bpùn, pǒm chə̌əi-chə̌əi kráp | อาหารญี่ปุ่น ผมเฉยๆครับ | Japanese food? I feel neutral about it. | original |
 | chə̌əi-chə̌əi | kǎo chə̌əi-chə̌əi gàp fút-bɔn | เขาเฉยๆกับฟุตบอล | He is indifferent to football. | original |
 | dii | nǎng-sʉ̌ʉ lêm níi dii mâak | หนังสือเล่มนี้ดีมาก | This book is very good. | original |
-| dii | aa-gàat wan-níi dii | อากาศวันนี้ดี | The weather is good today. | original |
+| dii | náam níi mâi dii | น้ำนี้ไม่ดี | This water isn't good. | original |
 | dii | roong-rɛɛm níi dii mǎi kráp | โรงแรมนี้ดีไหมครับ | Is this hotel good? | original |
 | mâi-sà-baai | wan-níi pǒm mâi-sà-baai | วันนี้ผมไม่สบาย | I'm not well today. | original |
 | mâi-sà-baai | kǎo mâi maa prɔ́-wâa kǎo mâi-sà-baai | เขาไม่มาเพราะว่าเขาไม่สบาย | He isn't coming because he is sick. | original |
-| mâi-sà-baai | dèk mâi-sà-baai, dtɔ̂ng bpai roong-pá-yaa-baan | เด็กไม่สบาย ต้องไปโรงพยาบาล | The child is sick and must go to hospital. | original |
+| mâi-sà-baai | kruu mâi-sà-baai, mâi maa roong-rian | ครูไม่สบาย ไม่มาโรงเรียน | The teacher is unwell and isn't coming to school. | original |
 | lɛ́ɛo | pǒm gin kâao lɛ́ɛo kráp | ผมกินข้าวแล้วครับ | I have already eaten. | original |
 | lɛ́ɛo | kǎo glàp-bâan lɛ́ɛo | เขากลับบ้านแล้ว | She has already gone home. | original |
 | lɛ́ɛo | rót-fai maa lɛ́ɛo | รถไฟมาแล้ว | The train is here already. | original |
 | yang | kǎo yang mâi maa | เขายังไม่มา | He hasn't come yet. | original |
 | yang | pǒm yang mâi gin kâao | ผมยังไม่กินข้าว | I haven't eaten yet. | original |
-| yang | dèk yang nɔɔn yùu | เด็กยังนอนอยู่ | The child is still sleeping. | original |
-| duu | bpòk-gà-dtì pǒm duu tii-wii | ปกติผมดูทีวี | Normally, I watch TV. | notes |
-| duu | bpòk-gà-dtì kun duu fút-bɔn mǎi | ปกติคุณดูฟุตบอลไหม | Do you usually watch football? | notes |
+| yang | pǒm yang mâi yàak bpai | ผมยังไม่อยากไป | I don't want to go yet. | original |
+| duu | kǎo chɔ̂ɔp duu nǎng | เขาชอบดูหนัง | She likes watching films. | original |
+| duu | kun jà duu à-rai kráp | คุณจะดูอะไรครับ | What are you going to watch? | original |
 | duu | pǒm yàak duu nǎng gàp pʉ̂an | ผมอยากดูหนังกับเพื่อน | I want to watch a film with friends. | original |
-| fang | pǒm gam-lang fang pleeng yùu | ผมกำลังฟังเพลงอยู่ | I am listening to music. | notes |
-| fang | bpòk-gà-dtì pǒm fang pleeng tai | ปกติผมฟังเพลงไทย | I usually listen to Thai songs. | notes |
+| fang | pǒm chɔ̂ɔp fang kǎo pûut | ผมชอบฟังเขาพูด | I like listening to her speak. | original |
+| fang | wan-níi pûak-rao jà fang pleeng | วันนี้พวกเราจะฟังเพลง | Today we will listen to music. | original |
 | fang | fang kruu nɔ̀i kráp | ฟังครูหน่อยครับ | Please listen to the teacher. | original |
-| dtʉ̀ʉn | pǒm dtʉ̀ʉn hòk moong cháao | ผมตื่นหกโมงเช้า | I wake up at 6 a.m. | original |
+| dtʉ̀ʉn | krɔ̂ɔp-krua kɔ̌ɔng pǒm yang mâi dtʉ̀ʉn | ครอบครัวของผมยังไม่ตื่น | My family hasn't woken up yet. | original |
 | dtʉ̀ʉn | kǎo dtʉ̀ʉn sǎai | เขาตื่นสาย | He wakes up late. | original |
 | dtʉ̀ʉn | dèk dtʉ̀ʉn lɛ́ɛo | เด็กตื่นแล้ว | The child is already awake. | original |
 | nɔɔn | pǒm yàak nɔɔn | ผมอยากนอน | I want to sleep. | original |
-| nɔɔn | mǎa chɔ̂ɔp nɔɔn bon dtiang | หมาชอบนอนบนเตียง | The dog likes sleeping on the bed. | original |
+| nɔɔn | mǎa chɔ̂ɔp nɔɔn nai bâan | หมาชอบนอนในบ้าน | The dog likes sleeping in the house. | original |
 | nɔɔn | wan-níi pǒm nɔɔn tîi roong-rɛɛm | วันนี้ผมนอนที่โรงแรม | Today I'm sleeping at a hotel. | original |
 | dəən | pǒm chɔ̂ɔp dəən bpai roong-rian | ผมชอบเดินไปโรงเรียน | I like walking to school. | original |
 | dəən | kǎo dəən cháa mâak | เขาเดินช้ามาก | She walks very slowly. | original |
-| dəən | dəən jàak tîi-nîi glai mǎi kráp | เดินจากที่นี่ไกลไหมครับ | Is it far to walk from here? | original |
-| pûut | pǒm pûut paa-sǎa tai mâi dâai | ผมพูดภาษาไทยไม่ได้ | I cannot speak Thai. | notes |
-| pûut | pûut cháa nɔ̀i dâai mǎi kráp | พูดช้าหน่อยได้ไหมครับ | Could you speak slowly, please? | original |
-| pûut | kǎo pûut paa-sǎa ang-grìt dâai mǎi kráp | เขาพูดภาษาอังกฤษได้ไหมครับ | Can she speak English? | notes |
+| dəən | pûak-rao dəən bpai bâan kɔ̌ɔng pʉ̂an | พวกเราเดินไปบ้านของเพื่อน | We walk to a friend's house. | original |
+| pûut | kruu pûut paa-sǎa ang-grìt dii mâak | ครูพูดภาษาอังกฤษดีมาก | The teacher speaks English very well. | original |
+| pûut | pûak-kǎo pûut paa-sǎa à-rai kráp | พวกเขาพูดภาษาอะไรครับ | What language do they speak? | original |
+| pûut | kǎo mâi yàak pûut gàp pǒm | เขาไม่อยากพูดกับผม | She doesn't want to talk to me. | original |
 | kǐan | pǒm kǐan paa-sǎa tai dâai | ผมเขียนภาษาไทยได้ | I can write Thai. | original |
 | kǐan | kǐan chʉ̂ʉ tîi-nîi kráp | เขียนชื่อที่นี่ครับ | Write your name here. | original |
 | kǐan | kǎo gam-lang kǐan nǎng-sʉ̌ʉ | เขากำลังเขียนหนังสือ | He is writing a book. | original |
 | àan | pǒm chɔ̂ɔp àan nǎng-sʉ̌ʉ | ผมชอบอ่านหนังสือ | I like reading books. | original |
 | àan | kun àan paa-sǎa tai dâai mǎi kráp | คุณอ่านภาษาไทยได้ไหมครับ | Can you read Thai? | original |
-| àan | mɛ̂ɛ àan nǎng-sʉ̌ʉ gàp dèk | แม่อ่านหนังสือกับเด็ก | The mother is reading a book with the child. | original |
+| àan | kruu jà àan nǎng-sʉ̌ʉ gàp pûak-rao | ครูจะอ่านหนังสือกับพวกเรา | The teacher will read a book with us. | original |
 | àap-náam | pǒm àap-náam lɛ́ɛo | ผมอาบน้ำแล้ว | I have already showered. | original |
-| àap-náam | kǎo gam-lang àap-náam yùu | เขากำลังอาบน้ำอยู่ | He is taking a shower. | original |
-| àap-náam | bpòk-gà-dtì pǒm àap-náam dtɔɔn-cháao | ปกติผมอาบน้ำตอนเช้า | I usually shower in the morning. | original |
-| lên | bpòk-gà-dtì kun lên bpia-noo mǎi | ปกติคุณเล่นเปียโนไหม | Do you usually play piano? | notes |
-| lên | dèk gam-lang lên tîi sǔan | เด็กกำลังเล่นที่สวน | The children are playing in the park. | original |
-| lên | kǎo lên fút-bɔn gèng mâak | เขาเล่นฟุตบอลเก่งมาก | He plays football very well. | original |
-| ɔ̀ɔk-gam-lang-gaai | bpòk-gà-dtì pǒm ɔ̀ɔk-gam-lang-gaai | ปกติผมออกกำลังกาย | Normally, I exercise. | notes |
-| ɔ̀ɔk-gam-lang-gaai | kun chɔ̂ɔp ɔ̀ɔk-gam-lang-gaai mǎi | คุณชอบออกกำลังกายไหม | Do you like to exercise? | notes |
-| ɔ̀ɔk-gam-lang-gaai | pǒm jà mâi ɔ̀ɔk-gam-lang-gaai | ผมจะไม่ออกกำลังกาย | I will not exercise. | notes |
-| gam-lang | kǎo gam-lang tam-ngaan yùu | เขากำลังทำงานอยู่ | He is working. | notes |
-| gam-lang | pǒm gam-lang pák-pɔ̀n yùu | ผมกำลังพักผ่อนอยู่ | I am resting. | notes |
+| àap-náam | kǎo yang mâi àap-náam | เขายังไม่อาบน้ำ | He hasn't showered yet. | original |
+| àap-náam | mǎa mâi chɔ̂ɔp àap-náam | หมาไม่ชอบอาบน้ำ | The dog doesn't like having a bath. | original |
+| lên | pûak-kǎo chɔ̂ɔp lên gàp mǎa | พวกเขาชอบเล่นกับหมา | They like playing with the dog. | original |
+| lên | kǎo yàak lên fút-bɔn | เขาอยากเล่นฟุตบอล | He wants to play football. | original |
+| lên | kun lên gàp pǒm dâai mǎi kráp | คุณเล่นกับผมได้ไหมครับ | Can you play with me? | original |
+| ɔ̀ɔk-gam-lang-gaai | wan-níi pǒm jà ɔ̀ɔk-gam-lang-gaai gàp pʉ̂an | วันนี้ผมจะออกกำลังกายกับเพื่อน | Today I will exercise with a friend. | original |
+| ɔ̀ɔk-gam-lang-gaai | kǎo ɔ̀ɔk-gam-lang-gaai tîi sǔan | เขาออกกำลังกายที่สวน | She exercises at the park. | original |
+| ɔ̀ɔk-gam-lang-gaai | pǒm yàak ɔ̀ɔk-gam-lang-gaai nai bâan | ผมอยากออกกำลังกายในบ้าน | I want to exercise in the house. | original |
+| gam-lang | kǎo gam-lang àan nǎng-sʉ̌ʉ | เขากำลังอ่านหนังสือ | He is reading a book. | original |
+| gam-lang | pǒm gam-lang àap-náam | ผมกำลังอาบน้ำ | I'm taking a shower. | original |
 | gam-lang | pûak-kǎo gam-lang gin kâao | พวกเขากำลังกินข้าว | They are eating. | original |
-| bpòk-gà-dtì | bpòk-gà-dtì pǒm duu tii-wii dtɔɔn-yen | ปกติผมดูทีวีตอนเย็น | Normally, I watch TV in the evening. | original |
+| bpòk-gà-dtì | bpòk-gà-dtì pǒm dəən bpai roong-rian | ปกติผมเดินไปโรงเรียน | I normally walk to school. | original |
 | bpòk-gà-dtì | bpòk-gà-dtì kun tam à-rai kráp | ปกติคุณทำอะไรครับ | What do you normally do? | original |
 | bpòk-gà-dtì | bpòk-gà-dtì kǎo mâi dʉ̀ʉm bia | ปกติเขาไม่ดื่มเบียร์ | She doesn't normally drink beer. | original |
 | pleeng | pǒm chɔ̂ɔp pleeng tai | ผมชอบเพลงไทย | I like Thai songs. | original |
 | pleeng | pleeng níi sà-nùk mâak | เพลงนี้สนุกมาก | This song is great fun. | original |
 | pleeng | kun chɔ̂ɔp fang pleeng à-rai kráp | คุณชอบฟังเพลงอะไรครับ | What songs do you like to listen to? | original |
-| dtà-làat | dtà-làat yùu tîi-nǎi | ตลาดอยู่ที่ไหน | Where is the market? | notes |
+| dtà-làat | kruu gam-lang dəən bpai dtà-làat | ครูกำลังเดินไปตลาด | The teacher is walking to the market. | original |
 | dtà-làat | pǒm sʉ́ʉ pǒn-lá-máai tîi dtà-làat | ผมซื้อผลไม้ที่ตลาด | I buy fruit at the market. | original |
-| dtà-làat | dtà-làat yùu dtrong-kâam gàp sà-tǎa-nii-dtam-rùat kráp | ตลาดอยู่ตรงข้ามกับสถานีตำรวจครับ | The market is opposite the police station. | notes |
+| dtà-làat | nai dtà-làat mii aa-hǎan yə́ | ในตลาดมีอาหารเยอะ | There is a lot of food in the market. | original |
 | gaan-bâan | gaan-bâan níi yâak mâak | การบ้านนี้ยากมาก | This homework is very difficult. | original |
-| gaan-bâan | kun tam gaan-bâan sèt rʉ́-yang kráp | คุณทำการบ้านเสร็จรึยังครับ | Have you finished your homework? | original |
+| gaan-bâan | pǒm tam gaan-bâan lɛ́ɛo | ผมทำการบ้านแล้ว | I have already done my homework. | original |
 | gaan-bâan | wan-níi mâi mii gaan-bâan | วันนี้ไม่มีการบ้าน | There is no homework today. | original |
-| lɛ́ | kǎo sǔai lɛ́ jai-dii | เขาสวยและใจดี | She is pretty and kind. | notes |
-| lɛ́ | aa-hǎan à-rɔ̀i lɛ́ tùuk | อาหารอร่อยและถูก | The food is delicious and cheap. | notes |
+| lɛ́ | pûak-rao gin kâao lɛ́ dʉ̀ʉm náam | พวกเรากินข้าวและดื่มน้ำ | We eat rice and drink water. | original |
+| lɛ́ | kǎo sʉ́ʉ gaa-fɛɛ lɛ́ glûai | เขาซื้อกาแฟและกล้วย | She buys coffee and bananas. | original |
 | lɛ́ | pǒm mii mǎa lɛ́ mɛɛo | ผมมีหมาและแมว | I have a dog and a cat. | original |
 | ngaan | pǒm mii ngaan yə́ | ผมมีงานเยอะ | I have a lot of work. | original |
 | ngaan | ngaan kɔ̌ɔng kun bpen yang-ngai kráp | งานของคุณเป็นยังไงครับ | How is your job? | original |
-| ngaan | ngaan mài kɔ̌ɔng pǒm sà-nùk mâak | งานใหม่ของผมสนุกมาก | My new job is great fun. | original |
+| ngaan | kǎo mii ngaan dii mâak | เขามีงานดีมาก | She has a very good job. | original |
 | ngaan-bâan | pǒm mâi chɔ̂ɔp tam ngaan-bâan | ผมไม่ชอบทำงานบ้าน | I don't like doing housework. | original |
 | ngaan-bâan | wan-níi pǒm dtɔ̂ng tam ngaan-bâan | วันนี้ผมต้องทำงานบ้าน | I have to do housework today. | original |
-| ngaan-bâan | kǎo tam ngaan-bâan túk wan | เขาทำงานบ้านทุกวัน | He does housework every day. | original |
-| tam-ngaan | pûak-kǎo gam-lang tam-ngaan yùu | พวกเขากำลังทำงานอยู่ | They are working. | original |
+| ngaan-bâan | wan-níi pûak-kǎo gam-lang tam ngaan-bâan | วันนี้พวกเขากำลังทำงานบ้าน | They are doing housework today. | original |
+| tam-ngaan | wan-níi pǒm tam-ngaan gàp pʉ̂an | วันนี้ผมทำงานกับเพื่อน | I'm working with a friend today. | original |
 | tam-ngaan | pǒm tam-ngaan tîi tá-naa-kaan | ผมทำงานที่ธนาคาร | I work at a bank. | original |
 | tam-ngaan | kun tam-ngaan tîi-nǎi kráp | คุณทำงานที่ไหนครับ | Where do you work? | original |
-| tam-aa-hǎan | pǒm chɔ̂ɔp tam-aa-hǎan | ผมชอบทำอาหาร | I like cooking. | notes |
-| tam-aa-hǎan | kǎo tam-aa-hǎan mâi dâai | เขาทำอาหารไม่ได้ | He cannot cook. | notes |
-| tam-aa-hǎan | mɛ̂ɛ gam-lang tam-aa-hǎan nai hɔ̂ng-krua | แม่กำลังทำอาหารในห้องครัว | Mum is cooking in the kitchen. | original |
-| kàp-rót | pǒm kàp-rót dâai | ผมขับรถได้ | I can drive a car. | notes |
-| kàp-rót | kun kàp-rót dâai mǎi | คุณขับรถได้ไหม | Can you drive a car? | notes |
+| tam-aa-hǎan | pǒm jà tam-aa-hǎan lɛ́ duu nǎng | ผมจะทำอาหารและดูหนัง | I will cook and watch a film. | original |
+| tam-aa-hǎan | kruu tam-aa-hǎan tai dâai | ครูทำอาหารไทยได้ | The teacher can cook Thai food. | original |
+| tam-aa-hǎan | kǎo gam-lang tam-aa-hǎan tîi bâan | เขากำลังทำอาหารที่บ้าน | She is cooking at home. | original |
+| kàp-rót | wan-níi pǒm kàp-rót bpai dtà-làat | วันนี้ผมขับรถไปตลาด | Today I'm driving to the market. | original |
+| kàp-rót | kǎo kàp-rót dii mâak | เขาขับรถดีมาก | She drives very well. | original |
 | kàp-rót | kǎo kàp-rót bpai tam-ngaan | เขาขับรถไปทำงาน | She drives to work. | original |
-| kìi | pûak-kǎo kìi mɔɔ-dtəə-sai dâai mǎi | พวกเขาขี่มอเตอร์ไซค์ได้ไหม | Can they ride a motorcycle? | notes |
+| kìi | kruu chɔ̂ɔp kìi mɔɔ-dtəə-sai | ครูชอบขี่มอเตอร์ไซค์ | The teacher likes riding a motorbike. | original |
 | kìi | pǒm kìi jàk-grà-yaan bpai roong-rian | ผมขี่จักรยานไปโรงเรียน | I ride a bicycle to school. | original |
 | kìi | kǎo chɔ̂ɔp kìi máa | เขาชอบขี่ม้า | She likes riding horses. | original |
 | mɔɔ-dtəə-sai | kǎo kìi mɔɔ-dtəə-sai bpai tam-ngaan | เขาขี่มอเตอร์ไซค์ไปทำงาน | He rides a motorbike to work. | original |
@@ -309,76 +309,76 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | mɔɔ-dtəə-sai | pǒm yàak sʉ́ʉ mɔɔ-dtəə-sai mài | ผมอยากซื้อมอเตอร์ไซค์ใหม่ | I want to buy a new motorbike. | original |
 | jàk-grà-yaan | pǒm mii jàk-grà-yaan nʉ̀ng kan | ผมมีจักรยานหนึ่งคัน | I have one bicycle. | original |
 | jàk-grà-yaan | jàk-grà-yaan kɔ̌ɔng kǎo pɛɛng mâak | จักรยานของเขาแพงมาก | His bicycle is very expensive. | original |
-| jàk-grà-yaan | dèk gam-lang kìi jàk-grà-yaan nai sǔan | เด็กกำลังขี่จักรยานในสวน | The child is riding a bicycle in the park. | original |
+| jàk-grà-yaan | pʉ̂an kɔ̌ɔng pǒm jà sʉ́ʉ jàk-grà-yaan | เพื่อนของผมจะซื้อจักรยาน | My friend will buy a bicycle. | original |
 | kui | pǒm chɔ̂ɔp kui gàp pʉ̂an | ผมชอบคุยกับเพื่อน | I like chatting with friends. | original |
 | kui | pûak-kǎo gam-lang kui yùu | พวกเขากำลังคุยอยู่ | They are chatting. | original |
 | kui | kǎo kui gàp kruu naan | เขาคุยกับครูนาน | He talked with the teacher for a long time. | original |
 | glàp-bâan | pǒm yàak glàp-bâan | ผมอยากกลับบ้าน | I want to go home. | original |
 | glàp-bâan | kun jà glàp-bâan mʉ̂a-rài kráp | คุณจะกลับบ้านเมื่อไหร่ครับ | When will you go home? | original |
 | glàp-bâan | wan-níi pǒm glàp-bâan gàp pʉ̂an | วันนี้ผมกลับบ้านกับเพื่อน | Today I'm going home with a friend. | original |
-| sʉ́ʉ-kɔ̌ɔng | kun jà sʉ́ʉ-kɔ̌ɔng mǎi | คุณจะซื้อของไหม | Will you go shopping? | notes |
+| sʉ́ʉ-kɔ̌ɔng | wan-níi pûak-kǎo jà sʉ́ʉ-kɔ̌ɔng tîi dtà-làat | วันนี้พวกเขาจะซื้อของที่ตลาด | Today they will go shopping at the market. | original |
 | sʉ́ʉ-kɔ̌ɔng | kǎo chɔ̂ɔp sʉ́ʉ-kɔ̌ɔng tîi hâang | เขาชอบซื้อของที่ห้าง | She likes shopping at the mall. | original |
 | sʉ́ʉ-kɔ̌ɔng | pǒm bpai sʉ́ʉ-kɔ̌ɔng gàp mɛ̂ɛ | ผมไปซื้อของกับแม่ | I'm going shopping with my mother. | original |
 | bpai-tîao | pǒm chɔ̂ɔp bpai-tîao gàp pʉ̂an | ผมชอบไปเที่ยวกับเพื่อน | I like travelling with friends. | original |
 | bpai-tîao | wan-sǎo-aa-tít kun jà bpai-tîao tîi-nǎi kráp | วันเสาร์อาทิตย์คุณจะไปเที่ยวที่ไหนครับ | Where will you travel this weekend? | original |
-| bpai-tîao | kǎo bpai-tîao bprà-têet jiin bɔ̀i | เขาไปเที่ยวประเทศจีนบ่อย | He often travels to China. | original |
+| bpai-tîao | pûak-rao yàak bpai-tîao bprà-têet yîi-bpùn | พวกเราอยากไปเที่ยวประเทศญี่ปุ่น | We want to travel to Japan. | original |
 | nǎng | pǒm chɔ̂ɔp duu nǎng | ผมชอบดูหนัง | I like watching films. | original |
 | nǎng | nǎng tai sà-nùk mâak | หนังไทยสนุกมาก | Thai films are great fun. | original |
 | nǎng | wan-níi pûak-rao jà bpai duu nǎng | วันนี้พวกเราจะไปดูหนัง | Today we're going to watch a film. | original |
-| dâai | pǒm kàp-rót mâi dâai | ผมขับรถไม่ได้ | I cannot drive a car. | notes |
-| dâai | kǎo tam-aa-hǎan dâai mǎi | เขาทำอาหารได้ไหม | Can he cook? | notes |
+| dâai | pǒm gin aa-hǎan pèt dâai | ผมกินอาหารเผ็ดได้ | I can eat spicy food. | original |
+| dâai | pûak-rao bpai dâai mǎi kráp | พวกเราไปได้ไหมครับ | Can we go? | original |
 | dâai | pǒm wâai-náam dâai | ผมว่ายน้ำได้ | I can swim. | original |
 | nâng | nâng tîi-nîi dâai mǎi kráp | นั่งที่นี่ได้ไหมครับ | Can I sit here? | original |
 | nâng | kǎo gam-lang nâng àan nǎng-sʉ̌ʉ | เขากำลังนั่งอ่านหนังสือ | She is sitting and reading a book. | original |
 | nâng | pǒm chɔ̂ɔp nâng kâang-nâa | ผมชอบนั่งข้างหน้า | I like sitting in front. | original |
 | yʉʉn | kǎo gam-lang yʉʉn yùu | เขากำลังยืนอยู่ | He is standing. | original |
-| yʉʉn | kruu yʉʉn kâang-nâa hɔ̂ng-rian | ครูยืนข้างหน้าห้องเรียน | The teacher stands in front of the classroom. | original |
+| yʉʉn | pûak-kǎo yʉʉn gàp kruu | พวกเขายืนกับครู | They are standing with the teacher. | original |
 | yʉʉn | pǒm mâi yàak yʉʉn naan | ผมไม่อยากยืนนาน | I don't want to stand for a long time. | original |
-| wîng | pǒm jà wîng | ผมจะวิ่ง | I will run. | notes |
+| wîng | pǒm wîng lɛ́ wâai-náam dâai | ผมวิ่งและว่ายน้ำได้ | I can run and swim. | original |
 | wîng | kǎo wîng reo mâak | เขาวิ่งเร็วมาก | She runs very fast. | original |
 | wîng | pǒm chɔ̂ɔp wîng tîi sǔan | ผมชอบวิ่งที่สวน | I like running in the park. | original |
-| wâai-náam | pǒm gam-lang wâai-náam yùu | ผมกำลังว่ายน้ำอยู่ | I am swimming. | notes |
-| wâai-náam | pǒm chɔ̂ɔp wâai-náam kráp | ผมชอบว่ายน้ำครับ | I like swimming. | notes |
+| wâai-náam | máa wâai-náam dâai mǎi kráp | ม้าว่ายน้ำได้ไหมครับ | Can horses swim? | original |
+| wâai-náam | pʉ̂an kɔ̌ɔng pǒm mâi chɔ̂ɔp wâai-náam | เพื่อนของผมไม่ชอบว่ายน้ำ | My friend doesn't like swimming. | original |
 | wâai-náam | dèk wâai-náam dâai mǎi kráp | เด็กว่ายน้ำได้ไหมครับ | Can the child swim? | original |
 | sák-pâa | wan-níi pǒm dtɔ̂ng sák-pâa | วันนี้ผมต้องซักผ้า | I have to do the laundry today. | original |
 | sák-pâa | kǎo gam-lang sák-pâa yùu | เขากำลังซักผ้าอยู่ | He is doing the laundry. | original |
 | sák-pâa | pǒm sák-pâa sèt lɛ́ɛo | ผมซักผ้าเสร็จแล้ว | I have finished the laundry. | original |
-| láang-jaan | kǎo gam-lang láang-jaan yùu | เขากำลังล้างจานอยู่ | She is washing the dishes. | notes |
+| láang-jaan | pǒm tam-aa-hǎan, kun láang-jaan | ผมทำอาหาร คุณล้างจาน | I cook, you wash the dishes. | original |
 | láang-jaan | pǒm mâi chɔ̂ɔp láang-jaan | ผมไม่ชอบล้างจาน | I don't like washing the dishes. | original |
 | láang-jaan | krai jà láang-jaan kráp | ใครจะล้างจานครับ | Who will wash the dishes? | original |
 | pák-pɔ̀n | pǒm yàak pák-pɔ̀n | ผมอยากพักผ่อน | I want to rest. | original |
 | pák-pɔ̀n | wan-yùt pǒm pák-pɔ̀n tîi bâan | วันหยุดผมพักผ่อนที่บ้าน | On my day off I rest at home. | original |
-| pák-pɔ̀n | kun nʉ̀ai mâak, dtɔ̂ng pák-pɔ̀n | คุณเหนื่อยมาก ต้องพักผ่อน | You are very tired. You must rest. | original |
-| dəən-lên | pǒm chɔ̂ɔp bpai dəən-lên bon dɔɔi | ผมชอบไปเดินเล่นบนดอย | I like to go for walks on the mountain. | notes |
+| pák-pɔ̀n | wan-níi kun mâi mii ngaan, pák-pɔ̀n dâai | วันนี้คุณไม่มีงาน พักผ่อนได้ | You have no work today, so you can rest. | original |
+| dəən-lên | pǒm yàak dəən-lên nai mʉang | ผมอยากเดินเล่นในเมือง | I want to go for a stroll in the city. | original |
 | dəən-lên | pûak-rao dəən-lên nai sǔan | พวกเราเดินเล่นในสวน | We go for a stroll in the park. | original |
-| dəən-lên | dtɔɔn-yen kǎo chɔ̂ɔp dəən-lên tîi chaai-hàat | ตอนเย็นเขาชอบเดินเล่นที่ชายหาด | In the evening she likes strolling on the beach. | original |
+| dəən-lên | kǎo chɔ̂ɔp dəən-lên gàp mǎa | เขาชอบเดินเล่นกับหมา | She likes going for a stroll with her dog. | original |
 | rɔ́ɔng-pleeng | kǎo rɔ́ɔng-pleeng gèng mâak | เขาร้องเพลงเก่งมาก | She sings very well. | original |
 | rɔ́ɔng-pleeng | kun chɔ̂ɔp rɔ́ɔng-pleeng mǎi kráp | คุณชอบร้องเพลงไหมครับ | Do you like singing? | original |
 | rɔ́ɔng-pleeng | pûak-kǎo gam-lang rɔ́ɔng-pleeng yùu | พวกเขากำลังร้องเพลงอยู่ | They are singing. | original |
-| fɛɛn | fɛɛn mâi mii rɔɔng-táao yə́ | แฟนไม่มีรองเท้าเยอะ | My partner doesn't have many shoes. | notes |
+| fɛɛn | fɛɛn kɔ̌ɔng pǒm chɔ̂ɔp tam-aa-hǎan | แฟนของผมชอบทำอาหาร | My partner likes cooking. | original |
 | fɛɛn | pǒm chɔ̂ɔp dʉ̀ʉm gaa-fɛɛ gàp fɛɛn | ผมชอบดื่มกาแฟกับแฟน | I like drinking coffee with my partner. | original |
-| fɛɛn | kun mii fɛɛn rʉ́-yang kráp | คุณมีแฟนรึยังครับ | Do you have a partner yet? | original |
-| jà | kǎo jà tam-aa-hǎan tai | เขาจะทำอาหารไทย | He will cook Thai food. | notes |
+| fɛɛn | kǎo yàak mii fɛɛn | เขาอยากมีแฟน | She wants to have a partner. | original |
+| jà | pǒm jà dʉ̀ʉm gaa-fɛɛ rɔ́ɔn | ผมจะดื่มกาแฟร้อน | I will drink hot coffee. | original |
 | jà | kun jà bpai tîi-nǎi kráp | คุณจะไปที่ไหนครับ | Where will you go? | original |
-| jà | prûng-níi pǒm jà pák-pɔ̀n | พรุ่งนี้ผมจะพักผ่อน | Tomorrow I will rest. | original |
+| jà | pûak-rao jà gin kâao gàp kruu | พวกเราจะกินข้าวกับครู | We will eat with the teacher. | original |
 | lék | bâan kɔ̌ɔng pǒm lék | บ้านของผมเล็ก | My house is small. | original |
-| lék | chiang-mài lék gwàa grung-têep | เชียงใหม่เล็กกว่ากรุงเทพฯ | Chiang Mai is smaller than Bangkok. | notes |
-| lék | sʉ̂a dtua níi lék gəən-bpai | เสื้อตัวนี้เล็กเกินไป | This shirt is too small. | original |
-| yài | bâan yài | บ้านใหญ่ | The house is big. | notes |
+| lék | mǎa kɔ̌ɔng pûak-kǎo lék mâak | หมาของพวกเขาเล็กมาก | Their dog is very small. | original |
+| lék | nǎng-sʉ̌ʉ lêm níi lék | หนังสือเล่มนี้เล็ก | This book is small. | original |
+| yài | mǎa dtua níi yài mâak | หมาตัวนี้ใหญ่มาก | This dog is very big. | original |
 | yài | pǒm yàak sʉ́ʉ grà-bpǎo yài | ผมอยากซื้อกระเป๋าใหญ่ | I want to buy a big bag. | original |
 | yài | roong-rian kɔ̌ɔng kun yài mǎi kráp | โรงเรียนของคุณใหญ่ไหมครับ | Is your school big? | original |
-| sân | grà-bproong dtua níi sân gəən-bpai | กระโปรงตัวนี้สั้นเกินไป | This skirt is too short. | original |
+| sân | pleeng níi sân mâak | เพลงนี้สั้นมาก | This song is very short. | original |
 | sân | pǒm kɔ̌ɔng kǎo sân | ผมของเขาสั้น | Her hair is short. | original |
 | sân | gaang-geeng dtua níi sân mâak | กางเกงตัวนี้สั้นมาก | These trousers are very short. | original |
-| yaao | mɛ̂ɛ-náam chii yaao tîi-sùt nai bprà-têet tai | แม่น้ำชียาวที่สุดในประเทศไทย | The Chi river is the longest in Thailand. | notes |
-| yaao | pǒm kɔ̌ɔng kǎo yaao lɛ́ sǔai | ผมของเขายาวและสวย | Her hair is long and beautiful. | original |
+| yaao | chʉ̂ʉ kɔ̌ɔng kǎo yaao mâak | ชื่อของเขายาวมาก | His name is very long. | original |
+| yaao | gaang-geeng dtua níi yaao mâak | กางเกงตัวนี้ยาวมาก | These trousers are very long. | original |
 | yaao | tà-nǒn níi yaao mâak | ถนนนี้ยาวมาก | This road is very long. | original |
 | dtîa | kǎo dtîa gwàa pǒm | เขาเตี้ยกว่าผม | He is shorter than me. | original |
 | dtîa | yaai kɔ̌ɔng pǒm dtîa | ยายของผมเตี้ย | My grandmother is short. | original |
-| dtîa | pʉ̂an kɔ̌ɔng pǒm dtîa dtɛ̀ɛ lɔ̀ɔ | เพื่อนของผมเตี้ยแต่หล่อ | My friend is short but handsome. | original |
-| sǔung | dɔɔi in-tá-non sǔung tîi-sùt nai bprà-têet tai | ดอยอินทนนท์สูงที่สุดในประเทศไทย | Doi Inthanon is the highest in Thailand. | notes |
+| dtîa | kruu kɔ̌ɔng pûak-rao dtîa lɛ́ pɔ̌ɔm | ครูของพวกเราเตี้ยและผอม | Our teacher is short and thin. | original |
+| sǔung | fɛɛn kɔ̌ɔng kun sǔung mǎi kráp | แฟนของคุณสูงไหมครับ | Is your partner tall? | original |
 | sǔung | kǎo sǔung mâak | เขาสูงมาก | She is very tall. | original |
-| sǔung | puu-kǎo lûuk níi sǔung gwàa puu-kǎo lûuk nán | ภูเขาลูกนี้สูงกว่าภูเขาลูกนั้น | This mountain is higher than that mountain. | original |
+| sǔung | puu-kǎo níi sǔung mâak | ภูเขานี้สูงมาก | This mountain is very high. | original |
 | yɛ̂ɛ | aa-gàat wan-níi yɛ̂ɛ mâak | อากาศวันนี้แย่มาก | The weather is terrible today. | original |
 | yɛ̂ɛ | aa-hǎan tîi roong-rɛɛm yɛ̂ɛ | อาหารที่โรงแรมแย่ | The food at the hotel is bad. | original |
 | yɛ̂ɛ | nǎng nán yɛ̂ɛ mâak | หนังนั้นแย่มาก | That film is terrible. | original |
@@ -386,33 +386,33 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | yen | pǒm chɔ̂ɔp dʉ̀ʉm náam yen | ผมชอบดื่มน้ำเย็น | I like drinking cold water. | original |
 | yen | gaa-fɛɛ yen lɛ́ɛo | กาแฟเย็นแล้ว | The coffee has gone cold. | original |
 | nǎao | wan-níi nǎao mâak | วันนี้หนาวมาก | It is very cold today. | original |
-| nǎao | pǒm nǎao, pǒm yàak sài sʉ̂a-gan-nǎao | ผมหนาว ผมอยากใส่เสื้อกันหนาว | I'm cold. I want to wear a sweater. | original |
+| nǎao | nai bâan nǎao mâak | ในบ้านหนาวมาก | It is very cold in the house. | original |
 | nǎao | kun nǎao mǎi kráp | คุณหนาวไหมครับ | Are you cold? | original |
-| tùuk | rɔɔng-táao tùuk | รองเท้าถูก | The shoes are cheap. | notes |
+| tùuk | jàk-grà-yaan kan níi tùuk mâak | จักรยานคันนี้ถูกมาก | This bicycle is very cheap. | original |
 | tùuk | aa-hǎan tîi dtà-làat tùuk mâak | อาหารที่ตลาดถูกมาก | The food at the market is very cheap. | original |
-| tùuk | sʉ̂a dtua níi tùuk gwàa sʉ̂a dtua nán | เสื้อตัวนี้ถูกกว่าเสื้อตัวนั้น | This shirt is cheaper than that shirt. | original |
-| pɛɛng | grà-bpǎo pɛɛng | กระเป๋าแพง | The bag is expensive. | notes |
-| pɛɛng | rɔɔng-táao mâi pɛɛng | รองเท้าไม่แพง | The shoes are not expensive. | notes |
-| pɛɛng | mùak kɔ̌ɔng pǒm pɛɛng tîi-sùt | หมวกของผมแพงที่สุด | My hat is the most expensive. | original |
+| tùuk | pûak-rao yàak sʉ́ʉ aa-hǎan tùuk | พวกเราอยากซื้ออาหารถูก | We want to buy cheap food. | original |
+| pɛɛng | gaa-fɛɛ nai mʉang níi pɛɛng | กาแฟในเมืองนี้แพง | Coffee in this city is expensive. | original |
+| pɛɛng | jàk-grà-yaan mài pɛɛng mâak | จักรยานใหม่แพงมาก | New bicycles are very expensive. | original |
+| pɛɛng | kǎo mâi sʉ́ʉ nǎng-sʉ̌ʉ pɛɛng | เขาไม่ซื้อหนังสือแพง | She doesn't buy expensive books. | original |
 | cháa | kǎo wâai-náam cháa gwàa pǒm | เขาว่ายน้ำช้ากว่าผม | He swims slower than me. | original |
 | cháa | rót-fai níi cháa mâak | รถไฟนี้ช้ามาก | This train is very slow. | original |
 | cháa | kruu pûut cháa | ครูพูดช้า | The teacher speaks slowly. | original |
 | reo | kǎo wîng reo tîi-sùt | เขาวิ่งเร็วที่สุด | She runs the fastest. | original |
 | reo | kun dəən reo mâak | คุณเดินเร็วมาก | You walk very fast. | original |
 | reo | kǎo pûut reo gəən-bpai | เขาพูดเร็วเกินไป | He speaks too fast. | original |
-| sǔai | chiang-mài sǔai | เชียงใหม่สวย | Chiang Mai is beautiful. | notes |
-| sǔai | tá-lee tîi-nîi sǔai mâak | ทะเลที่นี่สวยมาก | The sea here is very beautiful. | original |
+| sǔai | bprà-têet tai sǔai mâak | ประเทศไทยสวยมาก | Thailand is very beautiful. | original |
+| sǔai | bâan kɔ̌ɔng kǎo lék lɛ́ sǔai | บ้านของเขาเล็กและสวย | Her house is small and beautiful. | original |
 | sǔai | grà-bproong dtua níi sǔai mǎi kráp | กระโปรงตัวนี้สวยไหมครับ | Is this skirt pretty? | original |
-| lɔ̀ɔ | kǎo lɔ̀ɔ dtɛ̀ɛ jai-rɔ́ɔn | เขาหล่อแต่ใจร้อน | He is handsome but hot-tempered. | notes |
+| lɔ̀ɔ | kǎo sǔung lɛ́ lɔ̀ɔ | เขาสูงและหล่อ | He is tall and handsome. | original |
 | lɔ̀ɔ | nɔ́ɔng-chaai kɔ̌ɔng pǒm lɔ̀ɔ mâak | น้องชายของผมหล่อมาก | My younger brother is very handsome. | original |
-| lɔ̀ɔ | tá-hǎan kon nán lɔ̀ɔ | ทหารคนนั้นหล่อ | That soldier is handsome. | original |
-| à-rɔ̀i | aa-hǎan tai mâi à-rɔ̀i | อาหารไทยไม่อร่อย | Thai food is not delicious. | notes |
+| lɔ̀ɔ | kruu kon níi lɔ̀ɔ mâak | ครูคนนี้หล่อมาก | This teacher is very handsome. | original |
+| à-rɔ̀i | gaa-fɛɛ níi à-rɔ̀i mǎi kráp | กาแฟนี้อร่อยไหมครับ | Does this coffee taste good? | original |
 | à-rɔ̀i | pǒm chɔ̂ɔp gin aa-hǎan à-rɔ̀i | ผมชอบกินอาหารอร่อย | I like eating delicious food. | original |
-| à-rɔ̀i | má-mûang tîi-nîi à-rɔ̀i tîi-sùt | มะม่วงที่นี่อร่อยที่สุด | The mangoes here are the most delicious. | original |
+| à-rɔ̀i | fɛɛn kɔ̌ɔng pǒm tam-aa-hǎan à-rɔ̀i mâak | แฟนของผมทำอาหารอร่อยมาก | My partner makes very tasty food. | original |
 | sà-nùk | rian paa-sǎa tai sà-nùk mâak | เรียนภาษาไทยสนุกมาก | Studying Thai is great fun. | original |
 | sà-nùk | wan-níi sà-nùk mǎi kráp | วันนี้สนุกไหมครับ | Was today fun? | original |
 | sà-nùk | bpai-tîao gàp pʉ̂an sà-nùk | ไปเที่ยวกับเพื่อนสนุก | Travelling with friends is fun. | original |
-| hǐu | pǒm hǐu mâak | ผมหิวมาก | I am very hungry. | notes |
+| hǐu | pǒm hǐu, pǒm yàak gin kâao | ผมหิว ผมอยากกินข้าว | I'm hungry. I want to eat. | original |
 | hǐu | kun hǐu mǎi kráp | คุณหิวไหมครับ | Are you hungry? | original |
 | hǐu | dèk hǐu lɛ́ɛo | เด็กหิวแล้ว | The child is hungry now. | original |
 | ìm | pǒm ìm lɛ́ɛo kráp | ผมอิ่มแล้วครับ | I'm full now. | original |
@@ -420,11 +420,11 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | ìm | pǒm yang mâi ìm | ผมยังไม่อิ่ม | I'm not full yet. | original |
 | ûan | mɛɛo kɔ̌ɔng pǒm ûan mâak | แมวของผมอ้วนมาก | My cat is very fat. | original |
 | ûan | kǎo mâi ûan | เขาไม่อ้วน | He is not fat. | original |
-| ûan | mǎa dtua níi ûan prɔ́-wâa gin yə́ | หมาตัวนี้อ้วนเพราะว่ากินเยอะ | This dog is fat because it eats a lot. | original |
+| ûan | máa dtua níi ûan mâak | ม้าตัวนี้อ้วนมาก | This horse is very fat. | original |
 | pɔ̌ɔm | kǎo pɔ̌ɔm mâak | เขาผอมมาก | She is very thin. | original |
-| pɔ̌ɔm | mɛɛo dtua níi pɔ̌ɔm gəən-bpai | แมวตัวนี้ผอมเกินไป | This cat is too thin. | original |
+| pɔ̌ɔm | mǎa dtua níi pɔ̌ɔm mâak | หมาตัวนี้ผอมมาก | This dog is very thin. | original |
 | pɔ̌ɔm | pîi-chaai kɔ̌ɔng pǒm sǔung lɛ́ pɔ̌ɔm | พี่ชายของผมสูงและผอม | My older brother is tall and thin. | original |
-| nʉ̀ai | kǎo nʉ̀ai mâak | เขาเหนื่อยมาก | He is very tired. | notes |
+| nʉ̀ai | fɛɛn kɔ̌ɔng pǒm nʉ̀ai, yàak nɔɔn | แฟนของผมเหนื่อย อยากนอน | My partner is tired and wants to sleep. | original |
 | nʉ̀ai | wan-níi pǒm nʉ̀ai, pǒm mâi yàak tam-aa-hǎan | วันนี้ผมเหนื่อย ผมไม่อยากทำอาหาร | I'm tired today. I don't want to cook. | original |
 | nʉ̀ai | kun nʉ̀ai mǎi kráp | คุณเหนื่อยไหมครับ | Are you tired? | original |
 | ngûang | pǒm ngûang mâak | ผมง่วงมาก | I am very sleepy. | original |
@@ -433,23 +433,23 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | yâak | paa-sǎa tai yâak mǎi kráp | ภาษาไทยยากไหมครับ | Is Thai difficult? | original |
 | yâak | ngaan níi yâak gəən-bpai | งานนี้ยากเกินไป | This work is too difficult. | original |
 | yâak | kǐan paa-sǎa jiin yâak mâak | เขียนภาษาจีนยากมาก | Writing Chinese is very difficult. | original |
-| ngâai | paa-sǎa tai ngâai | ภาษาไทยง่าย | Thai is easy. | notes |
+| ngâai | tam-aa-hǎan tai mâi ngâai | ทำอาหารไทยไม่ง่าย | Cooking Thai food isn't easy. | original |
 | ngâai | gaan-bâan wan-níi ngâai | การบ้านวันนี้ง่าย | Today's homework is easy. | original |
 | ngâai | wâai-náam ngâai mâak | ว่ายน้ำง่ายมาก | Swimming is very easy. | original |
-| sà-àat | hɔ̂ng-náam mâi sà-àat | ห้องน้ำไม่สะอาด | The bathroom is not clean. | notes |
+| sà-àat | bâan kɔ̌ɔng kǎo sà-àat mâak | บ้านของเขาสะอาดมาก | Her house is very clean. | original |
 | sà-àat | hɔ̂ng-nɔɔn kɔ̌ɔng kǎo sà-àat mâak | ห้องนอนของเขาสะอาดมาก | Her bedroom is very clean. | original |
 | sà-àat | pǒm yàak yùu roong-rɛɛm sà-àat | ผมอยากอยู่โรงแรมสะอาด | I want to stay at a clean hotel. | original |
-| sòk-gà-bpròk | roong-rian sòk-gà-bpròk mâak | โรงเรียนสกปรกมาก | The school is very dirty. | notes |
-| sòk-gà-bpròk | chút-nɔɔn pǒm sòk-gà-bpròk | ชุดนอนผมสกปรก | My pyjamas are dirty. | notes |
+| sòk-gà-bpròk | mǎa sòk-gà-bpròk mâak, dtɔ̂ng àap-náam | หมาสกปรกมาก ต้องอาบน้ำ | The dog is very dirty and needs a bath. | original |
+| sòk-gà-bpròk | náam nai mɛ̂ɛ-náam sòk-gà-bpròk | น้ำในแม่น้ำสกปรก | The water in the river is dirty. | original |
 | sòk-gà-bpròk | rɔɔng-táao kɔ̌ɔng kun sòk-gà-bpròk | รองเท้าของคุณสกปรก | Your shoes are dirty. | original |
 | ruai | kǎo ruai mâak | เขารวยมาก | He is very rich. | original |
 | ruai | pǒm yàak ruai | ผมอยากรวย | I want to be rich. | original |
-| ruai | mɔ̌ɔ kon nán ruai mǎi kráp | หมอคนนั้นรวยไหมครับ | Is that doctor rich? | original |
+| ruai | krɔ̂ɔp-krua kɔ̌ɔng kǎo ruai mǎi kráp | ครอบครัวของเขารวยไหมครับ | Is his family rich? | original |
 | jon | kǎo mâi jon | เขาไม่จน | She is not poor. | original |
 | jon | krɔ̂ɔp-krua kɔ̌ɔng kǎo jon mâak | ครอบครัวของเขาจนมาก | His family is very poor. | original |
 | jon | nák-kǐan kon níi jon | นักเขียนคนนี้จน | This writer is poor. | original |
 | mài | pǒm yàak sʉ́ʉ grà-bpǎo mài | ผมอยากซื้อกระเป๋าใหม่ | I want to buy a new bag. | original |
-| mài | roong-rian mài kɔ̌ɔng pǒm yài | โรงเรียนใหม่ของผมใหญ่ | My new school is big. | original |
+| mài | kǎo mii jàk-grà-yaan mài | เขามีจักรยานใหม่ | She has a new bicycle. | original |
 | mài | kruu mài jai-dii mâak | ครูใหม่ใจดีมาก | The new teacher is very kind. | original |
 | gào | wát níi gào mâak | วัดนี้เก่ามาก | This temple is very old. | original |
 | gào | pǒm chɔ̂ɔp bâan gào | ผมชอบบ้านเก่า | I like old houses. | original |
@@ -457,61 +457,61 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | gɛ̀ɛ | bpùu kɔ̌ɔng pǒm gɛ̀ɛ lɛ́ɛo | ปู่ของผมแก่แล้ว | My grandfather is old now. | original |
 | gɛ̀ɛ | mǎa kɔ̌ɔng kǎo gɛ̀ɛ mâak | หมาของเขาแก่มาก | His dog is very old. | original |
 | gɛ̀ɛ | pǒm yang mâi gɛ̀ɛ | ผมยังไม่แก่ | I'm not old yet. | original |
-| mâak | paa-sǎa tai ngâai mâak | ภาษาไทยง่ายมาก | Thai is very easy. | notes |
-| mâak | bâan yài mâak | บ้านใหญ่มาก | The house is very big. | notes |
-| mâak | pǒm hǐu mâak | ผมหิวมาก | I am very hungry. | notes |
-| yang-ngai | roong-rian kɔ̌ɔng kun bpen yang-ngai | โรงเรียนของคุณเป็นยังไง | How is your school? | notes |
+| mâak | pǒm chɔ̂ɔp mǎa mâak | ผมชอบหมามาก | I like dogs very much. | original |
+| mâak | kǎo ngǎo mâak | เขาเหงามาก | She is very lonely. | original |
+| mâak | náam rɔ́ɔn mâak | น้ำร้อนมาก | The water is very hot. | original |
+| yang-ngai | pûak-rao bpai dtà-làat yang-ngai kráp | พวกเราไปตลาดยังไงครับ | How do we get to the market? | original |
 | yang-ngai | bpai sà-nǎam-bin yang-ngai kráp | ไปสนามบินยังไงครับ | How do I get to the airport? | original |
-| yang-ngai | aa-hǎan tai bpen yang-ngai | อาหารไทยเป็นยังไง | How is Thai food? | notes |
-| grà-bpǎo | grà-bpǎo bai níi kɔ̌ɔng krai kráp | กระเป๋าใบนี้ของใครครับ | Whose bag is this? | original |
+| yang-ngai | nǎng bpen yang-ngai kráp | หนังเป็นยังไงครับ | How was the film? | original |
+| grà-bpǎo | grà-bpǎo kɔ̌ɔng kun mài mǎi kráp | กระเป๋าของคุณใหม่ไหมครับ | Is your bag new? | original |
 | grà-bpǎo | grà-bpǎo kɔ̌ɔng pǒm yùu tîi-nǎi | กระเป๋าของผมอยู่ที่ไหน | Where is my bag? | original |
 | grà-bpǎo | pǒm mii grà-bpǎo sɔ̌ɔng bai | ผมมีกระเป๋าสองใบ | I have two bags. | original |
-| rɔɔng-táao | rɔɔng-táao tâo-rài kráp | รองเท้าเท่าไหร่ครับ | How much are the shoes? | notes |
+| rɔɔng-táao | rɔɔng-táao mài kɔ̌ɔng kǎo sǔai | รองเท้าใหม่ของเขาสวย | His new shoes look nice. | original |
 | rɔɔng-táao | pǒm yàak sʉ́ʉ rɔɔng-táao mài | ผมอยากซื้อรองเท้าใหม่ | I want to buy new shoes. | original |
 | rɔɔng-táao | pǒm mii rɔɔng-táao sǎam kûu | ผมมีรองเท้าสามคู่ | I have three pairs of shoes. | original |
 | hɔ̂ng-náam | hɔ̂ng-náam yùu kâang-lǎng kráp | ห้องน้ำอยู่ข้างหลังครับ | The bathroom is at the back. | original |
 | hɔ̂ng-náam | kǎo gam-lang tam-kwaam-sà-àat hɔ̂ng-náam | เขากำลังทำความสะอาดห้องน้ำ | He is cleaning the bathroom. | original |
-| hɔ̂ng-náam | bâan lǎng níi mii hɔ̂ng-náam sɔ̌ɔng hɔ̂ng | บ้านหลังนี้มีห้องน้ำสองห้อง | This house has two bathrooms. | original |
+| hɔ̂ng-náam | hɔ̂ng-náam nai bâan lék mâak | ห้องน้ำในบ้านเล็กมาก | The bathroom in the house is very small. | original |
 | hɔ̂ng-nɔɔn | hɔ̂ng-nɔɔn kɔ̌ɔng pǒm lék | ห้องนอนของผมเล็ก | My bedroom is small. | original |
 | hɔ̂ng-nɔɔn | kǎo nɔɔn nai hɔ̂ng-nɔɔn | เขานอนในห้องนอน | She is sleeping in the bedroom. | original |
-| hɔ̂ng-nɔɔn | bâan kɔ̌ɔng kun mii hɔ̂ng-nɔɔn gìi hɔ̂ng kráp | บ้านของคุณมีห้องนอนกี่ห้องครับ | How many bedrooms does your house have? | original |
-| sʉ̂a | sʉ̂a tâo-rài kráp | เสื้อเท่าไหร่ครับ | How much is the shirt? | notes |
-| sʉ̂a | pǒm mii sʉ̂a yə́ | ผมมีเสื้อเยอะ | I have a lot of shirts. | notes |
-| sʉ̂a | pǒm ao sʉ̂a kráp | ผมเอาเสื้อครับ | I'll take the shirt. | notes |
-| mɛ̂ɛ-náam | roong-pá-yaa-baan yùu glâi mɛ̂ɛ-náam | โรงพยาบาลอยู่ใกล้แม่น้ำ | The hospital is near the river. | original |
+| hɔ̂ng-nɔɔn | bâan kɔ̌ɔng pǒm mii hɔ̂ng-nɔɔn sɔ̌ɔng hɔ̂ng | บ้านของผมมีห้องนอนสองห้อง | My house has two bedrooms. | original |
+| sʉ̂a | sʉ̂a kɔ̌ɔng kun sǔai mâak | เสื้อของคุณสวยมาก | Your shirt is very pretty. | original |
+| sʉ̂a | pǒm jà sʉ́ʉ sʉ̂a mài | ผมจะซื้อเสื้อใหม่ | I'm going to buy a new shirt. | original |
+| sʉ̂a | sʉ̂a dtua níi gào lɛ́ sòk-gà-bpròk | เสื้อตัวนี้เก่าและสกปรก | This shirt is old and dirty. | original |
+| mɛ̂ɛ-náam | pûak-kǎo wâai-náam nai mɛ̂ɛ-náam | พวกเขาว่ายน้ำในแม่น้ำ | They are swimming in the river. | original |
 | mɛ̂ɛ-náam | mɛ̂ɛ-náam níi yaao mâak | แม่น้ำนี้ยาวมาก | This river is very long. | original |
 | mɛ̂ɛ-náam | mɛ̂ɛ-náam tîi-nîi sà-àat mâak | แม่น้ำที่นี่สะอาดมาก | The river here is very clean. | original |
 | dèk | dèk gam-lang nɔɔn | เด็กกำลังนอน | The child is sleeping. | original |
 | dèk | dèk kon níi nâa-rák mâak | เด็กคนนี้น่ารักมาก | This child is very cute. | original |
-| dèk | nai sǔan mii dèk yə́ | ในสวนมีเด็กเยอะ | There are many children in the park. | original |
+| dèk | dèk yàak lên gàp mǎa | เด็กอยากเล่นกับหมา | The child wants to play with the dog. | original |
 | má-mûang | pǒm chɔ̂ɔp gin má-mûang gàp kâao-nǐao | ผมชอบกินมะม่วงกับข้าวเหนียว | I like eating mango with sticky rice. | original |
-| má-mûang | má-mûang sùk wǎan mâak | มะม่วงสุกหวานมาก | Ripe mangoes are very sweet. | original |
+| má-mûang | má-mûang tîi dtà-làat tùuk lɛ́ à-rɔ̀i | มะม่วงที่ตลาดถูกและอร่อย | The mangoes at the market are cheap and tasty. | original |
 | má-mûang | má-mûang nʉ̀ng gì-loo tâo-rài kráp | มะม่วงหนึ่งกิโลเท่าไหร่ครับ | How much is one kilo of mangoes? | original |
-| chiang-mài | pǒm chɔ̂ɔp chiang-mài tîi-sùt | ผมชอบเชียงใหม่ที่สุด | I like Chiang Mai the most. | original |
-| chiang-mài | chiang-mài bpen yang-ngai | เชียงใหม่เป็นยังไง | How is Chiang Mai? | notes |
+| chiang-mài | pûak-rao jà kàp-rót bpai chiang-mài | พวกเราจะขับรถไปเชียงใหม่ | We will drive to Chiang Mai. | original |
+| chiang-mài | aa-hǎan nai chiang-mài à-rɔ̀i mâak | อาหารในเชียงใหม่อร่อยมาก | The food in Chiang Mai is very good. | original |
 | chiang-mài | pǒm jà bpai chiang-mài gàp krɔ̂ɔp-krua | ผมจะไปเชียงใหม่กับครอบครัว | I will go to Chiang Mai with my family. | original |
-| grung-têep | pǒm chɔ̂ɔp chiang-mài mâak gwàa grung-têep | ผมชอบเชียงใหม่มากกว่ากรุงเทพฯ | I like Chiang Mai more than Bangkok. | notes |
+| grung-têep | bâan nai grung-têep pɛɛng mâak | บ้านในกรุงเทพฯแพงมาก | Houses in Bangkok are very expensive. | original |
 | grung-têep | grung-têep rɔ́ɔn mâak | กรุงเทพฯร้อนมาก | Bangkok is very hot. | original |
 | grung-têep | kǎo tam-ngaan tîi grung-têep | เขาทำงานที่กรุงเทพฯ | She works in Bangkok. | original |
-| dtɛ̀ɛ | aa-hǎan à-rɔ̀i dtɛ̀ɛ pɛɛng | อาหารอร่อยแต่แพง | The food is delicious but expensive. | notes |
+| dtɛ̀ɛ | bâan lék dtɛ̀ɛ sà-àat | บ้านเล็กแต่สะอาด | The house is small but clean. | original |
 | dtɛ̀ɛ | paa-sǎa tai yâak dtɛ̀ɛ sà-nùk | ภาษาไทยยากแต่สนุก | Thai is difficult but fun. | original |
 | dtɛ̀ɛ | pǒm yàak bpai dtɛ̀ɛ mâi mii wee-laa | ผมอยากไปแต่ไม่มีเวลา | I want to go but I don't have time. | original |
 | jai-dii | mɛ̂ɛ kɔ̌ɔng kǎo jai-dii mâak | แม่ของเขาใจดีมาก | Her mother is very kind. | original |
 | jai-dii | kon tai jai-dii | คนไทยใจดี | Thai people are kind. | original |
-| jai-dii | mɔ̌ɔ kon níi jai-dii lɛ́ gèng | หมอคนนี้ใจดีและเก่ง | This doctor is kind and skilled. | original |
+| jai-dii | pʉ̂an kɔ̌ɔng pǒm jai-dii dtɛ̀ɛ jai-rɔ́ɔn | เพื่อนของผมใจดีแต่ใจร้อน | My friend is kind but hot-tempered. | original |
 | jai-rɔ́ɔn | pîi-chaai kɔ̌ɔng pǒm jai-rɔ́ɔn | พี่ชายของผมใจร้อน | My older brother is hot-tempered. | original |
 | jai-rɔ́ɔn | kǎo jai-rɔ́ɔn gəən-bpai | เขาใจร้อนเกินไป | He is too impatient. | original |
 | jai-rɔ́ɔn | kruu mài jai-rɔ́ɔn mǎi kráp | ครูใหม่ใจร้อนไหมครับ | Is the new teacher hot-tempered? | original |
 | châi | châi kráp, kǎo maa jàak chiang-mài | ใช่ครับ เขามาจากเชียงใหม่ | Yes, she comes from Chiang Mai. | original |
-| châi | sà-nǎam-bin yùu glâi puu-kǎo, châi mǎi | สนามบินอยู่ใกล้ภูเขา ใช่ไหม | The airport is near the mountain, right? | notes |
-| châi | roong-rian yùu dtìt-gàp hâang, châi mǎi | โรงเรียนอยู่ติดกับห้าง ใช่ไหม | The school is next to the department store, right? | notes |
+| châi | kun bpen kruu, châi mǎi kráp | คุณเป็นครู ใช่ไหมครับ | You're a teacher, right? | original |
+| châi | châi kráp, pǒm rian paa-sǎa tai | ใช่ครับ ผมเรียนภาษาไทย | Yes, I study Thai. | original |
 | pèt | aa-hǎan níi pèt mǎi kráp | อาหารนี้เผ็ดไหมครับ | Is this food spicy? | original |
-| pèt | sôm-dtam pèt gəən-bpai | ส้มตำเผ็ดเกินไป | The papaya salad is too spicy. | original |
+| pèt | aa-hǎan tai pèt dtɛ̀ɛ à-rɔ̀i | อาหารไทยเผ็ดแต่อร่อย | Thai food is spicy but delicious. | original |
 | pèt | pǒm gin aa-hǎan pèt mâi dâai | ผมกินอาหารเผ็ดไม่ได้ | I can't eat spicy food. | original |
-| gwàa | bâan lǎng níi yài gwàa bâan lǎng nán | บ้านหลังนี้ใหญ่กว่าบ้านหลังนั้น | This house is bigger than that house. | original |
+| gwàa | kǎo sǔung gwàa fɛɛn | เขาสูงกว่าแฟน | She is taller than her partner. | original |
 | gwàa | kǎo pûut paa-sǎa tai gèng gwàa pǒm | เขาพูดภาษาไทยเก่งกว่าผม | He speaks Thai better than me. | original |
 | gwàa | wan-níi rɔ́ɔn gwàa mʉ̂a-waan | วันนี้ร้อนกว่าเมื่อวาน | Today is hotter than yesterday. | original |
-| tîi-sùt | chiang-mài sǔai tîi-sùt | เชียงใหม่สวยที่สุด | Chiang Mai is the most beautiful. | notes |
+| tîi-sùt | wan-níi rɔ́ɔn tîi-sùt | วันนี้ร้อนที่สุด | Today is the hottest. | original |
 | tîi-sùt | kun chɔ̂ɔp aa-hǎan à-rai tîi-sùt kráp | คุณชอบอาหารอะไรที่สุดครับ | What food do you like the most? | original |
 | tîi-sùt | sʉ̂a dtua níi tùuk tîi-sùt | เสื้อตัวนี้ถูกที่สุด | This shirt is the cheapest. | original |
 | gèng | kǎo pûut paa-sǎa ang-grìt gèng mâak | เขาพูดภาษาอังกฤษเก่งมาก | She speaks English very well. | original |
@@ -520,17 +520,17 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | nít-nɔ̀i | pǒm pûut paa-sǎa tai dâai nít-nɔ̀i | ผมพูดภาษาไทยได้นิดหน่อย | I can speak a little Thai. | original |
 | nít-nɔ̀i | aa-hǎan níi pèt nít-nɔ̀i | อาหารนี้เผ็ดนิดหน่อย | This food is a little spicy. | original |
 | nít-nɔ̀i | pǒm nʉ̀ai nít-nɔ̀i | ผมเหนื่อยนิดหน่อย | I'm a little tired. | original |
-| nɔ́ɔi | pǒm mii pʉ̂an nɔ́ɔi gwàa kǎo | ผมมีเพื่อนน้อยกว่าเขา | I have fewer friends than he has. | notes |
+| nɔ́ɔi | kǎo pûut nɔ́ɔi | เขาพูดน้อย | She doesn't say much. | original |
 | nɔ́ɔi | pǒm mii ngən nɔ́ɔi | ผมมีเงินน้อย | I have little money. | original |
-| nɔ́ɔi | pǒm dʉ̀ʉm gaa-fɛɛ nɔ́ɔi gwàa pʉ̂an kɔ̌ɔng pǒm | ผมดื่มกาแฟน้อยกว่าเพื่อนของผม | I drink less coffee than my friend. | notes |
+| nɔ́ɔi | wan-níi pǒm gin kâao nɔ́ɔi | วันนี้ผมกินข้าวน้อย | I'm not eating much today. | original |
 | yə́ | kǎo mii pʉ̂an dtàang-châat yə́ | เขามีเพื่อนต่างชาติเยอะ | She has many foreign friends. | original |
-| yə́ | tîi bâan pǒm mii sʉ̂a-gan-nǎao yə́ | ที่บ้านผมมีเสื้อกันหนาวเยอะ | I have a lot of sweaters at home. | notes |
-| yə́ | tîi-nîi mii ráan-aa-hǎan yə́ | ที่นี่มีร้านอาหารเยอะ | There are many restaurants here. | original |
-| tam-mai | tam-mai kráp | ทำไมครับ | Why? | notes |
+| yə́ | kǎo mii nǎng-sʉ̌ʉ yə́ | เขามีหนังสือเยอะ | She has a lot of books. | original |
+| yə́ | nai dtà-làat mii kon yə́ | ในตลาดมีคนเยอะ | There are a lot of people in the market. | original |
+| tam-mai | tam-mai kun mâi gin kâao kráp | ทำไมคุณไม่กินข้าวครับ | Why aren't you eating? | original |
 | tam-mai | tam-mai kun mâi maa kráp | ทำไมคุณไม่มาครับ | Why didn't you come? | original |
 | tam-mai | tam-mai kǎo glàp-bâan lɛ́ɛo kráp | ทำไมเขากลับบ้านแล้วครับ | Why has he already gone home? | original |
-| prɔ́-wâa | pǒm chɔ̂ɔp bpai hâang prɔ́-wâa pǒm chɔ̂ɔp sʉ́ʉ-kɔ̌ɔng | ผมชอบไปห้างเพราะว่าผมชอบซื้อของ | I like going to the department store because I like shopping. | notes |
-| prɔ́-wâa | prɔ́-wâa aa-hǎan tîi-nîi à-rɔ̀i mâak kráp | เพราะว่าอาหารที่นี่อร่อยมากครับ | Because the food here is very good. | notes |
+| prɔ́-wâa | pǒm mâi sʉ́ʉ prɔ́-wâa pɛɛng mâak | ผมไม่ซื้อเพราะว่าแพงมาก | I'm not buying it because it's very expensive. | original |
+| prɔ́-wâa | pûak-rao chɔ̂ɔp dtà-làat níi prɔ́-wâa aa-hǎan tùuk | พวกเราชอบตลาดนี้เพราะว่าอาหารถูก | We like this market because the food is cheap. | original |
 | prɔ́-wâa | pǒm mâi bpai prɔ́-wâa pǒm nʉ̀ai | ผมไม่ไปเพราะว่าผมเหนื่อย | I'm not going because I'm tired. | original |
 | tîi-nîi | aa-hǎan tîi-nîi à-rɔ̀i mâak | อาหารที่นี่อร่อยมาก | The food here is very delicious. | original |
 | tîi-nîi | pǒm rɔɔ tîi-nîi dâai mǎi kráp | ผมรอที่นี่ได้ไหมครับ | Can I wait here? | original |
@@ -538,54 +538,54 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | bpen-mít | kon tîi-nîi bpen-mít mâak | คนที่นี่เป็นมิตรมาก | People here are very friendly. | original |
 | bpen-mít | kǎo bpen-mít gàp túk kon | เขาเป็นมิตรกับทุกคน | She is friendly with everyone. | original |
 | bpen-mít | mǎa kɔ̌ɔng kun bpen-mít mǎi kráp | หมาของคุณเป็นมิตรไหมครับ | Is your dog friendly? | original |
-| sà-baai-sà-baai | pûak-kǎo jai-dii, sà-baai-sà-baai lɛ́ bpen-mít mâak kráp | พวกเขาใจดี สบายๆและเป็นมิตรมากครับ | They are kind, easy-going and very friendly. | notes |
+| sà-baai-sà-baai | pʉ̂an kɔ̌ɔng pǒm sà-baai-sà-baai mâak | เพื่อนของผมสบายๆมาก | My friend is very easy-going. | original |
 | sà-baai-sà-baai | kǎo bpen kon sà-baai-sà-baai | เขาเป็นคนสบายๆ | He is an easy-going person. | original |
 | sà-baai-sà-baai | pɔ̂ɔ kɔ̌ɔng pǒm sà-baai-sà-baai, mâi jai-rɔ́ɔn | พ่อของผมสบายๆ ไม่ใจร้อน | My father is easy-going, not hot-tempered. | original |
-| nâa-rák | kǎo nâa-rák lɛ́ sù-pâap mâak kráp | เขาน่ารักและสุภาพมากครับ | She is lovely and very polite. | notes |
+| nâa-rák | fɛɛn kɔ̌ɔng kun nâa-rák mâak | แฟนของคุณน่ารักมาก | Your partner is very cute. | original |
 | nâa-rák | mɛɛo dtua níi nâa-rák mâak | แมวตัวนี้น่ารักมาก | This cat is very cute. | original |
 | nâa-rák | dèk kon nán nâa-rák mǎi kráp | เด็กคนนั้นน่ารักไหมครับ | Is that child cute? | original |
 | sù-pâap | kǎo pûut sù-pâap mâak | เขาพูดสุภาพมาก | He speaks very politely. | original |
-| sù-pâap | pá-nák-ngaan tîi roong-rɛɛm sù-pâap | พนักงานที่โรงแรมสุภาพ | The hotel staff are polite. | original |
+| sù-pâap | kruu mài sù-pâap lɛ́ jai-dii | ครูใหม่สุภาพและใจดี | The new teacher is polite and kind. | original |
 | sù-pâap | dèk kon níi sù-pâap lɛ́ nâa-rák | เด็กคนนี้สุภาพและน่ารัก | This child is polite and cute. | original |
 | dtàang-châat | pǒm mii pʉ̂an dtàang-châat sɔ̌ɔng kon | ผมมีเพื่อนต่างชาติสองคน | I have two foreign friends. | original |
 | dtàang-châat | kruu dtàang-châat pûut paa-sǎa tai dâai | ครูต่างชาติพูดภาษาไทยได้ | The foreign teacher can speak Thai. | original |
-| dtàang-châat | ráan-aa-hǎan níi mii lûuk-káa dtàang-châat yə́ | ร้านอาหารนี้มีลูกค้าต่างชาติเยอะ | This restaurant has many foreign customers. | original |
-| nʉ̀ng | pǒm mii mɛɛo nʉ̀ng dtua | ผมมีแมวหนึ่งตัว | I have one cat. | original |
+| dtàang-châat | kǎo chɔ̂ɔp nǎng dtàang-châat | เขาชอบหนังต่างชาติ | He likes foreign films. | original |
+| nʉ̀ng | náam nʉ̀ng kùat kráp | น้ำหนึ่งขวดครับ | One bottle of water, please. | original |
 | nʉ̀ng | gaa-fɛɛ nʉ̀ng gɛ̂ɛo kráp | กาแฟหนึ่งแก้วครับ | One coffee, please. | original |
-| nʉ̀ng | pǒm ao náam nʉ̀ng kùat kráp | ผมเอาน้ำหนึ่งขวดครับ | I'll take one bottle of water. | original |
-| sɔ̌ɔng | gaa-fɛɛ sɔ̌ɔng gɛ̂ɛo tâo-rài kráp | กาแฟสองแก้วเท่าไหร่ครับ | How much are two coffees? | original |
-| sɔ̌ɔng | pǒm mii nɔ́ɔng-sǎao sɔ̌ɔng kon | ผมมีน้องสาวสองคน | I have two younger sisters. | original |
-| sɔ̌ɔng | bâan lǎng níi mii sɔ̌ɔng chán | บ้านหลังนี้มีสองชั้น | This house has two floors. | original |
-| sǎam | pǒm àan nǎng-sʉ̌ʉ sǎam lêm | ผมอ่านหนังสือสามเล่ม | I read three books. | original |
-| sǎam | kǎo mii lûuk sǎam kon | เขามีลูกสามคน | She has three children. | original |
-| sǎam | grà-bproong dtua níi sǎam rɔ́ɔi bàat kráp | กระโปรงตัวนี้สามร้อยบาทครับ | This skirt is 300 baht. | original |
-| sìi | bâan mii sìi hɔ̂ng | บ้านมีสี่ห้อง | The house has four rooms. | original |
-| sìi | dtɔɔn-níi sìi moong yen | ตอนนี้สี่โมงเย็น | It is 4 p.m. now. | original |
-| sìi | kǎo mii mùak sìi bai | เขามีหมวกสี่ใบ | He has four hats. | original |
-| hâa | pǒm sʉ́ʉ má-mûang hâa lûuk | ผมซื้อมะม่วงห้าลูก | I'm buying five mangoes. | original |
-| hâa | dtɔɔn-níi hâa moong yen | ตอนนี้ห้าโมงเย็น | It is 5 p.m. now. | original |
-| hâa | kǎo tam-ngaan hâa wan | เขาทำงานห้าวัน | She works five days. | original |
-| hòk | pǒm sʉ́ʉ kài hòk fɔɔng | ผมซื้อไข่หกฟอง | I'm buying six eggs. | original |
-| hòk | kǎo dtʉ̀ʉn hòk moong cháao | เขาตื่นหกโมงเช้า | He wakes up at 6 a.m. | original |
-| hòk | nai hɔ̂ng-rian mii gâo-îi hòk dtua | ในห้องเรียนมีเก้าอี้หกตัว | There are six chairs in the classroom. | original |
-| jèt | nʉ̀ng aa-tít mii jèt wan | หนึ่งอาทิตย์มีเจ็ดวัน | One week has seven days. | original |
-| jèt | dtɔɔn-níi jèt moong cháao | ตอนนี้เจ็ดโมงเช้า | It is 7 a.m. now. | original |
-| jèt | tǔng-táao jèt sìp bàat kráp | ถุงเท้าเจ็ดสิบบาทครับ | The socks are 70 baht. | original |
-| bpɛ̀ɛt | pǒm rə̂əm tam-ngaan bpɛ̀ɛt moong cháao | ผมเริ่มทำงานแปดโมงเช้า | I start work at 8 a.m. | original |
-| bpɛ̀ɛt | pǒm nɔɔn bpɛ̀ɛt chûa-moong | ผมนอนแปดชั่วโมง | I sleep for eight hours. | original |
-| bpɛ̀ɛt | kǎo mii pʉ̂an bpɛ̀ɛt kon | เขามีเพื่อนแปดคน | She has eight friends. | original |
-| gâao | dtɔɔn-níi gâao moong cháao | ตอนนี้เก้าโมงเช้า | It is 9 a.m. now. | original |
-| gâao | rɔɔng-táao gâao rɔ́ɔi bàat kráp | รองเท้าเก้าร้อยบาทครับ | The shoes are 900 baht. | original |
+| nʉ̀ng | kâao nʉ̀ng jaan kráp | ข้าวหนึ่งจานครับ | One plate of rice, please. | original |
+| sɔ̌ɔng | pǒm dʉ̀ʉm náam sɔ̌ɔng gɛ̂ɛo | ผมดื่มน้ำสองแก้ว | I drink two glasses of water. | original |
+| sɔ̌ɔng | kǎo gin kâao sɔ̌ɔng jaan | เขากินข้าวสองจาน | She eats two plates of rice. | original |
+| sɔ̌ɔng | gaa-fɛɛ sɔ̌ɔng tûai kráp | กาแฟสองถ้วยครับ | Two cups of coffee, please. | original |
+| sǎam | kǎo dʉ̀ʉm náam sǎam kùat | เขาดื่มน้ำสามขวด | He drinks three bottles of water. | original |
+| sǎam | aa-hǎan sǎam jaan kráp | อาหารสามจานครับ | Three plates of food, please. | original |
+| sǎam | sǎam bàat kráp | สามบาทครับ | That's three baht. | original |
+| sìi | gaa-fɛɛ sìi gɛ̂ɛo kráp | กาแฟสี่แก้วครับ | Four coffees, please. | original |
+| sìi | náam sìi kùat tâo-rài kráp | น้ำสี่ขวดเท่าไหร่ครับ | How much are four bottles of water? | original |
+| sìi | glûai sìi bàat kráp | กล้วยสี่บาทครับ | The banana is 4 baht. | original |
+| hâa | náam hâa bàat kráp | น้ำห้าบาทครับ | The water is 5 baht. | original |
+| hâa | hâa sìp bàat kráp | ห้าสิบบาทครับ | That's 50 baht. | original |
+| hâa | kǎo dʉ̀ʉm gaa-fɛɛ hâa tûai | เขาดื่มกาแฟห้าถ้วย | She drinks five cups of coffee. | original |
+| hòk | náam hòk kùat kráp | น้ำหกขวดครับ | Six bottles of water, please. | original |
+| hòk | aa-hǎan hòk sìp bàat kráp | อาหารหกสิบบาทครับ | The food is 60 baht. | original |
+| hòk | pǒm rian hòk chûa-moong | ผมเรียนหกชั่วโมง | I study for six hours. | original |
+| jèt | kǎo rian jèt wan | เขาเรียนเจ็ดวัน | She studies for seven days. | original |
+| jèt | glûai jèt bàat kráp | กล้วยเจ็ดบาทครับ | The banana is 7 baht. | original |
+| jèt | gaa-fɛɛ jèt sìp bàat kráp | กาแฟเจ็ดสิบบาทครับ | The coffee is 70 baht. | original |
+| bpɛ̀ɛt | aa-hǎan bpɛ̀ɛt sìp bàat kráp | อาหารแปดสิบบาทครับ | The food is 80 baht. | original |
+| bpɛ̀ɛt | gaa-fɛɛ bpɛ̀ɛt gɛ̂ɛo kráp | กาแฟแปดแก้วครับ | Eight coffees, please. | original |
+| bpɛ̀ɛt | kǎo rian paa-sǎa tai bpɛ̀ɛt chûa-moong | เขาเรียนภาษาไทยแปดชั่วโมง | She studies Thai for eight hours. | original |
+| gâao | glûai gâao bàat kráp | กล้วยเก้าบาทครับ | The banana is 9 baht. | original |
+| gâao | náam gâao kùat kráp | น้ำเก้าขวดครับ | Nine bottles of water, please. | original |
 | gâao | kǎo rian paa-sǎa tai gâao dʉan | เขาเรียนภาษาไทยเก้าเดือน | He studied Thai for nine months. | original |
-| sìp | pǒm rɔɔ sìp naa-tii | ผมรอสิบนาที | I waited for ten minutes. | original |
-| sìp | dtɔɔn-níi sìp moong cháao | ตอนนี้สิบโมงเช้า | It is 10 a.m. now. | original |
-| sìp | pǒm mii sʉ̂a sìp dtua | ผมมีเสื้อสิบตัว | I have ten shirts. | original |
-| sìp-èt | dtɔɔn-níi sìp-èt moong cháao | ตอนนี้สิบเอ็ดโมงเช้า | It is 11 a.m. now. | original |
+| sìp | náam sìp bàat kráp | น้ำสิบบาทครับ | The water is 10 baht. | original |
+| sìp | gaa-fɛɛ sìp gɛ̂ɛo tâo-rài kráp | กาแฟสิบแก้วเท่าไหร่ครับ | How much are ten coffees? | original |
+| sìp | kâao sìi sìp bàat kráp | ข้าวสี่สิบบาทครับ | The rice is 40 baht. | original |
+| sìp-èt | nai roong-rian mii kruu sìp-èt kon | ในโรงเรียนมีครูสิบเอ็ดคน | There are eleven teachers at the school. | original |
 | sìp-èt | kǎo sʉ́ʉ glûai sìp-èt lûuk | เขาซื้อกล้วยสิบเอ็ดลูก | He is buying eleven bananas. | original |
-| sìp-èt | nai hɔ̂ng-rian mii nák-rian sìp-èt kon | ในห้องเรียนมีนักเรียนสิบเอ็ดคน | There are eleven students in the classroom. | original |
-| yîi-sìp | nîi nʉ̀ng rɔ́ɔi yîi-sìp bàat kráp | นี่หนึ่งร้อยยี่สิบบาทครับ | This is 120 baht. | original |
-| yîi-sìp | pǒm aa-yú yîi-sìp bpii | ผมอายุยี่สิบปี | I am twenty years old. | original |
-| yîi-sìp | nai hɔ̂ng-rian mii nák-rian yîi-sìp kon | ในห้องเรียนมีนักเรียนยี่สิบคน | There are twenty students in the classroom. | original |
+| sìp-èt | pûak-rao mii máa sìp-èt dtua | พวกเรามีม้าสิบเอ็ดตัว | We have eleven horses. | original |
+| yîi-sìp | gaa-fɛɛ níi yîi-sìp bàat kráp | กาแฟนี้ยี่สิบบาทครับ | This coffee is 20 baht. | original |
+| yîi-sìp | kǎo mii rɔɔng-táao yîi-sìp kûu | เขามีรองเท้ายี่สิบคู่ | She has twenty pairs of shoes. | original |
+| yîi-sìp | dèk yîi-sìp kon gam-lang lên | เด็กยี่สิบคนกำลังเล่น | Twenty children are playing. | original |
 | rɔ́ɔi | gaang-geeng sǎam rɔ́ɔi yîi-sìp hâa bàat kráp | กางเกงสามร้อยยี่สิบห้าบาทครับ | The trousers are 325 baht. | original |
 | rɔ́ɔi | wɛ̂n-dtaa sɔ̌ɔng rɔ́ɔi hâa sìp bàat kráp | แว่นตาสองร้อยห้าสิบบาทครับ | The glasses are 250 baht. | original |
 | rɔ́ɔi | sʉ̂a nʉ̀ng rɔ́ɔi sǎam sìp hâa bàat kráp | เสื้อหนึ่งร้อยสามสิบห้าบาทครับ | The shirt is 135 baht. | original |
@@ -595,7 +595,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | mʉ̀ʉn | mɔɔ-dtəə-sai kan níi sìi mʉ̀ʉn bàat kráp | มอเตอร์ไซค์คันนี้สี่หมื่นบาทครับ | This motorbike is 40,000 baht. | original |
 | mʉ̀ʉn | naa-lí-gaa níi pɛɛng, nʉ̀ng mʉ̀ʉn bàat | นาฬิกานี้แพง หนึ่งหมื่นบาท | This watch is expensive: 10,000 baht. | original |
 | mʉ̀ʉn | pǒm mii ngən sǎam mʉ̀ʉn bàat | ผมมีเงินสามหมื่นบาท | I have 30,000 baht. | original |
-| sɛ̌ɛn | rót-yon kan níi hâa sɛ̌ɛn bàat kráp | รถยนต์คันนี้ห้าแสนบาทครับ | This car is 500,000 baht. | original |
+| sɛ̌ɛn | grà-bpǎo bai níi nʉ̀ng sɛ̌ɛn bàat kráp | กระเป๋าใบนี้หนึ่งแสนบาทครับ | This bag is 100,000 baht. | original |
 | sɛ̌ɛn | kǎo mii ngən sǎam sɛ̌ɛn bàat | เขามีเงินสามแสนบาท | She has 300,000 baht. | original |
 | sɛ̌ɛn | mʉang níi mii kon sɔ̌ɔng sɛ̌ɛn kon | เมืองนี้มีคนสองแสนคน | This city has 200,000 people. | original |
 | láan | bâan lǎng níi sǎam láan bàat kráp | บ้านหลังนี้สามล้านบาทครับ | This house is 3,000,000 baht. | original |
@@ -604,28 +604,28 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | sʉ̂a-pâa | pǒm yàak sʉ́ʉ sʉ̂a-pâa mài | ผมอยากซื้อเสื้อผ้าใหม่ | I want to buy new clothes. | original |
 | sʉ̂a-pâa | sʉ̂a-pâa tîi dtà-làat tùuk mâak | เสื้อผ้าที่ตลาดถูกมาก | The clothes at the market are very cheap. | original |
 | sʉ̂a-pâa | sʉ̂a-pâa kɔ̌ɔng kǎo yùu nai dtûu-sʉ̂a-pâa | เสื้อผ้าของเขาอยู่ในตู้เสื้อผ้า | Her clothes are in the wardrobe. | original |
-| sʉ̂a-yʉ̂ʉt | pǒm sài sʉ̂a-yʉ̂ʉt bɔ̀i | ผมใส่เสื้อยืดบ่อย | I wear T-shirts often. | notes |
+| sʉ̂a-yʉ̂ʉt | sʉ̂a-yʉ̂ʉt kɔ̌ɔng kun sòk-gà-bpròk lɛ́ɛo | เสื้อยืดของคุณสกปรกแล้ว | Your T-shirt is already dirty. | original |
 | sʉ̂a-yʉ̂ʉt | sʉ̂a-yʉ̂ʉt dtua níi tâo-rài kráp | เสื้อยืดตัวนี้เท่าไหร่ครับ | How much is this T-shirt? | original |
-| sʉ̂a-yʉ̂ʉt | pǒm mii sʉ̂a-yʉ̂ʉt sǐi-kǎao hâa dtua | ผมมีเสื้อยืดสีขาวห้าตัว | I have five white T-shirts. | original |
-| sʉ̂a-gan-nǎao | wan-níi nǎao, dtɔ̂ng sài sʉ̂a-gan-nǎao | วันนี้หนาว ต้องใส่เสื้อกันหนาว | It's cold today, you must wear a sweater. | original |
+| sʉ̂a-yʉ̂ʉt | kǎo mii sʉ̂a-yʉ̂ʉt yîi-sìp dtua | เขามีเสื้อยืดยี่สิบตัว | He has twenty T-shirts. | original |
+| sʉ̂a-gan-nǎao | wan-níi nǎao, pǒm jà sʉ́ʉ sʉ̂a-gan-nǎao | วันนี้หนาว ผมจะซื้อเสื้อกันหนาว | It's cold today. I'm going to buy a sweater. | original |
 | sʉ̂a-gan-nǎao | sʉ̂a-gan-nǎao dtua níi pɛɛng gəən-bpai | เสื้อกันหนาวตัวนี้แพงเกินไป | This sweater is too expensive. | original |
 | sʉ̂a-gan-nǎao | pǒm mâi mii sʉ̂a-gan-nǎao | ผมไม่มีเสื้อกันหนาว | I don't have a sweater. | original |
-| gaang-geeng | gaang-geeng tâo-rài kráp | กางเกงเท่าไหร่ครับ | How much are the trousers? | notes |
-| gaang-geeng | wan-níi pǒm sài gaang-geeng sǔai | วันนี้ผมใส่กางเกงสวย | Today I'm wearing nice trousers. | notes |
+| gaang-geeng | gaang-geeng mài kɔ̌ɔng kun sǔai mâak | กางเกงใหม่ของคุณสวยมาก | Your new trousers are very nice. | original |
+| gaang-geeng | pǒm yàak sʉ́ʉ gaang-geeng tùuk | ผมอยากซื้อกางเกงถูก | I want to buy cheap trousers. | original |
 | gaang-geeng | gaang-geeng dtua níi yaao gəən-bpai | กางเกงตัวนี้ยาวเกินไป | These trousers are too long. | original |
-| grà-bproong | grà-bproong tâo-rài kráp | กระโปรงเท่าไหร่ครับ | How much is the skirt? | notes |
+| grà-bproong | kǎo sʉ́ʉ grà-bproong mài tîi dtà-làat | เขาซื้อกระโปรงใหม่ที่ตลาด | She is buying a new skirt at the market. | original |
 | grà-bproong | kǎo chɔ̂ɔp sài grà-bproong | เขาชอบใส่กระโปรง | She likes to wear skirts. | original |
 | grà-bproong | grà-bproong sǐi-dɛɛng sǔai mâak | กระโปรงสีแดงสวยมาก | The red skirt is very pretty. | original |
-| tǔng-táao | pǒm mâi mii tǔng-táao | ผมไม่มีถุงเท้า | I don't have any socks. | notes |
+| tǔng-táao | tǔng-táao mài yùu nai grà-bpǎo | ถุงเท้าใหม่อยู่ในกระเป๋า | The new socks are in the bag. | original |
 | tǔng-táao | pǒm sʉ́ʉ tǔng-táao sɔ̌ɔng kûu | ผมซื้อถุงเท้าสองคู่ | I'm buying two pairs of socks. | original |
 | tǔng-táao | tǔng-táao kɔ̌ɔng kǎo sòk-gà-bpròk | ถุงเท้าของเขาสกปรก | His socks are dirty. | original |
-| wɛ̂n-dtaa | wɛ̂n-dtaa tâo-rài kráp | แว่นตาเท่าไหร่ครับ | How much are the glasses? | notes |
-| wɛ̂n-dtaa | pǒm mâi ao wɛ̂n-dtaa kráp | ผมไม่เอาแว่นตาครับ | I won't take the glasses. | notes |
-| wɛ̂n-dtaa | wee-laa pǒm àan nǎng-sʉ̌ʉ, dtɔ̂ng sài wɛ̂n-dtaa | เวลาผมอ่านหนังสือ ต้องใส่แว่นตา | When I read, I have to wear glasses. | original |
-| mùak | mùak tâo-rài kráp | หมวกเท่าไหร่ครับ | How much is the hat? | notes |
-| mùak | dɛ̀ɛt rɔ́ɔn mâak, sài mùak nɔ̀i kráp | แดดร้อนมาก ใส่หมวกหน่อยครับ | The sun is very hot, please wear a hat. | original |
+| wɛ̂n-dtaa | wɛ̂n-dtaa kɔ̌ɔng kruu yùu tîi-nǎi kráp | แว่นตาของครูอยู่ที่ไหนครับ | Where are the teacher's glasses? | original |
+| wɛ̂n-dtaa | kǎo mii wɛ̂n-dtaa mài | เขามีแว่นตาใหม่ | She has new glasses. | original |
+| wɛ̂n-dtaa | pǒm àan mâi dâai prɔ́-wâa mâi mii wɛ̂n-dtaa | ผมอ่านไม่ได้เพราะว่าไม่มีแว่นตา | I can't read because I don't have my glasses. | original |
+| mùak | mùak tîi dtà-làat tùuk mâak | หมวกที่ตลาดถูกมาก | The hats at the market are very cheap. | original |
+| mùak | wan-níi rɔ́ɔn mâak, kun mii mùak mǎi kráp | วันนี้ร้อนมาก คุณมีหมวกไหมครับ | It's very hot today. Do you have a hat? | original |
 | mùak | mùak kɔ̌ɔng kǎo nâa-rák | หมวกของเขาน่ารัก | Her hat is cute. | original |
-| chút | pǒm yàak sʉ́ʉ chút ɔ̀ɔk-gam-lang-gaai | ผมอยากซื้อชุดออกกำลังกาย | I want to buy an exercise outfit. | notes |
+| chút | chút níi pɛɛng dtɛ̀ɛ sǔai | ชุดนี้แพงแต่สวย | This outfit is expensive but pretty. | original |
 | chút | chút níi sǔai mâak | ชุดนี้สวยมาก | This outfit is very pretty. | original |
 | chút | chút mài kɔ̌ɔng kǎo nâa-rák | ชุดใหม่ของเขาน่ารัก | Her new outfit is cute. | original |
 | chút-wâai-náam | pǒm yàak sʉ́ʉ chút-wâai-náam mài | ผมอยากซื้อชุดว่ายน้ำใหม่ | I want to buy a new swimsuit. | original |
@@ -637,8 +637,8 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | raa-kaa | raa-kaa tâo-rài kráp | ราคาเท่าไหร่ครับ | What is the price? | original |
 | raa-kaa | raa-kaa mâi pɛɛng | ราคาไม่แพง | The price is not high. | original |
 | raa-kaa | wɛ̂n-dtaa an níi raa-kaa nʉ̀ng pan bàat | แว่นตาอันนี้ราคาหนึ่งพันบาท | The price of these glasses is 1,000 baht. | original |
-| lót | lót nɔ̀i dâai mǎi kráp | ลดหน่อยได้ไหมครับ | Could you give me a discount, please? | notes |
-| lót | lót ìik dâai mǎi kráp | ลดอีกได้ไหมครับ | Can you reduce it any further? | notes |
+| lót | lót yîi-sìp bàat dâai mǎi kráp | ลดยี่สิบบาทได้ไหมครับ | Can you take 20 baht off? | original |
+| lót | pûak-kǎo mâi lót raa-kaa | พวกเขาไม่ลดราคา | They don't lower the price. | original |
 | lót | lót raa-kaa dâai mǎi kráp | ลดราคาได้ไหมครับ | Can you lower the price? | original |
 | sài | pǒm chɔ̂ɔp sài mùak | ผมชอบใส่หมวก | I like wearing hats. | original |
 | sài | wan-níi kun sài sʉ̂a sǔai | วันนี้คุณใส่เสื้อสวย | You're wearing a nice shirt today. | original |
@@ -646,49 +646,49 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | sʉ́ʉ | pǒm yàak sʉ́ʉ bâan | ผมอยากซื้อบ้าน | I want to buy a house. | original |
 | sʉ́ʉ | kun sʉ́ʉ à-rai kráp | คุณซื้ออะไรครับ | What are you buying? | original |
 | sʉ́ʉ | kǎo sʉ́ʉ nǎng-sʉ̌ʉ tîi hâang | เขาซื้อหนังสือที่ห้าง | She buys books at the department store. | original |
-| yàak | kun yàak bpai tîi-nǎi kráp | คุณอยากไปที่ไหนครับ | Where do you want to go? | original |
+| yàak | kǎo yàak dʉ̀ʉm gaa-fɛɛ | เขาอยากดื่มกาแฟ | She wants to drink coffee. | original |
 | yàak | pǒm yàak dʉ̀ʉm náam | ผมอยากดื่มน้ำ | I want to drink water. | original |
 | yàak | pǒm mâi yàak dtʉ̀ʉn | ผมไม่อยากตื่น | I don't want to wake up. | original |
 | bɔ̀i | pǒm maa tîi-nîi bɔ̀i | ผมมาที่นี่บ่อย | I come here often. | original |
 | bɔ̀i | kun ɔ̀ɔk-gam-lang-gaai bɔ̀i mǎi kráp | คุณออกกำลังกายบ่อยไหมครับ | Do you exercise often? | original |
 | bɔ̀i | pûak-rao bpai ráan-aa-hǎan níi bɔ̀i | พวกเราไปร้านอาหารนี้บ่อย | We often go to this restaurant. | original |
 | wan-níi | wan-níi pǒm mâi tam-ngaan | วันนี้ผมไม่ทำงาน | I'm not working today. | original |
-| wan-níi | wan-níi kun jà tam à-rai kráp | วันนี้คุณจะทำอะไรครับ | What will you do today? | original |
+| wan-níi | wan-níi pǒm jà sʉ́ʉ nǎng-sʉ̌ʉ | วันนี้ผมจะซื้อหนังสือ | Today I will buy a book. | original |
 | wan-níi | wan-níi bpen wan-gə̀ət kɔ̌ɔng pǒm | วันนี้เป็นวันเกิดของผม | Today is my birthday. | original |
-| nîi | nîi tâo-rài kráp | นี่เท่าไหร่ครับ | How much is this? | notes |
+| nîi | pǒm yàak sʉ́ʉ nîi kráp | ผมอยากซื้อนี่ครับ | I want to buy this one. | original |
 | nîi | nîi pʉ̂an kɔ̌ɔng pǒm kráp | นี่เพื่อนของผมครับ | This is my friend. | original |
 | nîi | nîi nǎng-sʉ̌ʉ kɔ̌ɔng krai kráp | นี่หนังสือของใครครับ | Whose book is this? | original |
 | nân | nân à-rai kráp | นั่นอะไรครับ | What is that? | original |
 | nân | nân bâan kɔ̌ɔng pǒm | นั่นบ้านของผม | That is my house. | original |
 | nân | nân bpen wát gào | นั่นเป็นวัดเก่า | That is an old temple. | original |
-| tâo-rài | mùak bai níi tâo-rài kráp | หมวกใบนี้เท่าไหร่ครับ | How much is this hat? | original |
+| tâo-rài | náam tâo-rài kráp | น้ำเท่าไหร่ครับ | How much is the water? | original |
 | tâo-rài | gaa-fɛɛ tâo-rài kráp | กาแฟเท่าไหร่ครับ | How much is the coffee? | original |
-| tâo-rài | kâao-pàt nʉ̀ng jaan tâo-rài kráp | ข้าวผัดหนึ่งจานเท่าไหร่ครับ | How much is one plate of fried rice? | original |
-| bàat | sʉ̂a sɔ̌ɔng rɔ́ɔi bàat kráp | เสื้อสองร้อยบาทครับ | The shirt is 200 baht. | original |
-| bàat | pǒm mii nʉ̀ng rɔ́ɔi bàat | ผมมีหนึ่งร้อยบาท | I have 100 baht. | original |
-| bàat | gaa-fɛɛ níi hâa sìp bàat kráp | กาแฟนี้ห้าสิบบาทครับ | This coffee is 50 baht. | original |
-| nɔ̀i | lót nɔ̀i dâai mǎi kráp | ลดหน่อยได้ไหมครับ | Could you give me a discount, please? | notes |
+| tâo-rài | kâao nʉ̀ng jaan tâo-rài kráp | ข้าวหนึ่งจานเท่าไหร่ครับ | How much is one plate of rice? | original |
+| bàat | gaa-fɛɛ sǎam sìp bàat kráp | กาแฟสามสิบบาทครับ | The coffee is 30 baht. | original |
+| bàat | glûai sǎam bàat kráp | กล้วยสามบาทครับ | The banana is 3 baht. | original |
+| bàat | nʉ̀ng rɔ́ɔi bàat kráp | หนึ่งร้อยบาทครับ | That's 100 baht. | original |
+| nɔ̀i | sʉ́ʉ náam nɔ̀i dâai mǎi kráp | ซื้อน้ำหน่อยได้ไหมครับ | Could you buy some water, please? | original |
 | nɔ̀i | pûut cháa nɔ̀i dâai mǎi kráp | พูดช้าหน่อยได้ไหมครับ | Could you speak slowly, please? | original |
 | nɔ̀i | chûai nɔ̀i kráp | ช่วยหน่อยครับ | Please help me. | original |
-| ìik | lót ìik dâai mǎi kráp | ลดอีกได้ไหมครับ | Can you reduce it any further? | notes |
+| ìik | gaa-fɛɛ ìik nʉ̀ng gɛ̂ɛo kráp | กาแฟอีกหนึ่งแก้วครับ | One more coffee, please. | original |
 | ìik | pûut ìik kráng dâai mǎi kráp | พูดอีกครั้งได้ไหมครับ | Can you say it again? | original |
 | ìik | pǒm yàak maa ìik | ผมอยากมาอีก | I want to come again. | original |
 | ao | pǒm ao kâao-pàt kráp | ผมเอาข้าวผัดครับ | I'll take the fried rice. | original |
 | ao | pǒm mâi ao grà-bpǎo kráp | ผมไม่เอากระเป๋าครับ | I don't want a bag. | original |
 | ao | kun ao mùak nǎi kráp | คุณเอาหมวกไหนครับ | Which hat will you take? | original |
-| roong-rɛɛm | roong-rɛɛm yùu tîi-nǎi | โรงแรมอยู่ที่ไหน | Where is the hotel? | notes |
+| roong-rɛɛm | pûak-rao jà nɔɔn tîi roong-rɛɛm mài | พวกเราจะนอนที่โรงแรมใหม่ | We will sleep at the new hotel. | original |
 | roong-rɛɛm | roong-rɛɛm níi pɛɛng mâak | โรงแรมนี้แพงมาก | This hotel is very expensive. | original |
-| roong-rɛɛm | roong-rɛɛm kɔ̌ɔng pûak-rao yùu glâi tá-lee | โรงแรมของพวกเราอยู่ใกล้ทะเล | Our hotel is near the sea. | original |
-| roong-pá-yaa-baan | roong-pá-yaa-baan yùu tîi-nǎi | โรงพยาบาลอยู่ที่ไหน | Where is the hospital? | notes |
+| roong-rɛɛm | roong-rɛɛm nai grung-têep pɛɛng mǎi kráp | โรงแรมในกรุงเทพฯแพงไหมครับ | Are hotels in Bangkok expensive? | original |
+| roong-pá-yaa-baan | kǎo mâi-sà-baai, dtɔ̂ng bpai roong-pá-yaa-baan | เขาไม่สบาย ต้องไปโรงพยาบาล | He is unwell and must go to the hospital. | original |
 | roong-pá-yaa-baan | kǎo tam-ngaan tîi roong-pá-yaa-baan | เขาทำงานที่โรงพยาบาล | He works at a hospital. | original |
-| roong-pá-yaa-baan | roong-pá-yaa-baan yùu kâang-lǎng mɛ̂ɛ-náam, châi mǎi | โรงพยาบาลอยู่ข้างหลังแม่น้ำ ใช่ไหม | The hospital is behind the river, right? | notes |
-| ráan-aa-hǎan | ráan-aa-hǎan yùu dtrong-kâam gàp bprai-sà-nii, châi mǎi | ร้านอาหารอยู่ตรงข้ามกับไปรษณีย์ ใช่ไหม | The restaurant is opposite the post office, right? | notes |
+| roong-pá-yaa-baan | roong-pá-yaa-baan mài sà-àat mâak | โรงพยาบาลใหม่สะอาดมาก | The new hospital is very clean. | original |
+| ráan-aa-hǎan | ráan-aa-hǎan kɔ̌ɔng kǎo mii lûuk-káa yə́ | ร้านอาหารของเขามีลูกค้าเยอะ | Her restaurant has a lot of customers. | original |
 | ráan-aa-hǎan | ráan-aa-hǎan níi à-rɔ̀i mâak | ร้านอาหารนี้อร่อยมาก | This restaurant is very good. | original |
 | ráan-aa-hǎan | tɛ̌o níi mii ráan-aa-hǎan mǎi kráp | แถวนี้มีร้านอาหารไหมครับ | Is there a restaurant around here? | original |
-| ráan-gaa-fɛɛ | ráan-gaa-fɛɛ yùu tîi-nǎi | ร้านกาแฟอยู่ที่ไหน | Where is the coffee shop? | notes |
+| ráan-gaa-fɛɛ | kun yàak bpai ráan-gaa-fɛɛ mài mǎi kráp | คุณอยากไปร้านกาแฟใหม่ไหมครับ | Do you want to go to the new coffee shop? | original |
 | ráan-gaa-fɛɛ | pûak-rao kui tîi ráan-gaa-fɛɛ | พวกเราคุยที่ร้านกาแฟ | We chat at the coffee shop. | original |
 | ráan-gaa-fɛɛ | ráan-gaa-fɛɛ níi lék dtɛ̀ɛ sǔai | ร้านกาแฟนี้เล็กแต่สวย | This coffee shop is small but beautiful. | original |
-| sà-tǎa-nii | sà-tǎa-nii rót-fai yùu tîi-nǎi | สถานีรถไฟอยู่ที่ไหน | Where is the train station? | notes |
+| sà-tǎa-nii | kǎo dəən bpai sà-tǎa-nii | เขาเดินไปสถานี | She walks to the station. | original |
 | sà-tǎa-nii | pǒm rɔɔ tîi sà-tǎa-nii | ผมรอที่สถานี | I'm waiting at the station. | original |
 | sà-tǎa-nii | sà-tǎa-nii yùu glai mǎi kráp | สถานีอยู่ไกลไหมครับ | Is the station far? | original |
 | rót-fai | pǒm chɔ̂ɔp nâng rót-fai | ผมชอบนั่งรถไฟ | I like taking the train. | original |
@@ -698,9 +698,9 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | sà-tǎa-nii-kǒn-sòng | pǒm yàak bpai sà-tǎa-nii-kǒn-sòng | ผมอยากไปสถานีขนส่ง | I want to go to the bus station. | original |
 | sà-tǎa-nii-kǒn-sòng | roong-rɛɛm yùu glâi sà-tǎa-nii-kǒn-sòng | โรงแรมอยู่ใกล้สถานีขนส่ง | The hotel is near the bus station. | original |
 | sà-tǎa-nii-dtam-rùat | sà-tǎa-nii-dtam-rùat yùu tîi-nǎi kráp | สถานีตำรวจอยู่ที่ไหนครับ | Where is the police station? | original |
-| sà-tǎa-nii-dtam-rùat | sà-tǎa-nii-dtam-rùat yùu kâang-kâang tá-naa-kaan | สถานีตำรวจอยู่ข้างๆธนาคาร | The police station is next to the bank. | original |
+| sà-tǎa-nii-dtam-rùat | sà-tǎa-nii-dtam-rùat yùu glâi dtà-làat | สถานีตำรวจอยู่ใกล้ตลาด | The police station is near the market. | original |
 | sà-tǎa-nii-dtam-rùat | kǎo dtɔ̂ng bpai sà-tǎa-nii-dtam-rùat | เขาต้องไปสถานีตำรวจ | He has to go to the police station. | original |
-| sà-nǎam-bin | sà-nǎam-bin yùu tîi-nǎi | สนามบินอยู่ที่ไหน | Where is the airport? | notes |
+| sà-nǎam-bin | sà-nǎam-bin grung-têep yài mâak | สนามบินกรุงเทพฯใหญ่มาก | Bangkok airport is very big. | original |
 | sà-nǎam-bin | pǒm gam-lang bpai sà-nǎam-bin | ผมกำลังไปสนามบิน | I'm going to the airport. | original |
 | sà-nǎam-bin | sà-nǎam-bin yùu glai jàak tîi-nîi | สนามบินอยู่ไกลจากที่นี่ | The airport is far from here. | original |
 | sǔan | pǒm ɔ̀ɔk-gam-lang-gaai tîi sǔan | ผมออกกำลังกายที่สวน | I exercise in the park. | original |
@@ -712,7 +712,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | dtûu-ee-tii-em | tɛ̌o níi mii dtûu-ee-tii-em mǎi kráp | แถวนี้มีตู้เอทีเอ็มไหมครับ | Is there an ATM around here? | original |
 | dtûu-ee-tii-em | dtûu-ee-tii-em yùu kâang-nâa tá-naa-kaan | ตู้เอทีเอ็มอยู่ข้างหน้าธนาคาร | The ATM is in front of the bank. | original |
 | dtûu-ee-tii-em | dtûu-ee-tii-em yùu tîi-nǎi kráp | ตู้เอทีเอ็มอยู่ที่ไหนครับ | Where is the ATM? | original |
-| hâang | hâang yùu tîi-nǎi | ห้างอยู่ที่ไหน | Where is the department store? | notes |
+| hâang | wan-níi hâang mii kon yə́ | วันนี้ห้างมีคนเยอะ | There are a lot of people at the department store today. | original |
 | hâang | pǒm sʉ́ʉ rɔɔng-táao tîi hâang | ผมซื้อรองเท้าที่ห้าง | I buy shoes at the department store. | original |
 | hâang | hâang mài yài mâak | ห้างใหม่ใหญ่มาก | The new mall is very big. | original |
 | tà-nǒn | tà-nǒn níi lék mâak | ถนนนี้เล็กมาก | This road is very small. | original |
@@ -727,14 +727,14 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | chaai-hàat | chaai-hàat níi sǔai mâak | ชายหาดนี้สวยมาก | This beach is very beautiful. | original |
 | chaai-hàat | pǒm chɔ̂ɔp wîng tîi chaai-hàat | ผมชอบวิ่งที่ชายหาด | I like running on the beach. | original |
 | chaai-hàat | chaai-hàat yùu glâi roong-rɛɛm mǎi kráp | ชายหาดอยู่ใกล้โรงแรมไหมครับ | Is the beach near the hotel? | original |
-| tá-lee | tá-lee yùu tîi-nǎi | ทะเลอยู่ที่ไหน | Where is the sea? | notes |
-| tá-lee | pǒm chɔ̂ɔp bpai tá-lee lɛ́ wâai-náam | ผมชอบไปทะเลและว่ายน้ำ | I like going to the sea and swimming. | notes |
+| tá-lee | tá-lee tîi-nîi sà-àat mâak | ทะเลที่นี่สะอาดมาก | The sea here is very clean. | original |
+| tá-lee | pûak-rao wâai-náam nai tá-lee | พวกเราว่ายน้ำในทะเล | We are swimming in the sea. | original |
 | tá-lee | bâan kɔ̌ɔng kǎo yùu glâi tá-lee | บ้านของเขาอยู่ใกล้ทะเล | Her house is near the sea. | original |
-| wát | wát yùu tîi-nǎi | วัดอยู่ที่ไหน | Where is the temple? | notes |
+| wát | wát níi sà-àat mâak | วัดนี้สะอาดมาก | This temple is very clean. | original |
 | wát | wát nai chiang-mài sǔai mâak | วัดในเชียงใหม่สวยมาก | The temples in Chiang Mai are very beautiful. | original |
 | wát | wan-níi pǒm bpai wát gàp mɛ̂ɛ | วันนี้ผมไปวัดกับแม่ | Today I'm going to the temple with my mother. | original |
-| bòot | bòot yùu tîi-nǎi kráp | โบสถ์อยู่ที่ไหนครับ | Where is the church? | notes |
-| bòot | bòot yùu kâang-kâang ráan-gaa-fɛɛ | โบสถ์อยู่ข้างๆร้านกาแฟ | The church is next to the coffee shop. | notes |
+| bòot | pûak-rao dəən bpai bòot | พวกเราเดินไปโบสถ์ | We walk to the church. | original |
+| bòot | bòot yùu glâi roong-pá-yaa-baan | โบสถ์อยู่ใกล้โรงพยาบาล | The church is near the hospital. | original |
 | bòot | bòot níi gào lɛ́ sǔai | โบสถ์นี้เก่าและสวย | This church is old and beautiful. | original |
 | má-hǎa-wít-tá-yaa-lai | kǎo rian tîi má-hǎa-wít-tá-yaa-lai | เขาเรียนที่มหาวิทยาลัย | She studies at a university. | original |
 | má-hǎa-wít-tá-yaa-lai | má-hǎa-wít-tá-yaa-lai kɔ̌ɔng kun yùu tîi-nǎi kráp | มหาวิทยาลัยของคุณอยู่ที่ไหนครับ | Where is your university? | original |
@@ -748,8 +748,8 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | bprai-sà-nii | bprai-sà-nii yùu tîi-nǎi kráp | ไปรษณีย์อยู่ที่ไหนครับ | Where is the post office? | original |
 | bprai-sà-nii | bprai-sà-nii yùu kâang-kâang roong-rian | ไปรษณีย์อยู่ข้างๆโรงเรียน | The post office is next to the school. | original |
 | bprai-sà-nii | pǒm jà bpai bprai-sà-nii prûng-níi | ผมจะไปไปรษณีย์พรุ่งนี้ | I will go to the post office tomorrow. | original |
-| yùu | bòot yùu tîi-nǎi kráp | โบสถ์อยู่ที่ไหนครับ | Where is the church? | notes |
-| yùu | kruu yùu nai hɔ̂ng-rian | ครูอยู่ในห้องเรียน | The teacher is in the classroom. | original |
+| yùu | mǎa yùu nai bâan | หมาอยู่ในบ้าน | The dog is in the house. | original |
+| yùu | kǎo mâi yùu bâan | เขาไม่อยู่บ้าน | She isn't at home. | original |
 | yùu | dtɔɔn-níi kun yùu tîi-nǎi kráp | ตอนนี้คุณอยู่ที่ไหนครับ | Where are you now? | original |
 | glâi | roong-rian yùu glâi bâan | โรงเรียนอยู่ใกล้บ้าน | The school is near the house. | original |
 | glâi | roong-rɛɛm glâi tá-lee pɛɛng mâak | โรงแรมใกล้ทะเลแพงมาก | Hotels near the sea are very expensive. | original |
@@ -757,24 +757,24 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | glai | bâan kɔ̌ɔng pǒm yùu glai jàak roong-rian | บ้านของผมอยู่ไกลจากโรงเรียน | My house is far from the school. | original |
 | glai | dtà-làat yùu glai mǎi kráp | ตลาดอยู่ไกลไหมครับ | Is the market far? | original |
 | glai | roong-pá-yaa-baan yùu mâi glai | โรงพยาบาลอยู่ไม่ไกล | The hospital isn't far. | original |
-| kâang-kâang | bòot yùu kâang-kâang ráan-gaa-fɛɛ | โบสถ์อยู่ข้างๆร้านกาแฟ | The church is next to the coffee shop. | notes |
+| kâang-kâang | roong-rɛɛm yùu kâang-kâang roong-pá-yaa-baan | โรงแรมอยู่ข้างๆโรงพยาบาล | The hotel is next to the hospital. | original |
 | kâang-kâang | pǒm nâng kâang-kâang pʉ̂an | ผมนั่งข้างๆเพื่อน | I sit next to my friend. | original |
 | kâang-kâang | dtûu-ee-tii-em yùu kâang-kâang bprai-sà-nii kráp | ตู้เอทีเอ็มอยู่ข้างๆไปรษณีย์ครับ | The ATM is next to the post office. | original |
-| dtìt-gàp | roong-rian yùu dtìt-gàp hâang, châi mǎi | โรงเรียนอยู่ติดกับห้าง ใช่ไหม | The school is right next to the department store, right? | notes |
+| dtìt-gàp | tá-naa-kaan yùu dtìt-gàp bprai-sà-nii | ธนาคารอยู่ติดกับไปรษณีย์ | The bank is right next to the post office. | original |
 | dtìt-gàp | hɔ̂ng-nɔɔn yùu dtìt-gàp hɔ̂ng-náam | ห้องนอนอยู่ติดกับห้องน้ำ | The bedroom is right next to the bathroom. | original |
 | dtìt-gàp | bâan kɔ̌ɔng pǒm yùu dtìt-gàp wát | บ้านของผมอยู่ติดกับวัด | My house is right next to a temple. | original |
-| dtrong-kâam | dtà-làat yùu dtrong-kâam gàp sà-tǎa-nii-dtam-rùat kráp | ตลาดอยู่ตรงข้ามกับสถานีตำรวจครับ | The market is opposite the police station. | notes |
+| dtrong-kâam | ráan-aa-hǎan yùu dtrong-kâam gàp tá-naa-kaan | ร้านอาหารอยู่ตรงข้ามกับธนาคาร | The restaurant is opposite the bank. | original |
 | dtrong-kâam | roong-rian yùu dtrong-kâam gàp sǔan | โรงเรียนอยู่ตรงข้ามกับสวน | The school is opposite the park. | original |
 | dtrong-kâam | kǎo nâng dtrong-kâam gàp pǒm | เขานั่งตรงข้ามกับผม | He is sitting opposite me. | original |
 | tîi | pǒm rian paa-sǎa tai tîi roong-rian | ผมเรียนภาษาไทยที่โรงเรียน | I study Thai at school. | original |
-| tîi | kǎo rɔɔ tîi sà-tǎa-nii | เขารอที่สถานี | She is waiting at the station. | original |
+| tîi | kǎo yùu tîi roong-rian | เขาอยู่ที่โรงเรียน | She is at school. | original |
 | tîi | pǒm gin kâao tîi bâan | ผมกินข้าวที่บ้าน | I eat at home. | original |
 | nai | kǎo yùu nai hɔ̂ng-náam | เขาอยู่ในห้องน้ำ | He is in the bathroom. | original |
 | nai | náam yùu nai dtûu-yen | น้ำอยู่ในตู้เย็น | The water is in the fridge. | original |
 | nai | nai grà-bpǎo mii nǎng-sʉ̌ʉ | ในกระเป๋ามีหนังสือ | There is a book in the bag. | original |
-| bon | mɛɛo nɔɔn bon soo-faa | แมวนอนบนโซฟา | The cat is sleeping on the sofa. | original |
+| bon | dèk nâng bon gâo-îi | เด็กนั่งบนเก้าอี้ | The child is sitting on a chair. | original |
 | bon | wɛ̂n-dtaa kɔ̌ɔng kun yùu bon dtó | แว่นตาของคุณอยู่บนโต๊ะ | Your glasses are on the table. | original |
-| bon | pǒm chɔ̂ɔp dəən-lên bon dɔɔi | ผมชอบเดินเล่นบนดอย | I like strolling on the mountain. | original |
+| bon | mii hì-má bon puu-kǎo | มีหิมะบนภูเขา | There is snow on the mountain. | original |
 | tɛ̌o | tɛ̌o níi mii tá-naa-kaan mǎi kráp | แถวนี้มีธนาคารไหมครับ | Is there a bank around here? | original |
 | tɛ̌o | kǎo yùu tɛ̌o sà-tǎa-nii | เขาอยู่แถวสถานี | He lives in the area around the station. | original |
 | tɛ̌o | tɛ̌o má-hǎa-wít-tá-yaa-lai mii ráan-gaa-fɛɛ yə́ | แถวมหาวิทยาลัยมีร้านกาแฟเยอะ | There are many coffee shops around the university. | original |

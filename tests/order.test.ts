@@ -27,3 +27,22 @@ describe('order for practising everything', () => {
     expect(orderedWords(content, 'male').map((w) => w.id)).toEqual(order)
   })
 })
+
+/** Levels whose sentences were rewritten for this order. */
+const LEVELS = [1]
+
+describe('sentences', () => {
+  const level = new Map(content.words.map((w) => [w.id, w.level]))
+  const fillers = new Set(content.words.filter((w) => w.filler).map((w) => w.id))
+  const sentences = content.sentences.filter((s) => LEVELS.includes(level.get(s.word)!))
+
+  it('have at most one word not taught yet, besides the word to learn and the fillers', () => {
+    const untaught = (word: string, tokens: string) =>
+      [...new Set(tokens.split(' '))].filter((t) => t !== word && t !== ',' && !t.startsWith('{') && !fillers.has(t) && !(place(t) && place(t) < place(word)))
+    expect(sentences.filter((s) => untaught(s.word, s.tokens).length > 1).map((s) => s.id)).toEqual([])
+  })
+
+  it('are all written for this app', () => {
+    expect(sentences.filter((s) => s.source !== 'original').map((s) => s.id)).toEqual([])
+  })
+})
