@@ -18,6 +18,9 @@ export interface Word extends Helper {
   classifiers: string[]
   confusableWith: string[]
   status: 'approved' | 'needsReview'
+  /** Very common small word: one card and one question, then never the blank again. */
+  filler?: boolean
+  emoji?: string
   speaker?: Gender
   /** The word the other gender says instead. */
   pair?: string
@@ -36,7 +39,14 @@ export interface Sentence {
   alsoFits?: string[]
 }
 
+export interface Lesson {
+  /** Level and lesson: "1.3". */
+  id: string
+  title: string
+}
+
 export interface Content {
+  lessons: Lesson[]
   words: Word[]
   helpers: Helper[]
   sentences: Sentence[]

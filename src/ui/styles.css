@@ -43,11 +43,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
   max-width: 44rem;
   min-height: 100dvh;
   margin: 0 auto;
-  padding: 1.25rem 1.25rem 2rem;
+  padding: 1.25rem 1.25rem 0;
   display: flex;
   flex-direction: column;
   gap: 1.75rem;
 }
+.centred, .page { padding-bottom: 2rem; }
 .centred { justify-content: center; align-items: center; text-align: center; }
 .centred h1 { font-size: 2rem; text-wrap: balance; }
 .quiet { color: var(--quiet); max-width: 34rem; line-height: 1.5; }
@@ -78,15 +79,15 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .top progress::-moz-progress-bar { background: var(--accent); }
 
 /* The Mac system font puts the tone marks of ɔ and ʉ between two letters. These don't. */
-.paiboon, .pb { font-family: 'Lucida Grande', Tahoma, Arial, sans-serif; }
+.paiboon, .pb { font-family: 'Lucida Grande', Tahoma, Arial, sans-serif; font-weight: 400; }
 
 /* Paiboon large, Thai smaller underneath */
 .thai-pair { display: inline-flex; flex-direction: column; align-items: center; gap: 0.15em; }
-.paiboon { font-size: 1.5rem; font-weight: 600; line-height: 1.3; }
+.paiboon { font-size: 1.5rem; line-height: 1.3; }
 .script { font-size: 1.1rem; line-height: 1.6; color: var(--quiet); font-weight: 400; }
 
 .card, .example, .question { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; text-align: center; }
-.card { padding-top: 1rem; }
+.card-emoji { font-size: 3.5rem; line-height: 1.1; }
 .word { font-weight: 600; }
 .word .paiboon { font-size: 3.25rem; line-height: 1.2; }
 .word .script { font-size: 1.9rem; }
@@ -104,9 +105,9 @@ button.token:hover { background: var(--line); }
 .meaning {
   position: absolute;
   left: 50%;
-  bottom: calc(100% + 0.25rem);
+  top: calc(100% + 0.1rem);
   transform: translateX(-50%);
-  z-index: 1;
+  z-index: 3;
   width: max-content;
   max-width: 14rem;
   padding: 0.4rem 0.7rem;
@@ -141,10 +142,32 @@ button.token:hover { background: var(--line); }
 .choice.wrong { border-color: var(--bad); background: var(--bad-bg); }
 .choice.faded { opacity: 0.55; }
 
-.actions { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+/* Always on screen: Next never needs scrolling. */
+.actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  margin: auto -1.25rem 0;
+  padding: 0.75rem 1.25rem 1.25rem;
+  background: var(--bg);
+}
 .feedback { min-height: 3.2rem; text-align: center; line-height: 1.6; font-size: 1.05rem; }
 .good { color: var(--good); }
 .bad { color: var(--bad); }
+
+/* What to practise */
+.what { display: flex; flex-direction: column; gap: 0.2rem; min-width: 15rem; padding: 0.75rem 1.5rem; border: 1px solid var(--line); border-radius: 0.75rem; background: var(--surface); }
+.what:hover { border-color: var(--accent); }
+.choose { gap: 1.5rem; }
+.pick { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.35rem 0.75rem; padding: 0.6rem 0.25rem; cursor: pointer; }
+.pick input { width: 1.25rem; height: 1.25rem; margin: 0; accent-color: var(--accent); }
+.lesson { padding-left: 1.5rem; border-top: 1px solid var(--line); }
+.lesson .quiet { font-size: 0.95rem; }
+.lesson .bar { grid-column: 2 / -1; }
 
 /* Progress page */
 .page { gap: 2.5rem; }
@@ -218,7 +241,14 @@ button.token:hover { background: var(--line); }
 .missed ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 2rem; margin-top: 1rem; }
 .missed li { display: flex; flex-direction: column; align-items: center; }
 
+@media (min-width: 48rem) {
+  .choices.pictures { grid-template-columns: repeat(4, 1fr); }
+  .choices.pictures .choice { padding-inline: 0.5rem; }
+}
+
 @media (max-width: 30rem) {
+  .lesson { padding-left: 0.25rem; }
+  .lesson .quiet { grid-column: 2 / -1; }
   .game-words { grid-template-columns: 1fr 1fr; }
   .words th, .words td { padding-inline: 0.25rem; font-size: 0.9rem; }
   .words .paiboon { font-size: 1.1rem; }
@@ -229,4 +259,12 @@ button.token:hover { background: var(--line); }
 }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
+}
+
+/* Laptops and tablets on their side: a whole question fits without scrolling. */
+@media (max-height: 50rem) and (min-width: 48rem) {
+  .screen { gap: 1.1rem; padding-top: 0.75rem; }
+  .choice { min-height: 5.25rem; padding-block: 0.6rem; }
+  .big-picture .clock svg { width: 9.5rem; height: 9.5rem; }
+  .actions { gap: 0.5rem; padding-bottom: 0.75rem; }
 }

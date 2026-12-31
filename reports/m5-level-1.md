@@ -71,7 +71,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | sà-wàt-dii | sà-wàt-dii kráp, pǒm chʉ̂ʉ sɛɛm kráp | สวัสดีครับ ผมชื่อแซมครับ | Hello, my name is Sam. | original |
 | sà-wàt-dii | sà-wàt-dii kráp, sà-baai-dii mǎi kráp | สวัสดีครับ สบายดีไหมครับ | Hello, how are you? | original |
 | kɔ̀ɔp-kun | kɔ̀ɔp-kun kráp | ขอบคุณครับ | Thank you. | original |
-| kɔ̀ɔp-kun | mâi-bpen-rai kráp, kɔ̀ɔp-kun kráp | ไม่เป็นไรครับ ขอบคุณครับ | Never mind. Thank you. | notes |
+| kɔ̀ɔp-kun | mâi-bpen-rai kráp, kɔ̀ɔp-kun kráp | ไม่เป็นไรครับ ขอบคุณครับ | No, thank you. | notes |
 | kɔ̀ɔp-kun | kɔ̀ɔp-kun mâak kráp | ขอบคุณมากครับ | Thank you very much. | original |
 | rian | pûak-kǎo gam-lang rian yùu | พวกเขากำลังเรียนอยู่ | They are studying. | notes |
 | rian | pǒm rian paa-sǎa tai tîi roong-rian | ผมเรียนภาษาไทยที่โรงเรียน | I study Thai at school. | original |
@@ -628,7 +628,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | chút | pǒm yàak sʉ́ʉ chút ɔ̀ɔk-gam-lang-gaai | ผมอยากซื้อชุดออกกำลังกาย | I want to buy an exercise outfit. | notes |
 | chút | chút níi sǔai mâak | ชุดนี้สวยมาก | This outfit is very pretty. | original |
 | chút | chút mài kɔ̌ɔng kǎo nâa-rák | ชุดใหม่ของเขาน่ารัก | Her new outfit is cute. | original |
-| chút-wâai-náam | pǒm sài chút-wâai-náam bpai-tîao | ผมใส่ชุดว่ายน้ำไปเที่ยว | I wear a swimsuit when I go out (on a trip). | notes |
+| chút-wâai-náam | pǒm yàak sʉ́ʉ chút-wâai-náam mài | ผมอยากซื้อชุดว่ายน้ำใหม่ | I want to buy a new swimsuit. | original |
 | chút-wâai-náam | pǒm yàak wâai-náam dtɛ̀ɛ mâi mii chút-wâai-náam | ผมอยากว่ายน้ำแต่ไม่มีชุดว่ายน้ำ | I want to swim but I don't have a swimsuit. | original |
 | chút-wâai-náam | chút-wâai-náam kɔ̌ɔng kun yùu tîi-nǎi | ชุดว่ายน้ำของคุณอยู่ที่ไหน | Where is your swimsuit? | original |
 | chút-nɔɔn | pǒm chɔ̂ɔp sài chút-nɔɔn tîi bâan | ผมชอบใส่ชุดนอนที่บ้าน | I like wearing pyjamas at home. | original |
@@ -640,7 +640,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | lót | lót nɔ̀i dâai mǎi kráp | ลดหน่อยได้ไหมครับ | Could you give me a discount, please? | notes |
 | lót | lót ìik dâai mǎi kráp | ลดอีกได้ไหมครับ | Can you reduce it any further? | notes |
 | lót | lót raa-kaa dâai mǎi kráp | ลดราคาได้ไหมครับ | Can you lower the price? | original |
-| sài | pǒm chɔ̂ɔp sài grà-bproong | ผมชอบใส่กระโปรง | I like to wear skirts. | notes |
+| sài | pǒm chɔ̂ɔp sài mùak | ผมชอบใส่หมวก | I like wearing hats. | original |
 | sài | wan-níi kun sài sʉ̂a sǔai | วันนี้คุณใส่เสื้อสวย | You're wearing a nice shirt today. | original |
 | sài | kǎo sài wɛ̂n-dtaa | เขาใส่แว่นตา | He wears glasses. | original |
 | sʉ́ʉ | pǒm yàak sʉ́ʉ bâan | ผมอยากซื้อบ้าน | I want to buy a house. | original |

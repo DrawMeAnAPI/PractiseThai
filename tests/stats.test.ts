@@ -2,9 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { content } from '../src/content'
 import { releasedWords } from '../src/domain/course'
 import { introduce, type WordProgress } from '../src/domain/progress'
-import { accuracy, describeReview, levelTotals, nextDue, weakestWords } from '../src/domain/stats'
+import { accuracy, describeReview, lessonCounts, levelTotals, nextDue, weakestWords } from '../src/domain/stats'
 
-const words = releasedWords(content, 'male').filter((w) => w.level === 1)
+const words = releasedWords(content, 'male').filter((w) => w.level === 1 && !w.filler)
+const fillers = content.words.filter((w) => w.filler)
 const now = new Date(2027, 0, 10, 10).getTime()
 const made = (seen: number, correct: number, extra: Partial<WordProgress> = {}): WordProgress => ({ ...introduce(now), seen, correct, ...extra })
 
@@ -16,12 +17,20 @@ describe('statistics', () => {
   })
 
   it('counts each level, and every word once', () => {
-    const progress = { [words[0].id]: made(5, 5, { status: 'known' }), [words[1].id]: made(1, 0), 'removed-word': made(1, 1) }
-    const totals = levelTotals(content.words, words, progress)
+    const progress = { [words[0].id]: made(5, 5, { status: 'known' }), [words[1].id]: made(1, 0), 'removed-word': made(1, 1), [fillers[0].id]: made(1, 1) }
+    const totals = levelTotals(content.words, [...words, ...fillers], progress)
     expect(totals.map((t) => t.level)).toEqual([1, 2, 3])
     expect(totals[0]).toMatchObject({ available: words.length, known: 1, learning: 1, new: words.length - 2 })
-    expect(totals.reduce((n, t) => n + t.planned, 0)).toBe(content.words.length)
+    expect(totals.reduce((n, t) => n + t.planned, 0)).toBe(content.words.length - fillers.length)
     for (const t of totals) expect(t.new + t.learning + t.known).toBe(t.available)
+  })
+
+  it('counts a lesson, without the fillers', () => {
+    const all = releasedWords(content, 'male')
+    const word = words.find((w) => w.lesson === 1)!
+    const c = lessonCounts(all, '1.1', { [word.id]: made(5, 5, { status: 'known' }), 'i-male': made(1, 1) })
+    expect(c).toMatchObject({ known: 1, learning: 0, total: 70 - fillers.length })
+    expect(c.new).toBe(c.total - 1)
   })
 
   it('lists the weakest words first, without perfect or barely seen ones', () => {

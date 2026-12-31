@@ -209,7 +209,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
         <PromptView game={game} prompt={question.prompt} />
         {play && <PlayButton onPlay={play} />}
       </section>
-      <div className="choices">
+      <div className={question.choicesAre === 'pictures' ? 'choices pictures' : 'choices'}>
         {question.choices.map((choice, i) => {
           const state = !picked ? '' : choice.id === question.answer.id ? ' right' : choice.id === picked.id ? ' wrong' : ' faded'
           return (

@@ -15,7 +15,8 @@ interface Props {
   onBack: () => void
 }
 
-export function ProgressScreen({ allWords, words, data, onImport, onBack }: Props) {
+export function ProgressScreen({ allWords, words: released, data, onImport, onBack }: Props) {
+  const words = released.filter((w) => !w.filler)
   useKeys({ Escape: onBack })
   const [now] = useState(Date.now)
   const progress = data.words

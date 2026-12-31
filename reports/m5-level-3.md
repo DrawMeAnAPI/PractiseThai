@@ -169,7 +169,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | tîi-lɛ́ɛo | aa-tít tîi-lɛ́ɛo pǒm yûng mâak | อาทิตย์ที่แล้วผมยุ่งมาก | I was very busy last week. | original |
 | tîi-lɛ́ɛo | dʉan tîi-lɛ́ɛo pǒm bpai chiang-mài | เดือนที่แล้วผมไปเชียงใหม่ | I went to Chiang Mai last month. | original |
 | tîi-lɛ́ɛo | dʉan tîi-lɛ́ɛo dʉan à-rai kráp | เดือนที่แล้วเดือนอะไรครับ | What month was last month? | notes |
-| nâa | aa-tít nâa pǒm jà bpai-tîao | อาทิตย์หน้าผมจะไปเที่ยว | Next week I will travelling. | original |
+| nâa | aa-tít nâa pǒm jà bpai-tîao | อาทิตย์หน้าผมจะไปเที่ยว | Next week I will be travelling. | original |
 | nâa | dʉan nâa kun jà tam à-rai | เดือนหน้าคุณจะทำอะไร | What will you do next month? | notes |
 | nâa | bpii nâa kǎo jà rian-jòp | ปีหน้าเขาจะเรียนจบ | She will graduate next year. | original |
 | prɔ́ | pǒm chɔ̂ɔp wan-sǎo-aa-tít prɔ́ mâi dtɔ̂ng tam-ngaan | ผมชอบวันเสาร์อาทิตย์เพราะไม่ต้องทำงาน | I like weekends because I don't have to work. | original |
@@ -331,7 +331,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | pɔ̂ɔ | pɔ̂ɔ kɔ̌ɔng pǒm bpen nák-tú-rá-gìt kráp | พ่อของผมเป็นนักธุรกิจครับ | My father is a businessman. | notes |
 | pɔ̂ɔ | pɔ̂ɔ gam-lang àan nǎng-sʉ̌ʉ | พ่อกำลังอ่านหนังสือ | Dad is reading a book. | original |
 | pɔ̂ɔ | pɔ̂ɔ kɔ̌ɔng kun tam ngaan à-rai kráp | พ่อของคุณทำงานอะไรครับ | What is your father's job? | notes |
-| mɛ̂ɛ | pǒm bpen mɛ̂ɛ kɔ̌ɔng kǎo | ผมเป็นแม่ของเขา | I am her mother. | notes |
+| mɛ̂ɛ | mɛ̂ɛ kɔ̌ɔng pǒm tam-aa-hǎan à-rɔ̀i mâak | แม่ของผมทำอาหารอร่อยมาก | My mother cooks very well. | original |
 | mɛ̂ɛ | mɛ̂ɛ tam-aa-hǎan túk wan | แม่ทำอาหารทุกวัน | Mum cooks every day. | original |
 | mɛ̂ɛ | mɛ̂ɛ kɔ̌ɔng pǒm bpen nák-don-dtrii kráp | แม่ของผมเป็นนักดนตรีครับ | My mother is a musician. | original |
 | pîi | pǒm mii pîi sɔ̌ɔng kon | ผมมีพี่สองคน | I have two older siblings. | original |
