@@ -1,9 +1,9 @@
 [
-  "monday",
-  "tuesday",
-  "wednesday",
-  "thursday",
-  "friday",
-  "saturday",
-  "sunday"
+  {"word": "monday", "hex": "#f5c518", "colour": "yellow"},
+  {"word": "tuesday", "hex": "#f082b4", "colour": "pink"},
+  {"word": "wednesday", "hex": "#3f9b57", "colour": "green"},
+  {"word": "thursday", "hex": "#ef8322", "colour": "orange"},
+  {"word": "friday", "hex": "#7cc4ea", "colour": "light blue"},
+  {"word": "saturday", "hex": "#8353b0", "colour": "purple"},
+  {"word": "sunday", "hex": "#d6362f", "colour": "red"}
 ]

@@ -31,7 +31,7 @@ export function ProgressScreen({ allWords, words: released, data, onImport, onBa
       <section>
         <h2>Levels</h2>
         {levelTotals(allWords, words, progress).map((t) => (
-          <div key={t.level} className="level">
+          <div key={t.level} className={`level level-${t.level}`}>
             <p className="level-title">
               <b>Level {t.level}</b>
               <span className="quiet">{t.available === 0 ? `${t.planned} words, coming later` : `${t.available} of ${t.planned} words available`}</span>

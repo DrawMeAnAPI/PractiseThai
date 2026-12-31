@@ -8,7 +8,7 @@ export interface GameContent {
   colours: { word: string; hex: string }[]
   food: { word: string; emoji: string; notWith?: string[] }[]
   /** Word ids, in calendar order. */
-  days: string[]
+  days: { word: string; hex: string; colour: string }[]
   months: string[]
 }
 
@@ -17,10 +17,14 @@ export type Picture = { kind: 'colour'; hex: string } | { kind: 'emoji'; emoji: 
 /** One thing to learn in a game: a word, or a time made of several words. */
 export interface GameItem extends Helper {
   picture: Picture | null
+  /** The traditional colour of a day of the week. */
+  tint?: Tint
   notWith: string[]
   /** Fruit, drink... Wrong answers of the same kind come first. */
   kind: string
 }
+
+export interface Tint { hex: string; name: string }
 
 export type Prompt =
   | { kind: 'picture'; picture: Picture }
@@ -66,8 +70,9 @@ export function gameItems(game: GameId, content: Content, games: GameContent): G
     case 'food':
       return games.food.map((f) => item(f.word, { kind: 'emoji', emoji: f.emoji }, f.notWith))
     case 'days':
+      return games.days.map((d) => ({ ...item(d.word, null), tint: { hex: d.hex, name: d.colour } }))
     case 'months':
-      return games[game].map((id) => item(id, null))
+      return games.months.map((id) => item(id, null))
     case 'time':
       return ALL_TIMES.map((time) => {
         const words = spokenTime(time).map(find)

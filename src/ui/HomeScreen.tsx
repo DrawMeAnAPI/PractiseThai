@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
-import type { Outlook } from '../domain/practice'
+import type { Daily, Outlook } from '../domain/practice'
 import type { Mode, Progress } from '../domain/session'
 import { countStatus, describeReview, nextDue } from '../domain/stats'
 import type { Gender, Lesson, Word } from '../domain/types'
+import { Ring } from './Icons'
 import { useKeys } from './useKeys'
 
 interface Props {
@@ -13,6 +14,7 @@ interface Props {
   progress: Progress
   gender: Gender
   outlookAt: (now: number) => { here: Outlook; elsewhere: number }
+  dailyAt: (now: number) => Daily
   onStart: (mode: Mode, more?: boolean) => void
   onElsewhere: () => void
   onChoose: () => void
@@ -41,6 +43,7 @@ export function HomeScreen(props: Props) {
     return () => clearInterval(timer)
   }, [])
   const { here, elsewhere } = outlookAt(now)
+  const daily = props.dailyAt(now)
   const counts = countStatus(words, progress)
   const next = nextDue(words, progress)
   const first = Object.keys(progress).length === 0
@@ -55,17 +58,17 @@ export function HomeScreen(props: Props) {
 
   const message = () => {
     if (first) return 'Learn Thai words, one at a time, in full sentences.'
-    const parts = [here.due > 0 && plural(here.due, 'review', 'reviews'), here.fresh > 0 && plural(here.fresh, 'new word', 'new words')].filter(Boolean)
-    if (parts.length > 0) return `Now: ${parts.join(' and ')}.`
-    if (here.ready) return 'One small word to look at.'
+    if (here.due > 0) return <><b>{here.due}</b> {here.due === 1 ? 'review' : 'reviews'} due</>
+    if (here.ready) return daily.limit === 0 ? 'Reviews come first today.' : 'No reviews due.'
     const later = next === null ? '' : ` Next review ${describeReview(next, now)}.`
     return (here.canAddMore ? 'You’ve reached today’s new words.' : 'Nothing new or due here.') + later
   }
 
   return (
-    <main className="screen centred">
+    <main className="screen centred home">
       <h1>PractiseThai</h1>
-      <p className="quiet">{message()}</p>
+      <Ring value={daily.added} max={daily.limit} />
+      <p className="due">{message()}</p>
       <button type="button" className="primary" onClick={main.go}>{main.label}</button>
       {!here.ready && here.canAddMore && here.canRepeat && (
         <button type="button" className="secondary" onClick={() => onStart('free')}>Practise anyway</button>
@@ -85,8 +88,10 @@ export function HomeScreen(props: Props) {
         <div><dt>Known</dt><dd>{counts.known}</dd></div>
       </dl>
       <button type="button" className="secondary" onClick={props.onGames}>Mini-games</button>
+      <nav>
       <button type="button" className="link" onClick={props.onProgress}>My progress and backup</button>
       <button type="button" className="link" onClick={props.onGender}>Sentences for a {gender === 'male' ? 'man' : 'woman'} · Change</button>
+      </nav>
     </main>
   )
 }

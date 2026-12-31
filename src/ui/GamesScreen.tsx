@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { stopSpeech } from '../audio/speech'
-import { GAMES, makeRound, type GameId, type GameItem, type GameResults, type Prompt } from '../domain/games'
+import { GAMES, makeRound, type GameId, type GameItem, type GameResults, type Prompt, type Tint } from '../domain/games'
+import { Celebration, GameIcon } from './Icons'
 import { PictureView } from './Picture'
 import { PlayButton, Thai } from './Thai'
 import { useKeys } from './useKeys'
@@ -54,6 +55,7 @@ function GameMenu({ onChoose, onBack }: { onChoose: (game: GameId) => void; onBa
         {GAMES.map((g, i) => (
           <button key={g.id} type="button" className="choice" onClick={() => onChoose(g.id)}>
             <kbd>{i + 1}</kbd>
+            <GameIcon game={g.id} />
             <span className="choice-title">{g.title}</span>
             <span className="quiet">{g.about}</span>
           </button>
@@ -91,6 +93,7 @@ function GameWords({ game, items, results, speak, onPlay, onBack }: {
           const r = results[item.id]
           const body = (
             <>
+              {item.tint && <DayColour tint={item.tint} />}
               {item.picture && <PictureView picture={item.picture} label={item.english} />}
               <Thai entry={item} />
               {item.picture?.kind !== 'clock' && <span>{item.english}</span>}
@@ -108,6 +111,11 @@ function GameWords({ game, items, results, speak, onPlay, onBack }: {
       </ul>
     </main>
   )
+}
+
+/** The traditional colour of a day. In a game it only shows after the answer. */
+function DayColour({ tint }: { tint: Tint }) {
+  return <span className="day-colour" role="img" aria-label={tint.name} title={tint.name} style={{ background: tint.hex }} />
 }
 
 function PromptView({ game, prompt }: { game: GameId; prompt: Prompt }) {
@@ -186,6 +194,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
   if (!question)
     return (
       <main className="screen centred">
+        <Celebration />
         <h1>{right} of {questions.length} correct</h1>
         {missed.length > 0 && (
           <section className="missed">
@@ -211,7 +220,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
       </section>
       <div className={question.choicesAre === 'pictures' ? 'choices pictures' : 'choices'}>
         {question.choices.map((choice, i) => {
-          const state = !picked ? '' : choice.id === question.answer.id ? ' right' : choice.id === picked.id ? ' wrong' : ' faded'
+          const state = !picked ? '' : choice.id === question.answer.id ? (correct ? ' right pop' : ' right') : choice.id === picked.id ? ' wrong' : ' faded'
           return (
             <button
               key={choice.id}
@@ -221,6 +230,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
               onClick={(e) => { e.currentTarget.blur(); pick(choice) }}
             >
               <kbd>{i + 1}</kbd>
+              {picked && choice.tint && <DayColour tint={choice.tint} />}
               {question.choicesAre === 'pictures' && choice.picture
                 ? <PictureView picture={choice.picture} label={choice.english} />
                 : <Thai entry={choice} />}
@@ -231,9 +241,9 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
       <footer className="actions">
         <div className="feedback" aria-live="polite">
           {picked && (correct
-            ? <p className="good"><b>Correct.</b> <span className="pb">{picked.paiboon}</span>: {picked.english}</p>
+            ? <p className="good"><b>Correct.</b> <span className="pb">{picked.paiboon}</span>: {picked.english}{picked.tint && ` (${picked.tint.name} day)`}</p>
             : <>
-                <p className="bad"><b>Not quite.</b> The answer is <span className="pb">{question.answer.paiboon}</span>: {question.answer.english}</p>
+                <p className="bad"><b>Not quite.</b> The answer is <span className="pb">{question.answer.paiboon}</span>: {question.answer.english}{question.answer.tint && ` (${question.answer.tint.name} day)`}</p>
                 <p>You picked <span className="pb">{picked.paiboon}</span>: {picked.english}</p>
               </>)}
         </div>

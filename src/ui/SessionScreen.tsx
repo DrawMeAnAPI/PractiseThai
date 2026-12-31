@@ -8,6 +8,7 @@ import type { Outlook } from '../domain/practice'
 import { describeReview, nextDue } from '../domain/stats'
 import { afterAnswer, afterCard, nextStep, SESSION_QUESTIONS, startSession, type Mode, type Progress } from '../domain/session'
 import type { Content, Gender, Word } from '../domain/types'
+import { Celebration } from './Icons'
 import { PlayButton, SentenceView, Thai } from './Thai'
 import { useKeys } from './useKeys'
 
@@ -115,7 +116,7 @@ function Card({ content, gender, speak, introduced, word, onNext }: StepProps & 
   useKeys({ Enter: onNext, ' ': play ?? undefined })
   return (
     <>
-      <section className="card">
+      <section className={`card level-${word.level}`}>
         <p className="label">New word</p>
         {word.emoji && <p className="card-emoji" aria-hidden="true">{word.emoji}</p>}
         <h1 className="word"><Thai entry={word} /></h1>
@@ -177,7 +178,7 @@ function Exercise({ content, gender, speak, introduced, word, shown, answered, o
       </section>
       <div className="choices">
         {choices.map((choice, i) => {
-          const state = !picked ? '' : choice.id === word.id ? ' right' : choice.id === picked.id ? ' wrong' : ' faded'
+          const state = !picked ? '' : choice.id === word.id ? (correct ? ' right pop' : ' right') : choice.id === picked.id ? ' wrong' : ' faded'
           return (
             <button
               key={choice.id}
@@ -216,6 +217,7 @@ function Done({ words, progress, right, total, outlookAt, onStart, onElsewhere, 
   useKeys({ Enter: again ?? onExit })
   return (
     <main className="screen centred">
+      {total > 0 && <Celebration />}
       <h1>{total === 0 ? 'Nothing to review' : 'Session done'}</h1>
       {total > 0 && <p className="quiet">{right} of {total} correct.</p>}
       {!here.ready && next !== null && <p className="quiet">Nothing more for now. Next review {describeReview(next, now)}.</p>}
