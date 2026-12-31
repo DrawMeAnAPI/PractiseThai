@@ -1,0 +1,855 @@
+# One line per word taught, in teaching order. "## level.lesson" starts a lesson.
+# thai | part of speech | English | group | options (separated by ;)
+#   id=...     fixed id, when the English would give a duplicate or unclear one
+#   parts=a+b  not in the dictionary: Paiboon built from these dictionary words
+#   pb=...     not in the dictionary: proposed Paiboon
+#   look=...   dictionary spelling to look up
+#   from=...   not an entry of its own in the notes: the entry it comes from
+#   csv=...    spelling used in the notes, when it differs
+#   as=...     part of speech to use in the app, when it differs from the dictionary
+#   clf=...    proposed classifier, for a noun missing from the dictionary
+#   short=1    the notes have a longer form, so their Paiboon is not compared
+#   ask=...    question in the report
+#   note=...   explanation in the report
+# - thai | words taught instead | reason     = entry of the notes that gets no card
+# = a, b, c                                  = ids never offered together as choices
+
+## 1.1
+ผม | pronoun | I (man speaking) | pronoun | id=i-male;speaker=male;pair=i-female
+ครับ | particle | polite word (man speaking) | particle | id=polite-male;speaker=male;pair=polite-female
+คุณ | pronoun | you | pronoun
+กิน | verb | to eat | action | lesson=1.2
+ชอบ | verb | to like | feeling | lesson=1.2
+ไม่ | adverb | not | function | id=not
+กาแฟ | noun | coffee | drink
+ดื่ม | verb | to drink | action | lesson=1.2
+อาหาร | noun | food | food
+ไหม | particle | yes/no question word | particle | id=question-word;csv=ไหม/มั้ย;note=Also written มั้ย. Written tone mǎi, usually said mái.
+ไป | verb | to go | action | lesson=1.2
+บ้าน | noun | house, home | place | id=house
+โรงเรียน | noun | school | place
+เขา | pronoun | he, she | pronoun | id=he-she
+ชื่อ | noun | name | thing
+อะไร | pronoun | what | question
+ของ | preposition | of, belonging to | function | id=of
+เพื่อน | noun | friend | person
+มา | verb | to come | action
+จาก | preposition | from | function
+ที่ไหน | pronoun | where | question
+สวัสดี | interjection | hello | phrase
+ขอบคุณ | interjection | thank you | phrase
+เรียน | verb | to study | action | lesson=1.2
+ภาษา | noun | language | thing | lesson=1.2
+ไทย | adjective | Thai | country | id=thai;from=ประเทศไทย
+ทำ | verb | to do, to make | action | id=do;lesson=1.2
+ฉัน | pronoun | I (woman speaking) | pronoun | id=i-female;speaker=female;pair=i-male
+ค่ะ | particle | polite word (woman, statement) | particle | id=polite-female;speaker=female;pair=polite-male
+คะ | particle | polite word (woman, question) | particle | id=polite-female-question;speaker=female
+นอนหลับ | verb | to sleep, to be asleep | action | id=be-asleep;parts=นอน+หลับ
+กล้วย | noun | banana | fruit
+ครอบครัว | noun | family | person
+หมา | noun | dog | animal
+เหงา | adjective | lonely | feeling
+หนังสือ | noun | book | thing
+- พ่อกับลูก | กับ, พ่อ, ลูก | combination
+กับ | preposition | with | function | from=พ่อกับลูก
+ผู้หญิง | noun | woman | person
+ร้อน | adjective | hot | temperature
+ม้า | noun | horse | animal
+ไม่เป็นไร | interjection | never mind, you're welcome | phrase | id=never-mind
+ขอโทษ | interjection | sorry, excuse me | phrase | id=sorry
+ยินดีที่ได้รู้จัก | interjection | nice to meet you | phrase
+แล้วคุณล่ะ | phrase | how about you? | phrase | parts=แล้ว+คุณ+ล่ะ
+พวกเรา | pronoun | we, us | pronoun | id=we
+พวกเขา | pronoun | they, them | pronoun | id=they
+- ของผม | ของ, ผม | combination
+- ของฉัน | ของ, ฉัน | combination
+- ของคุณ | ของ, คุณ | combination
+- ของเขา | ของ, เขา | combination
+- ของพวกเรา | ของ, พวกเรา | combination
+- ของพวกเขา | ของ, พวกเขา | combination
+ชื่อจริง | noun | first name (official) | thing | id=first-name;parts=ชื่อ+จริง;clf=ชื่อ
+นามสกุล | noun | surname | thing
+ชื่อเล่น | noun | nickname | thing | parts=ชื่อ+เล่น;clf=ชื่อ
+ครู | noun | teacher | job
+เป็น | verb | to be (something, someone) | state | id=be;from=เป็นยังไงบ้าง
+สบายดี | adjective | fine, well | state | id=fine;parts=สบาย+ดี
+บ้าง | adverb | some (after a question word, expects several answers) | function | id=some-question
+ประเทศ | noun | country | place
+รัฐ | noun | state | place | id=state-region
+จังหวัด | noun | province | place
+เมือง | noun | city, town | place | id=city
+- ประเทศไทย | ประเทศ, ไทย | combination
+- ประเทศอังกฤษ | ประเทศ, อังกฤษ | combination
+- ประเทศอเมริกา | ประเทศ, อเมริกา | combination
+- ประเทศออสเตรเลีย | ประเทศ, ออสเตรเลีย | combination
+- ประเทศฝรั่งเศส | ประเทศ, ฝรั่งเศส | combination
+- ประเทศเยอรมัน | ประเทศ, เยอรมัน | combination
+- ประเทศจีน | ประเทศ, จีน | combination
+- ประเทศญี่ปุ่น | ประเทศ, ญี่ปุ่น | combination
+- ประเทศเกาหลีใต้ | ประเทศ, เกาหลีใต้ | combination
+- ประเทศมาเลเซีย | ประเทศ, มาเลเซีย | combination
+- ประเทศสิงคโปร์ | ประเทศ, สิงคโปร์ | combination
+อังกฤษ | noun | England, English | country | id=england;from=ประเทศอังกฤษ
+อเมริกา | noun | America | country | from=ประเทศอเมริกา
+ออสเตรเลีย | noun | Australia | country | from=ประเทศออสเตรเลีย;note=The notes have ɔ́ɔt- for the first syllable, the dictionary ɔ́s-. Dictionary form kept.
+ฝรั่งเศส | noun | France, French | country | id=france;from=ประเทศฝรั่งเศส
+เยอรมัน | adjective | Germany, German | country | id=germany;as=noun;from=ประเทศเยอรมัน;note=The dictionary has เยอรมัน only as "German". ประเทศเยอรมัน is the everyday name of the country, เยอรมนี the official one.
+จีน | noun | China, Chinese | country | id=china;from=ประเทศจีน
+ญี่ปุ่น | noun | Japan, Japanese | country | id=japan;from=ประเทศญี่ปุ่น
+เกาหลีใต้ | noun | South Korea | country | parts=เกาหลี+ใต้;from=ประเทศเกาหลีใต้
+มาเลเซีย | noun | Malaysia | country | from=ประเทศมาเลเซีย
+สิงคโปร์ | noun | Singapore | country | from=ประเทศสิงคโปร์
+เป็นยังไงบ้าง | phrase | how are you doing? | phrase | parts=เป็น+ยังไง+บ้าง
+กินข้าวรึยัง | phrase | have you eaten yet? (friendly greeting) | phrase | id=have-you-eaten;parts=กิน+ข้าว+รึ+ยัง
+ก็ดี | phrase | pretty good | phrase | parts=ก็+ดี;review=1;note=The dictionary only has ก็ดี as "either... or". As an answer to "how are you?" it is simply ก็ + ดี.
+โอเค | interjection | okay | phrase | pb=oo-kee;from=ก็โอเค
+- ก็โอเค | โอเค | combination
+งั้นๆ | adverb | so-so | phrase | parts=งั้น+งั้น;csv=งั้นงั้น;note=Written with ๆ, not repeated in full.
+เฉยๆ | adverb | so-so, indifferent | phrase | id=indifferent;parts=เฉย+เฉย;csv=เฉยเฉย;note=Written with ๆ. More "I don't mind either way" than "so-so".
+ดี | adjective | good, well | quality | id=good
+ไม่สบาย | adjective | unwell, sick | state | id=unwell
+- กินแล้ว | กิน, แล้ว | combination
+แล้ว | adverb | already | time | from=กินแล้ว
+ยัง | adverb | not yet, still | time | id=not-yet
+
+## 1.2
+ดู | verb | to watch, to look | action | id=watch
+ฟัง | verb | to listen | action
+ตื่น | verb | to wake up | action
+นอน | verb | to sleep, to lie down | action | id=sleep
+เดิน | verb | to walk | action
+พูด | verb | to speak | action
+เขียน | verb | to write | action
+อ่าน | verb | to read | action
+อาบน้ำ | verb | to take a shower | action
+เล่น | verb | to play | action
+ออกกำลังกาย | verb | to exercise | action
+กำลัง | auxiliary | -ing (doing it now) | function | id=ing;from=กำลัง (lesson patterns)
+ปกติ | adverb | normally, usually | time | id=normally;note=The dictionary has bpà-gà-dtì. Wiktionary lists both, bpòk-gà-dtì was chosen (overrides.json).
+เพลง | noun | song | thing
+ตลาด | noun | market | place
+การบ้าน | noun | homework | thing
+และ | conjunction | and | function
+งาน | noun | work, job | thing | id=work-noun
+งานบ้าน | noun | housework | thing | parts=งาน+บ้าน
+ทำงาน | verb | to work | action | id=work
+- ทำการบ้าน | ทำ, การบ้าน | combination
+- ทำงานบ้าน | ทำ, งานบ้าน | combination
+ทำอาหาร | verb | to cook | action
+ขับรถ | verb | to drive | action
+ขี่ | verb | to ride | action | from=ขี่มอเตอร์ไซค์
+มอเตอร์ไซค์ | noun | motorbike | vehicle | from=ขี่มอเตอร์ไซค์
+จักรยาน | noun | bicycle | vehicle | from=ขี่จักรยาน
+- ขี่มอเตอร์ไซค์ | ขี่, มอเตอร์ไซค์ | combination
+- ขี่จักรยาน | ขี่, จักรยาน | combination
+คุย | verb | to chat, to talk | action | id=chat;from=คุยกับเพื่อน
+- คุยกับเพื่อน | คุย, กับ, เพื่อน | combination
+- เรียนภาษาไทย | เรียน, ภาษา, ไทย | combination
+กลับบ้าน | verb | to go home | action
+ซื้อของ | verb | to go shopping | action
+ไปเที่ยว | verb | to travel, to go out for fun | action | id=travel;parts=ไป+เที่ยว
+หนัง | noun | film, movie | thing | id=film;from=ดูหนัง
+- ดูหนัง | ดู, หนัง | combination
+ได้ | auxiliary | can, to be able to | function | id=can
+นั่ง | verb | to sit | action
+ยืน | verb | to stand | action
+วิ่ง | verb | to run | action
+ว่ายน้ำ | verb | to swim | action
+ซักผ้า | verb | to do the laundry | action
+ล้างจาน | verb | to wash the dishes | action
+พักผ่อน | verb | to rest | action
+เดินเล่น | verb | to go for a stroll | action | id=stroll;parts=เดิน+เล่น
+- ฟังเพลง | ฟัง, เพลง | combination
+ร้องเพลง | verb | to sing | action
+แฟน | noun | boyfriend, girlfriend | person | id=partner
+จะ | auxiliary | will, going to | function | id=will
+
+## 1.3
+เล็ก | adjective | small | size
+ใหญ่ | adjective | big | size
+สั้น | adjective | short (length) | size | id=short-length
+ยาว | adjective | long | size
+เตี้ย | adjective | short (person) | size | id=short-person
+สูง | adjective | tall, high | size | id=tall
+แย่ | adjective | bad, terrible | quality | id=bad
+เย็น | adjective | cool, cold | temperature | id=cool
+หนาว | adjective | cold (weather, or feeling cold) | temperature | id=cold
+ถูก | adjective | cheap | quality
+แพง | adjective | expensive | quality
+ช้า | adjective | slow | quality
+เร็ว | adjective | fast | quality
+สวย | adjective | beautiful, pretty | quality | id=beautiful
+หล่อ | adjective | handsome | quality
+อร่อย | adjective | delicious | taste
+สนุก | adjective | fun, enjoyable | quality | id=fun
+หิว | adjective | hungry | feeling
+อิ่ม | adjective | full (after eating) | feeling | id=full
+อ้วน | adjective | fat | size
+ผอม | adjective | thin, skinny | size | id=thin
+เหนื่อย | adjective | tired | feeling
+ง่วง | adjective | sleepy | feeling
+ยาก | adjective | difficult | quality
+ง่าย | adjective | easy | quality
+สะอาด | adjective | clean | quality
+สกปรก | adjective | dirty | quality
+รวย | adjective | rich | quality
+จน | adjective | poor | quality
+ใหม่ | adjective | new | quality
+เก่า | adjective | old (things) | quality | id=old-thing
+แก่ | adjective | old (people) | quality | id=old-person
+มาก | adverb | very, a lot | function | id=very
+ยังไง | adverb | how | question | csv=ยังไง/อย่างไร;note=อย่างไร yàang-rai is the formal form, no separate card.
+กระเป๋า | noun | bag | thing
+รองเท้า | noun | shoes | clothes
+ห้องน้ำ | noun | bathroom, toilet | room | id=bathroom
+ห้องนอน | noun | bedroom | room
+เสื้อ | noun | shirt, top | clothes | id=shirt
+แม่น้ำ | noun | river | place
+เด็ก | noun | child | person
+มะม่วง | noun | mango | fruit
+เชียงใหม่ | noun | Chiang Mai | city
+กรุงเทพฯ | noun | Bangkok | city | look=กรุงเทพ
+แต่ | conjunction | but | function
+ใจดี | adjective | kind | character
+ใจร้อน | adjective | impatient, hot-tempered | character | id=hot-tempered
+ใช่ | interjection | yes, that's right | phrase | id=yes
+เผ็ด | adjective | spicy | taste
+กว่า | adverb | more than, -er | function | id=more-than
+ที่สุด | adverb | the most, -est | function | id=most
+- มากกว่า | มาก, กว่า | combination
+- น้อยกว่า | น้อย, กว่า | combination
+- มากที่สุด | มาก, ที่สุด | combination
+- น้อยที่สุด | น้อย, ที่สุด | combination
+- ดีกว่า | ดี, กว่า | combination
+- ดีที่สุด | ดี, ที่สุด | combination
+- เก่งกว่า | เก่ง, กว่า | combination
+- เก่งที่สุด | เก่ง, ที่สุด | combination
+- แย่กว่า | แย่, กว่า | combination
+- แย่ที่สุด | แย่, ที่สุด | combination
+- เยอะกว่า | เยอะ, กว่า | combination
+- เยอะที่สุด | เยอะ, ที่สุด | combination
+เก่ง | adjective | good at, skilled | character | id=skilled
+นิดหน่อย | adverb | a little | function
+น้อย | adjective | little, few | quantity | id=few
+เยอะ | adverb | a lot, many | function | id=a-lot
+ทำไม | adverb | why | question
+เพราะว่า | conjunction | because | function | id=because-wa
+ที่นี่ | adverb | here | location
+เป็นมิตร | adjective | friendly | character | parts=เป็น+มิตร
+สบายๆ | adjective | easy-going, relaxed | character | id=easy-going;parts=สบาย+สบาย
+น่ารัก | adjective | cute, lovely | character | id=cute
+สุภาพ | adjective | polite | character
+ต่างชาติ | adjective | foreign | quality | from=เพื่อนต่างชาติ
+- เพื่อนต่างชาติ | เพื่อน, ต่างชาติ | combination
+
+## 1.4
+หนึ่ง | numeral | one | number
+สอง | numeral | two | number
+สาม | numeral | three | number
+สี่ | numeral | four | number
+ห้า | numeral | five | number
+หก | numeral | six | number
+เจ็ด | numeral | seven | number
+แปด | numeral | eight | number
+เก้า | numeral | nine | number
+สิบ | numeral | ten | number
+สิบเอ็ด | numeral | eleven | number
+- สิบสอง | สิบ, สอง | regular number
+- สิบสาม | สิบ, สาม | regular number
+- สิบสี่ | สิบ, สี่ | regular number
+- สิบห้า | สิบ, ห้า | regular number
+- สิบหก | สิบ, หก | regular number
+- สิบเจ็ด | สิบ, เจ็ด | regular number
+- สิบแปด | สิบ, แปด | regular number
+- สิบเก้า | สิบ, เก้า | regular number
+ยี่สิบ | numeral | twenty | number
+- สามสิบ | สาม, สิบ | regular number
+- สี่สิบ | สี่, สิบ | regular number
+- ห้าสิบ | ห้า, สิบ | regular number
+- หกสิบ | หก, สิบ | regular number
+- เจ็ดสิบ | เจ็ด, สิบ | regular number
+- แปดสิบ | แปด, สิบ | regular number
+- เก้าสิบ | เก้า, สิบ | regular number
+- หนึ่งร้อย | หนึ่ง, ร้อย | regular number
+- หนึ่งพัน | หนึ่ง, พัน | regular number
+- หนึ่งหมื่น | หนึ่ง, หมื่น | regular number
+- หนึ่งแสน | หนึ่ง, แสน | regular number
+- หนึ่งล้าน | หนึ่ง, ล้าน | regular number
+ร้อย | numeral | hundred | number | from=หนึ่งร้อย
+พัน | numeral | thousand | number | from=หนึ่งพัน
+หมื่น | numeral | ten thousand | number | from=หนึ่งหมื่น
+แสน | numeral | hundred thousand | number | from=หนึ่งแสน
+ล้าน | numeral | million | number | from=หนึ่งล้าน
+เสื้อผ้า | noun | clothes | clothes
+เสื้อยืด | noun | T-shirt | clothes
+เสื้อกันหนาว | noun | sweater, jacket | clothes | id=sweater
+กางเกง | noun | trousers | clothes
+กระโปรง | noun | skirt | clothes
+ถุงเท้า | noun | socks | clothes
+แว่นตา | noun | glasses (to see) | clothes | id=glasses
+หมวก | noun | hat | clothes
+ชุด | noun | outfit, set | clothes | id=outfit;from=ชุดออกกำลังกาย
+ชุดว่ายน้ำ | noun | swimsuit | clothes
+ชุดนอน | noun | pyjamas | clothes
+- ชุดออกกำลังกาย | ชุด, ออกกำลังกาย | combination
+ราคา | noun | price | thing
+ลด | verb | to reduce, to give a discount | action | id=reduce
+ใส่ | verb | to wear | action | id=wear;sense=2
+ซื้อ | verb | to buy | action
+อยาก | auxiliary | to want to | function
+บ่อย | adverb | often | time
+วันนี้ | adverb | today | day
+นี่ | pronoun | this, this one | pointer | id=this-one
+นั่น | pronoun | that, that one | pointer | id=that-one
+เท่าไหร่ | pronoun | how much | question
+บาท | noun | baht | unit
+หน่อย | adverb | a little (softens a request) | function | id=softener
+อีก | adverb | again, more | function | id=again
+เอา | verb | to take, to want (a thing) | action | id=take
+
+## 1.5
+โรงแรม | noun | hotel | place
+โรงพยาบาล | noun | hospital | place
+ร้านอาหาร | noun | restaurant | place
+ร้านกาแฟ | noun | coffee shop | place
+สถานี | noun | station | place | from=สถานีรถไฟ
+รถไฟ | noun | train | vehicle | from=สถานีรถไฟ
+- สถานีรถไฟ | สถานี, รถไฟ | combination
+สถานีขนส่ง | noun | bus station | place | parts=สถานี+ขนส่ง;clf=แห่ง
+สถานีตำรวจ | noun | police station | place
+สนามบิน | noun | airport | place
+สวน | noun | park, garden | place | id=park
+ธนาคาร | noun | bank | place
+ตู้เอทีเอ็ม | noun | ATM | place
+ห้าง | noun | department store, mall | place | id=department-store
+ถนน | noun | road, street | place | id=road
+ซอย | noun | lane, side street | place | id=lane
+ตัวเมือง | noun | town centre | place | id=downtown;parts=ตัว+เมือง
+ชายหาด | noun | beach | place
+ทะเล | noun | sea | place
+วัด | noun | temple | place
+โบสถ์ | noun | church | place
+มหาวิทยาลัย | noun | university | place
+ภูเขา | noun | mountain | place | csv=ภูเขา/ดอย
+ดอย | noun | mountain (northern Thailand) | place | id=mountain-north;from=ภูเขา/ดอย
+ไปรษณีย์ | noun | post office | place
+อยู่ | verb | to be (somewhere) | state | id=be-at;sense=2
+- ใกล้กับ | ใกล้, กับ | combination
+ใกล้ | adjective | near | location
+ไกล | adjective | far | location
+ข้างๆ | preposition | next to, beside | location | id=next-to;parts=ข้าง+ข้าง
+ติดกับ | preposition | right next to, adjoining | location | id=adjoining;parts=ติด+กับ
+ตรงข้าม | adjective | opposite | location
+ที่ | preposition | at | location
+ใน | preposition | in | location
+บน | preposition | on | location
+แถว | noun | area, around | place | id=around;sense=2;note=The notes use it like a preposition ("around here"), the dictionary calls it a noun.
+ข้างหน้า | adverb | in front | location
+ข้างหลัง | adverb | behind | location
+ที่นั่น | adverb | there | location
+ที่โน่น | adverb | over there | location
+
+## 2.1
+ข้าว | noun | rice | food
+กับข้าว | noun | dishes eaten with rice | food
+แกง | noun | curry | dish
+ผัก | noun | vegetables | food
+ไข่ | noun | egg | food
+เต้าหู้ | noun | tofu | food
+พริก | noun | chilli | food
+เนื้อ | noun | meat, beef | food | id=meat
+หมู | noun | pork, pig | food | id=pork
+ไก่ | noun | chicken | food
+ปลา | noun | fish | food
+อาหารทะเล | noun | seafood | food
+กุ้ง | noun | shrimp | food
+ปลาหมึก | noun | squid | food | parts=ปลา+หมึก;clf=ตัว
+ปู | noun | crab | food
+หอย | noun | shellfish | food
+ต้ม | verb | to boil | cooking
+ผัด | verb | to stir-fry | cooking
+ทอด | verb | to deep-fry | cooking
+นึ่ง | verb | to steam | cooking
+ปิ้ง | verb | to grill, to toast | cooking | id=toast
+ย่าง | verb | to grill, to roast | cooking | id=grill
+อบ | verb | to bake | cooking
+แกงจืด | noun | clear mild soup | dish | id=mild-soup;parts=แกง+จืด;clf=ถ้วย
+ต้มยำ | noun | tom yum (spicy and sour soup) | dish | id=tom-yum
+ยำ | noun | spicy salad | dish
+ก๋วยเตี๋ยว | noun | noodle soup, noodles | dish | id=noodles
+ผัดไทย | noun | pad thai | dish
+- ผัดผัก | ผัด, ผัก | combination
+ไข่เจียว | noun | Thai omelette | dish | id=omelette
+ส้มตำ | noun | papaya salad | dish
+แกงเขียวหวาน | noun | green curry | dish
+แกงเผ็ด | noun | red curry | dish | parts=แกง+เผ็ด;clf=ถ้วย
+ข้าวเหนียว | noun | sticky rice | food | from=ข้าวเหนียวมะม่วง
+- ข้าวเหนียวมะม่วง | ข้าวเหนียว, มะม่วง | combination
+เคย | auxiliary | have ever, used to | function | id=ever
+รสชาติ | noun | taste, flavour | thing | id=taste
+หวาน | adjective | sweet | taste
+เปรี้ยว | adjective | sour | taste
+เค็ม | adjective | salty | taste
+ขม | adjective | bitter | taste
+จืด | adjective | bland, tasteless | taste | id=bland
+เครื่องปรุง | noun | seasoning, condiments | food | id=seasoning;parts=เครื่อง+ปรุง
+สั่ง | verb | to order (food) | action | id=order
+ขอ | verb | may I have, to ask for | action | id=ask-for
+ใส่ | verb | to add, to put in | action | id=add;sense=1
+- ไม่ใส่ | ไม่, ใส่ | combination
+ข้าวผัด | noun | fried rice | dish
+ไข่ดาว | noun | fried egg | dish
+ปลาร้า | noun | fermented fish | food
+ผงชูรส | noun | MSG | food | parts=ผง+ชู+รส
+ผักชี | noun | coriander | food
+จาน | classifier | plate (counting food) | counter | id=plate
+ชาม | classifier | bowl (counting food) | counter | id=bowl;csv=ถ้วย/ชาม
+กล่อง | noun | box, carton | counter | id=box
+ถุง | noun | bag (plastic, paper) | counter | id=plastic-bag
+ชิ้น | classifier | piece | counter
+ผัดซีอิ๊ว | noun | pad see ew (noodles fried in soy sauce) | dish | id=pad-see-ew;parts=ผัด+ซีอิ๊ว;clf=จาน
+ข้าวเปล่า | noun | plain rice | food | parts=ข้าว+เปล่า
+พนักงาน | noun | staff, employee | job | id=staff
+ลูกค้า | noun | customer | person
+ตะเกียบ | noun | chopsticks | tableware
+ช้อน | noun | spoon | tableware | from=ช้อนส้อม
+ส้อม | noun | fork | tableware | from=ช้อนส้อม
+- ช้อนส้อม | ช้อน, ส้อม | combination
+มีด | noun | knife | tableware
+เปล่า | adjective | empty, plain | quality | id=empty;from=จานเปล่า
+- จานเปล่า | จาน, เปล่า | combination
+เมนู | noun | menu | thing | from=เมนูอาหาร
+- เมนูอาหาร | เมนู, อาหาร | combination
+ทั้งหมด | adjective | altogether, in total | quantity | id=altogether
+พิเศษ | adjective | special | quality | from=restaurant phrases
+แนะนำ | verb | to recommend | action | from=restaurant phrases
+ช่วย | verb | to help | action | from=restaurant phrases
+เช็ด | verb | to wipe | action | from=restaurant phrases
+ว่าง | adjective | free, available | state | id=available;from=restaurant phrases
+เงิน | noun | money | thing | from=restaurant phrases
+เก็บเงิน | verb | to collect the money: "the bill, please" | action | id=collect-money;parts=เก็บ+เงิน;from=restaurant phrases
+เช็กบิล | verb | "the bill, please" | action | id=check-bill;pb=chék-bin;from=restaurant phrases;note=The notes write เช็คบิล. เช็กบิล is the official spelling, the other is very common.
+บัตรเครดิต | noun | credit card | thing | from=restaurant phrases
+รับ | verb | to accept, to receive | action | id=accept;from=restaurant phrases
+เพิ่ม | verb | to add more, to increase | action | id=increase;from=restaurant phrases
+ทอน | verb | to give change | action | from=restaurant phrases
+
+## 2.2
+น้ำ | noun | water | drink
+น้ำเปล่า | noun | plain water | drink
+น้ำแข็ง | noun | ice | drink
+น้ำตาล | noun | sugar | food
+ชา | noun | tea | drink
+นม | noun | milk | drink
+โซดา | noun | soda water | drink
+น้ำผลไม้ | noun | fruit juice | drink
+น้ำผลไม้ปั่น | noun | fruit smoothie | drink | parts=น้ำผลไม้+ปั่น;clf=แก้ว
+น้ำอัดลม | noun | soft drink | drink
+เบียร์ | noun | beer | drink
+เหล้า | noun | liquor, alcohol | drink | id=liquor
+ไวน์ | noun | wine | drink
+แก้ว | classifier | glass (counting drinks) | counter | id=glass
+ถ้วย | classifier | cup (counting drinks) | counter | id=cup
+กระป๋อง | classifier | can (counting drinks) | counter | id=can-tin
+ขวด | classifier | bottle (counting drinks) | counter | id=bottle
+น้ำส้ม | noun | orange juice | drink
+มะนาว | noun | lime | fruit | from=น้ำมะนาว
+- น้ำมะนาว | น้ำ, มะนาว | combination
+- น้ำสับปะรด | น้ำ, สับปะรด | combination
+- น้ำมะม่วง | น้ำ, มะม่วง | combination
+- น้ำแตงโม | น้ำ, แตงโม | combination
+- น้ำองุ่น | น้ำ, องุ่น | combination
+- น้ำมะพร้าว | น้ำ, มะพร้าว | combination
+- น้ำเสาวรส | น้ำ, เสาวรส | combination
+- น้ำผัก | น้ำ, ผัก | combination
+
+## 2.3
+ผลไม้ | noun | fruit | food
+มะพร้าว | noun | coconut | fruit
+แตงโม | noun | watermelon | fruit
+มะละกอ | noun | papaya | fruit
+สับปะรด | noun | pineapple | fruit
+ทุเรียน | noun | durian | fruit
+ส้ม | noun | orange (fruit) | fruit | id=orange
+มังคุด | noun | mangosteen | fruit
+ฝรั่ง | noun | guava | fruit | sense=2;note=The same word also means "Westerner".
+ลำไย | noun | longan | fruit
+สตรอว์เบอร์รี | noun | strawberry | fruit | pb=sà-dtrɔɔ-bəə-rîi;csv=สตรอว์เบอร์รี่;note=Official spelling has no tone mark at the end.
+เงาะ | noun | rambutan | fruit
+องุ่น | noun | grapes | fruit
+เสาวรส | noun | passion fruit | fruit | pb=sǎo-wá-rót
+เชอร์รี | noun | cherry | fruit | pb=chəə-rîi;csv=เชอร์รี่;note=Official spelling has no tone mark at the end.
+ลิ้นจี่ | noun | lychee | fruit
+แก้วมังกร | noun | dragon fruit | fruit | parts=แก้ว+มังกร
+ขนุน | noun | jackfruit | fruit
+สุก | adjective | ripe, cooked | quality | id=ripe
+ดิบ | adjective | raw, unripe | quality | id=raw
+สด | adjective | fresh | quality
+แห้ง | adjective | dry | quality
+เน่า | adjective | rotten | quality | csv=เน่า/เสีย
+เสีย | adjective | spoiled, broken | quality | id=spoiled;from=เน่า/เสีย
+ผล | classifier | counts fruit (formal) | counter | id=counter-fruit-formal;csv=ลูก/ผล
+กิโล | noun | kilo | unit
+เปลี่ยน | verb | to change | action
+นักท่องเที่ยว | noun | tourist | person
+
+## 2.4
+สี | noun | colour | thing
+สีขาว | noun | white | colour | parts=สี+ขาว
+สีดำ | noun | black | colour | parts=สี+ดำ
+สีแดง | noun | red | colour | parts=สี+แดง
+สีเหลือง | noun | yellow | colour | parts=สี+เหลือง
+สีเขียว | noun | green | colour | parts=สี+เขียว
+สีน้ำเงิน | noun | dark blue | colour
+สีฟ้า | noun | light blue, sky blue | colour | id=light-blue;parts=สี+ฟ้า
+สีส้ม | noun | orange (colour) | colour | id=orange-colour;parts=สี+ส้ม
+สีเทา | noun | grey | colour | parts=สี+เทา
+สีชมพู | noun | pink | colour
+สีม่วง | noun | purple | colour | parts=สี+ม่วง
+สีน้ำตาล | noun | brown | colour | parts=สี+น้ำตาล
+อ่อน | adjective | light (colour) | shade | id=light-shade;sense=2
+เข้ม | adjective | dark (colour), strong | shade | id=dark-shade
+ใคร | pronoun | who | question
+
+## 2.5
+คน | noun | person (also counts people) | person | id=person
+ตัว | classifier | counts animals, clothes, tables, chairs | counter | id=counter-animals
+ใบ | classifier | counts bags, hats, plates, tickets | counter | id=counter-containers
+แผ่น | classifier | counts flat things (paper, bread slices) | counter | id=counter-flat
+ลูก | classifier | counts fruit, balls | counter | id=counter-fruit
+คัน | classifier | counts cars, bikes, umbrellas | counter | id=counter-vehicles
+เม็ด | classifier | counts pills, seeds | counter | id=counter-pills
+หลัง | classifier | counts houses | counter | id=counter-houses
+ห้อง | noun | room (also counts rooms) | room | id=room
+ฟอง | classifier | counts eggs | counter | id=counter-eggs
+เล่ม | classifier | counts books, knives | counter | id=counter-books
+เครื่อง | classifier | counts machines | counter | id=counter-machines
+คู่ | classifier | pair (counts shoes, socks) | counter | id=pair
+อัน | classifier | counts small objects | counter | id=counter-objects
+แห่ง | classifier | counts places | counter | id=counter-places;csv=ที่/แห่ง;note=The dictionary has a short vowel: hɛ̀ng. ที่ is also used to count places, but the dictionary does not list it as a classifier.
+กี่ | adjective | how many | question
+มี | verb | to have, there is | state | id=have
+แมว | noun | cat | animal
+รถยนต์ | noun | car | vehicle
+เค้ก | noun | cake | food
+ขนมปัง | noun | bread | food
+สมุด | noun | notebook | thing
+หลาย | adjective | several, many | quantity | id=several;csv=หลาย[classifier]
+
+## 2.6
+ใต้ | preposition | under | location
+ข้างนอก | adverb | outside | location
+ข้างใน | adverb | inside | location
+ระหว่าง | preposition | between | location
+ห้องครัว | noun | kitchen | room
+ห้องนั่งเล่น | noun | living room | room
+ห้องทำงาน | noun | office, study | room | id=office;parts=ห้อง+ทำงาน
+ห้องเรียน | noun | classroom | room
+ห้องเก็บของ | noun | storage room | room | parts=ห้อง+เก็บ+ของ
+ชั้นวางของ | noun | shelf | furniture | parts=ชั้น+วาง+ของ;clf=อัน
+ตู้ | noun | cupboard | furniture
+ตู้เสื้อผ้า | noun | wardrobe | furniture | parts=ตู้+เสื้อผ้า;clf=ตู้
+ตู้เย็น | noun | fridge | furniture
+เตียง | noun | bed | furniture
+โต๊ะ | noun | table, desk | furniture | id=table
+เคาน์เตอร์ | noun | counter (shop, kitchen) | furniture | id=counter;pb=káo-dtə̂ə
+เก้าอี้ | noun | chair | furniture
+โซฟา | noun | sofa | furniture
+อ่างล้างหน้า | noun | wash basin | furniture | parts=อ่าง+ล้าง+หน้า;clf=อัน
+ประตู | noun | door | furniture
+รองเท้าแตะ | noun | slippers, sandals | clothes | id=slippers;csv=รองเท้าอยู่บ้าน;short=1;note=Replaces รองเท้าอยู่บ้าน from the notes, which is much less common.
+แปรงสีฟัน | noun | toothbrush | thing
+คอนโด | noun | condo | place
+วิว | noun | view | thing | pb=wiu
+ชั้น | noun | floor, storey | place | id=floor
+ที่ | prefix | makes first, second, third... | function | id=ordinal;from=ที่หนึ่ง
+ไหน | adjective | which | question
+นี้ | adjective | this (after a noun) | pointer | id=this;from=อันนี้
+นั้น | adjective | that (after a noun) | pointer | id=that;from=อันนั้น
+- ชั้นไหน | ชั้น, ไหน | combination
+- ชั้นที่หนึ่ง | ชั้น, ที่, หนึ่ง | combination
+- ชั้นที่สอง | ชั้น, ที่, สอง | combination
+- ชั้นที่สาม | ชั้น, ที่, สาม | combination
+- ที่หนึ่ง | ที่, หนึ่ง | combination
+- ที่สอง | ที่, สอง | combination
+- ที่สาม | ที่, สาม | combination
+- ที่สี่ | ที่, สี่ | combination
+- อันนี้ | อัน, นี้ | combination
+- อันนั้น | อัน, นั้น | combination
+
+## 3.1
+ตอนเช้า | adverb | in the morning | part-of-day
+ตอนสาย | adverb | in the late morning | part-of-day | parts=ตอน+สาย
+ตอนเที่ยง | adverb | at noon | part-of-day | parts=ตอน+เที่ยง
+ตอนบ่าย | adverb | in the afternoon | part-of-day | parts=ตอน+บ่าย
+ตอนเย็น | adverb | in the evening (before dark) | part-of-day | id=in-the-evening
+ตอนค่ำ | adverb | in the evening (after dark) | part-of-day | id=after-dark;parts=ตอน+ค่ำ
+ตอนกลางวัน | adverb | in the daytime | part-of-day | parts=ตอน+กลางวัน
+ตอนกลางคืน | adverb | at night | part-of-day | parts=ตอน+กลางคืน
+เวลา | noun | time | time
+นาฬิกา | noun | clock, watch | thing | id=clock
+โมง | noun | o'clock (6 a.m. to 6 p.m.) | clock | id=oclock-day
+ทุ่ม | classifier | o'clock (7 to 11 p.m.) | clock | id=oclock-evening;as=noun
+ตี | noun | o'clock (1 to 5 a.m.) | clock | id=oclock-night
+เที่ยง | noun | noon | clock | from=ตอนเที่ยง
+บ่าย | noun | afternoon | clock | from=ตอนบ่าย
+ประมาณ | adverb | about, approximately | function | id=about
+ตรง | adjective | exactly, on time | time | id=exactly;sense=2
+ชั่วโมง | noun | hour | time-unit
+นาที | noun | minute | time-unit
+วินาที | noun | second (time) | time-unit | id=second-time
+ครึ่ง | noun | half | time-unit
+นาน | adverb | for a long time | time | id=long-time
+เช้า | noun | morning | clock
+สาย | adjective | late | time
+ก่อน | preposition | before | time
+หลัง | preposition | after | time | id=after
+รอ | verb | to wait | action
+รอสักครู่ | phrase | wait a moment (formal) | phrase | id=wait-formal;parts=รอ+สัก+ครู่
+รอแป๊บนึง | phrase | wait a sec (casual) | phrase | id=wait-casual;pb=rɔɔ-bpɛ́p-nʉng;csv=รอแป๊ปนึง;note=Correct spelling is แป๊บ with บ. Short vowel proposed (bpɛ́p), the notes have bpɛ́ɛp.
+ตอนนี้ | adverb | now, at the moment | time | id=now
+เดี๋ยวนี้ | adverb | right now | time
+เจอ | verb | to meet, to find | action | id=meet
+เสร็จ | verb | to be finished | action | id=finished
+เลิก | verb | to finish (work, school) | action | id=finish-work;sense=2;from=เลิกเรียน
+- เลิกเรียน | เลิก, เรียน | combination
+- เลิกงาน | เลิก, งาน | combination
+
+## 3.2
+วันจันทร์ | noun | Monday | weekday
+วันอังคาร | noun | Tuesday | weekday
+วันพุธ | noun | Wednesday | weekday
+วันพฤหัสบดี | noun | Thursday | weekday
+- วันพฤหัสฯ | วันพฤหัสบดี | short form
+วันศุกร์ | noun | Friday | weekday
+วันเสาร์ | noun | Saturday | weekday
+วันอาทิตย์ | noun | Sunday | weekday
+วันเสาร์อาทิตย์ | noun | weekend | time | parts=วันเสาร์+อาทิตย์
+วัน | noun | day | time-unit
+วันที่ | noun | date | time
+พรุ่งนี้ | adverb | tomorrow | day
+เมื่อวาน | adverb | yesterday | day | csv=เมื่อวานนี้;short=1
+มะรืน | adverb | the day after tomorrow | day | csv=มะรืนนี้;short=1
+เมื่อวานซืน | adverb | the day before yesterday | day | pb=mʉ̂a-waan-sʉʉn
+วันหยุด | noun | holiday, day off | time | id=day-off
+วันเกิด | noun | birthday | time
+วันธรรมดา | noun | weekday | time | parts=วัน+ธรรมดา
+ทุก | adjective | every | quantity
+ทั้ง | adjective | all, whole | quantity | id=whole
+- ทั้งวัน | ทั้ง, วัน | combination
+อาทิตย์ | noun | week | time-unit
+ที่แล้ว | adjective | last (week, month) | time | id=last;csv=[time]ที่แล้ว
+หน้า | adjective | next (week, month) | time | id=next;csv=[time]หน้า
+- อาทิตย์นี้ | อาทิตย์, นี้ | combination
+- อาทิตย์หน้า | อาทิตย์, หน้า | combination
+- อาทิตย์ที่แล้ว | อาทิตย์, ที่แล้ว | combination
+เพราะ | conjunction | because | function
+ยุ่ง | adjective | busy | state
+ต้อง | auxiliary | must, have to | function | id=must
+คิด | verb | to think | action | from=คิดว่า
+ว่า | conjunction | that (after think, say) | function | id=that-conjunction;from=คิดว่า
+- คิดว่า | คิด, ว่า | combination
+เยี่ยม | verb | to visit | action | from=ไปเยี่ยม
+- ไปเยี่ยม | ไป, เยี่ยม | combination
+ทำความสะอาด | verb | to clean | action | id=clean-verb
+ละ | preposition | per | function
+ครั้ง | noun | time(s), occasion | time-unit | id=times
+ตั้งแต่ | preposition | from, since | function | id=since
+ถึง | preposition | to, until | function | id=until
+จริงเหรอ | interjection | really? | phrase
+รึเปล่า | particle | ...or not? | particle | id=or-not;parts=รึ+เปล่า;note=Spoken form of หรือเปล่า rʉ̌ʉ-bplàao.
+
+## 3.3
+เดือน | noun | month | time-unit
+มกราคม | noun | January | month | note=má-gà-raa-kom (notes) is also correct, Wiktionary lists both. Dictionary form kept.
+กุมภาพันธ์ | noun | February | month
+มีนาคม | noun | March | month
+เมษายน | noun | April | month
+พฤษภาคม | noun | May | month
+มิถุนายน | noun | June | month
+กรกฎาคม | noun | July | month
+สิงหาคม | noun | August | month
+กันยายน | noun | September | month
+ตุลาคม | noun | October | month
+พฤศจิกายน | noun | November | month
+ธันวาคม | noun | December | month
+ปี | noun | year | time-unit
+ค.ศ. | noun | Western year (AD) | time | id=western-year;pb=kɔɔ-sɔ̌ɔ;csv=ปีค.ศ.;short=1
+พ.ศ. | noun | Buddhist year (AD + 543) | time | id=buddhist-year;pb=pɔɔ-sɔ̌ɔ;csv=ปีพ.ศ.;short=1
+- เดือนนี้ | เดือน, นี้ | combination
+- เดือนหน้า | เดือน, หน้า | combination
+- เดือนที่แล้ว | เดือน, ที่แล้ว | combination
+เกิด | verb | to be born | action
+เมื่อไหร่ | adverb | when | question
+ฤดู | noun | season | time
+ฤดูร้อน | noun | summer, hot season | season | id=summer;parts=ฤดู+ร้อน
+ฤดูฝน | noun | rainy season | season | parts=ฤดู+ฝน
+ฤดูหนาว | noun | winter, cold season | season | id=winter;parts=ฤดู+หนาว
+ฤดูใบไม้ผลิ | noun | spring | season | parts=ฤดู+ใบไม้+ผลิ
+ฤดูใบไม้ร่วง | noun | autumn | season | parts=ฤดู+ใบไม้+ร่วง
+หิมะ | noun | snow | weather
+ฝน | noun | rain | weather
+พายุ | noun | storm | weather
+ลม | noun | wind | weather
+เมฆ | noun | cloud | weather
+แดด | noun | sunlight | weather
+อากาศ | noun | weather, air | weather | id=weather
+- เย็นสบาย | เย็น, สบาย | combination
+สบาย | adjective | comfortable, relaxed | feeling | id=comfortable;from=เย็นสบาย
+ค่อนข้าง | adverb | quite, rather | function | id=quite
+เกินไป | adverb | too, too much | function | id=too-much
+บางครั้ง | adverb | sometimes | time | parts=บาง+ครั้ง
+ตก | verb | to fall | action | from=ฝนตก
+- หิมะตก | หิมะ, ตก | combination
+- ฝนตก | ฝน, ตก | combination
+เริ่ม | verb | to start | action
+แรก | adjective | first | quantity | from=ครั้งแรก
+- ครั้งแรก | ครั้ง, แรก | combination
+สนิท | adjective | close (friends) | character | id=close-friend;from=เพื่อนสนิท
+- เพื่อนสนิท | เพื่อน, สนิท | combination
+
+## 3.4
+พ่อ | noun | father | family
+แม่ | noun | mother | family
+พี่ | noun | older brother or sister | family | id=older-sibling
+น้อง | noun | younger brother or sister | family | id=younger-sibling
+พี่น้อง | noun | brothers and sisters | family | id=siblings
+พี่สาว | noun | older sister | family
+น้องสาว | noun | younger sister | family
+พี่ชาย | noun | older brother | family
+น้องชาย | noun | younger brother | family
+ลูก | noun | child (son or daughter) | family | id=son-or-daughter
+ลูกสาว | noun | daughter | family
+ลูกชาย | noun | son | family
+หลานสาว | noun | niece, granddaughter | family | id=niece
+หลานชาย | noun | nephew, grandson | family | id=nephew
+ปู่ | noun | grandfather (father's father) | family | id=grandfather-paternal
+ตา | noun | grandfather (mother's father) | family | id=grandfather-maternal;sense=2
+ย่า | noun | grandmother (father's mother) | family | id=grandmother-paternal
+ยาย | noun | grandmother (mother's mother) | family | id=grandmother-maternal
+ลุง | noun | uncle (parent's older brother) | family | id=uncle
+ป้า | noun | aunt (parent's older sister) | family | id=aunt
+น้า | noun | aunt or uncle (mother's younger sibling) | family | id=aunt-uncle-maternal
+อา | noun | aunt or uncle (father's younger sibling) | family | id=aunt-uncle-paternal
+สามี | noun | husband | family
+ภรรยา | noun | wife | family
+ญาติ | noun | relative | family
+- ครอบครัวใหญ่ | ครอบครัว, ใหญ่ | combination
+- ครอบครัวเล็ก | ครอบครัว, เล็ก | combination
+รู้สึก | verb | to feel | feeling
+อายุ | noun | age | thing
+ขวบ | classifier | years old (young children) | time-unit | id=years-old-child
+แต่งงาน | verb | to get married | action
+แต่งงานแล้ว | adjective | married | state
+รึยัง | particle | ...yet? | particle | id=yet;parts=รึ+ยัง;note=Spoken form of หรือยัง rʉ̌ʉ-yang.
+เรียนจบ | verb | to graduate | action | parts=เรียน+จบ
+โสด | adjective | single (not married) | state | id=single
+เลิกกัน | verb | to break up | action | parts=เลิก+กัน
+หย่า | verb | to divorce | action | csv=หย่ากัน;short=1
+
+## 3.5
+นักเรียน | noun | student | job
+นักธุรกิจ | noun | businessperson | job
+นักดนตรี | noun | musician | job | parts=นัก+ดนตรี
+นักเขียน | noun | writer | job
+หมอ | noun | doctor | job
+หมอฟัน | noun | dentist | job
+พยาบาล | noun | nurse | job
+ตำรวจ | noun | police officer | job
+ทหาร | noun | soldier | job
+วิศวกร | noun | engineer | job
+เภสัชกร | noun | pharmacist | job | pb=pee-sàt-chá-gɔɔn
+พ่อค้า | noun | seller (man) | job | id=seller-male
+แม่ค้า | noun | seller (woman) | job | id=seller-female
+ฟรีแลนซ์ | noun | freelancer | job | pb=frii-lɛ́ɛn
+แม่บ้าน | noun | cleaner, housewife | job | id=cleaner
+ยาม | noun | security guard | job
+ช่าง | noun | technician, repairer | job | id=technician
+ช่างตัดผม | noun | hairdresser | job | parts=ช่าง+ตัด+ผม
+
+## 3.6
+ตา | noun | eyes | body | id=eyes;sense=1
+ปาก | noun | mouth | body
+ผิว | noun | skin | body
+ผม | noun | hair | body | id=hair
+จมูก | noun | nose | body
+คิ้ว | noun | eyebrows | body
+หน้า | noun | face | body | id=face
+หน้าตา | noun | looks, facial appearance | body | id=looks
+รูปร่าง | noun | figure, body shape | body | id=figure
+ส่วนสูง | noun | height | body | parts=ส่วน+สูง
+น้ำหนัก | noun | weight | body
+หนัก | adjective | heavy | size
+เซนติเมตร | noun | centimetre | unit
+กิโลกรัม | noun | kilogram | unit
+
+## confusable
+= i-male, i-female, hair
+= polite-male, polite-female, polite-female-question
+= question-word, or-not, yet
+= cool, cold
+= toast, grill, bake
+= because, because-wa
+= lane, road
+= sleep, be-asleep
+= next-to, adjoining, near
+= mountain, mountain-north
+= rotten, spoiled
+= a-lot, very
+= several, few, a-lot
+= indifferent, so-so, pretty-good, okay, fine, good
+= work, do
+= speak, chat
+= walk, stroll
+= now, right-now
+= in-the-evening, after-dark, at-night
+= collect-money, check-bill
+= wait-formal, wait-casual
+= add, increase
+= accept, take, ask-for
+= counter-fruit, counter-fruit-formal
+= bowl, cup, glass
+= plain-water, water
+= rice, plain-rice, sticky-rice, food, dishes-eaten-with-rice
+= clothes, outfit, shirt, t-shirt, sweater
+= department-store, market
+= city, downtown
+= inside, in
+= this, this-one
+= that, that-one
+= there, over-there
+= older-sibling, older-brother, older-sister, siblings
+= younger-sibling, younger-brother, younger-sister, siblings
+= son-or-daughter, son, daughter, child
+= grandfather-paternal, grandfather-maternal
+= grandmother-paternal, grandmother-maternal
+= uncle, aunt, aunt-uncle-maternal, aunt-uncle-paternal
+= relative, family
+= seller-male, seller-female
+= face, looks, figure
+= kilo, kilogram
+= short-length, short-person
+= old-thing, old-person
+= dark-blue, light-blue
+= fresh, new
+= whole, altogether, every
+= student, child
+= cupboard, wardrobe
+= bad, spoiled
+= cute, beautiful, handsome
+= friendly, kind
+= watch, meet
+= day-off, weekend
+= since, from
+= polite-male, softener
+= married, get-married
+= have, be-at
+= long, long-time
+= fruit-juice, orange-juice, fruit-smoothie
+= soft-drink, soda-water
+= noodles, pad-thai, pad-see-ew
+= curry, green-curry, red-curry
+= meat, pork
+= seafood, fish, shrimp, squid, crab, shellfish
+= outside, in-front
