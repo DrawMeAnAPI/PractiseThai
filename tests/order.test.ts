@@ -29,7 +29,7 @@ describe('order for practising everything', () => {
 })
 
 /** Levels whose sentences were rewritten for this order. */
-const LEVELS = [1]
+const LEVELS = [1, 2]
 
 describe('sentences', () => {
   const level = new Map(content.words.map((w) => [w.id, w.level]))
