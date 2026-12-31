@@ -92,7 +92,7 @@
 - ประเทศสิงคโปร์ | ประเทศ, สิงคโปร์ | combination
 อังกฤษ | noun | England, English | country | id=england;from=ประเทศอังกฤษ
 อเมริกา | noun | America | country | from=ประเทศอเมริกา
-ออสเตรเลีย | noun | Australia | country | from=ประเทศออสเตรเลีย;ask=The notes have ɔ́ɔt- for the first syllable, the dictionary ɔ́s-.
+ออสเตรเลีย | noun | Australia | country | from=ประเทศออสเตรเลีย;note=The notes have ɔ́ɔt- for the first syllable, the dictionary ɔ́s-. Dictionary form kept.
 ฝรั่งเศส | noun | France, French | country | id=france;from=ประเทศฝรั่งเศส
 เยอรมัน | adjective | Germany, German | country | id=germany;as=noun;from=ประเทศเยอรมัน;note=The dictionary has เยอรมัน only as "German". ประเทศเยอรมัน is the everyday name of the country, เยอรมนี the official one.
 จีน | noun | China, Chinese | country | id=china;from=ประเทศจีน
@@ -102,7 +102,7 @@
 สิงคโปร์ | noun | Singapore | country | from=ประเทศสิงคโปร์
 เป็นยังไงบ้าง | phrase | how are you doing? | phrase | parts=เป็น+ยังไง+บ้าง
 กินข้าวรึยัง | phrase | have you eaten yet? (friendly greeting) | phrase | id=have-you-eaten;parts=กิน+ข้าว+รึ+ยัง
-ก็ดี | phrase | pretty good | phrase | parts=ก็+ดี;review=1;ask=The dictionary only has ก็ดี as "either... or". As an answer to "how are you?" it is simply ก็ + ดี.
+ก็ดี | phrase | pretty good | phrase | parts=ก็+ดี;review=1;note=The dictionary only has ก็ดี as "either... or". As an answer to "how are you?" it is simply ก็ + ดี.
 โอเค | interjection | okay | phrase | pb=oo-kee;from=ก็โอเค
 - ก็โอเค | โอเค | combination
 งั้นๆ | adverb | so-so | phrase | parts=งั้น+งั้น;csv=งั้นงั้น;note=Written with ๆ, not repeated in full.
@@ -126,7 +126,7 @@
 เล่น | verb | to play | action
 ออกกำลังกาย | verb | to exercise | action
 กำลัง | auxiliary | -ing (doing it now) | function | id=ing;from=กำลัง (lesson patterns)
-ปกติ | adverb | normally, usually | time | id=normally;ask=bpòk-gà-dtì (notes) is also correct, Wiktionary lists both. Keep the dictionary form?
+ปกติ | adverb | normally, usually | time | id=normally;note=The dictionary has bpà-gà-dtì. Wiktionary lists both, bpòk-gà-dtì was chosen (overrides.json).
 เพลง | noun | song | thing
 ตลาด | noun | market | place
 การบ้าน | noun | homework | thing
@@ -558,7 +558,7 @@
 โซฟา | noun | sofa | furniture
 อ่างล้างหน้า | noun | wash basin | furniture | parts=อ่าง+ล้าง+หน้า;clf=อัน
 ประตู | noun | door | furniture
-รองเท้าอยู่บ้าน | noun | slippers (for indoors) | clothes | id=slippers;parts=รองเท้า+อยู่+บ้าน;ask=Understood, but รองเท้าแตะ rɔɔng-táao-dtɛ̀ (in the dictionary: flip-flops, sandals) is much more common. Replace it?;clf=คู่
+รองเท้าแตะ | noun | slippers, sandals | clothes | id=slippers;csv=รองเท้าอยู่บ้าน;short=1;note=Replaces รองเท้าอยู่บ้าน from the notes, which is much less common.
 แปรงสีฟัน | noun | toothbrush | thing
 คอนโด | noun | condo | place
 วิว | noun | view | thing | pb=wiu
@@ -607,7 +607,7 @@
 หลัง | preposition | after | time | id=after
 รอ | verb | to wait | action
 รอสักครู่ | phrase | wait a moment (formal) | phrase | id=wait-formal;parts=รอ+สัก+ครู่
-รอแป๊บนึง | phrase | wait a sec (casual) | phrase | id=wait-casual;pb=rɔɔ-bpɛ́p-nʉng;csv=รอแป๊ปนึง;ask=Correct spelling is แป๊บ with บ. Short vowel proposed (bpɛ́p), the notes have bpɛ́ɛp.
+รอแป๊บนึง | phrase | wait a sec (casual) | phrase | id=wait-casual;pb=rɔɔ-bpɛ́p-nʉng;csv=รอแป๊ปนึง;note=Correct spelling is แป๊บ with บ. Short vowel proposed (bpɛ́p), the notes have bpɛ́ɛp.
 ตอนนี้ | adverb | now, at the moment | time | id=now
 เดี๋ยวนี้ | adverb | right now | time
 เจอ | verb | to meet, to find | action | id=meet
@@ -662,7 +662,7 @@
 
 ## 3.3
 เดือน | noun | month | time-unit
-มกราคม | noun | January | month | ask=má-gà-raa-kom (notes) is also correct, Wiktionary lists both. Keep the dictionary form?
+มกราคม | noun | January | month | note=má-gà-raa-kom (notes) is also correct, Wiktionary lists both. Dictionary form kept.
 กุมภาพันธ์ | noun | February | month
 มีนาคม | noun | March | month
 เมษายน | noun | April | month
