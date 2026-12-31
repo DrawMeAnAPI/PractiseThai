@@ -32,7 +32,7 @@ To see the pace over 30 days with 90% correct answers: `SHOW_PACE=1 npx vitest r
 - `content/sentences/level-1.json`, `-2`, `-3`: 3 sentences per word, written with word ids, so correcting a word corrects its sentences. `{I}`, `{polite}` and `{politeQ}` follow the speaker's gender, a comma is a pause.
 - `reports/m5-level-1.md`, `-2`, `-3`: every sentence in Paiboon, Thai and English, for proofreading.
 - `content/helpers.json`: words used in sentences but not taught.
-- `content/games/`: the colours, pictures, days and months of the mini-games.
+- `content/games/`: the colours, pictures, days (with their traditional colours) and months of the mini-games.
 - `scripts/word_decisions.txt`: which words are taught, in which order.
 - `reports/m1-words.md`: corrections and doubtful words.
 

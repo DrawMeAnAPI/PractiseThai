@@ -120,6 +120,7 @@ export function App({ store }: { store: Store }) {
         progress={data.words}
         gender={gender}
         outlookAt={outlookAt}
+        dailyAt={dailyAt}
         onStart={(mode, more) => start(mode, { more })}
         onElsewhere={() => start('reviews', { elsewhere: true })}
         onChoose={() => setScreen('choose')}

@@ -31,7 +31,7 @@ export function ChooseScreen({ words, lessons, chosen, progress, onChange, onBac
         const ids = own.map((l) => l.id)
         const count = ids.filter((id) => chosen?.includes(id)).length
         return (
-          <section key={level}>
+          <section key={level} className={`level-${level}`}>
             <label className="pick">
               <input
                 type="checkbox"
@@ -41,12 +41,13 @@ export function ChooseScreen({ words, lessons, chosen, progress, onChange, onBac
               />
               <b>Level {level}</b>
             </label>
+            <div className="lessons">
             {own.map((lesson) => {
               const c = lessonCounts(words, lesson.id, progress)
               return (
-                <label key={lesson.id} className="pick lesson">
+                <label key={lesson.id} className={chosen?.includes(lesson.id) ? 'pick lesson chosen' : 'pick lesson'}>
                   <input type="checkbox" checked={chosen?.includes(lesson.id) ?? false} onChange={() => toggle([lesson.id])} />
-                  <span className="lesson-title">{lesson.id} {lesson.title}</span>
+                  <span className="lesson-title"><b>{lesson.id}</b> {lesson.title}</span>
                   <span className="quiet">{c.total} words · {c.known} known, {c.learning} learning</span>
                   <span className="bar" aria-hidden="true">
                     <span className="known" style={{ width: `${(c.known / c.total) * 100}%` }} />
@@ -55,6 +56,7 @@ export function ChooseScreen({ words, lessons, chosen, progress, onChange, onBac
                 </label>
               )
             })}
+            </div>
           </section>
         )
       })}

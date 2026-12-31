@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import emoji from '../content/emoji.json'
 import fillers from '../content/fillers.json'
-import { content } from '../src/content'
+import { content, gameContent } from '../src/content'
 import { chosenWords, lessonId, toggleLessons } from '../src/domain/practice'
 
 const lessons = content.lessons.map((l) => l.id)
@@ -27,6 +27,12 @@ describe('lessons', () => {
 })
 
 describe('word lists', () => {
+  it('never give two words the same picture, on the cards or in the games', () => {
+    const cards = content.words.flatMap((w) => (w.emoji ? [w.emoji] : []))
+    expect(cards.filter((e, i) => cards.indexOf(e) !== i)).toEqual([])
+    for (const f of gameContent.food) expect(content.words.find((w) => w.id === f.word)?.emoji).toBe(f.emoji)
+  })
+
   it('only name real words', () => {
     expect([...fillers, ...Object.keys(emoji)].filter((id) => !ids.has(id))).toEqual([])
   })
