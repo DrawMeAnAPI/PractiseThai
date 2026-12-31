@@ -1,49 +1,93 @@
 import { useEffect, useState } from 'react'
-import type { Progress } from '../domain/session'
-import { dueWords, learningCount } from '../domain/session'
-import { describeReview, nextDue } from '../domain/stats'
-import type { Gender, Word } from '../domain/types'
+import type { Outlook } from '../domain/practice'
+import type { Mode, Progress } from '../domain/session'
+import { countStatus, describeReview, nextDue } from '../domain/stats'
+import type { Gender, Lesson, Word } from '../domain/types'
 import { useKeys } from './useKeys'
 
-export function HomeScreen({ words, progress, gender, onStart, onGames, onGender, onProgress }: {
+interface Props {
+  /** The chosen words. */
   words: Word[]
+  lessons: Lesson[]
+  chosen: string[] | undefined
   progress: Progress
   gender: Gender
-  onStart: () => void
+  outlookAt: (now: number) => { here: Outlook; elsewhere: number }
+  onStart: (mode: Mode, more?: boolean) => void
+  onElsewhere: () => void
+  onChoose: () => void
   onGames: () => void
   onGender: () => void
   onProgress: () => void
-}) {
-  useKeys({ Enter: onStart })
+}
+
+const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`
+
+function choiceLabel(lessons: Lesson[], chosen: string[] | undefined): string {
+  if (!chosen) return 'Everything'
+  const level = chosen[0].split('.')[0]
+  const whole = lessons.filter((l) => l.id.startsWith(level + '.'))
+  if (whole.length === chosen.length && whole.every((l) => chosen.includes(l.id))) return `Level ${level}`
+  if (chosen.length === 1) return `${chosen[0]} ${lessons.find((l) => l.id === chosen[0])?.title}`
+  return `${chosen.length} lessons`
+}
+
+export function HomeScreen(props: Props) {
+  const { words, lessons, chosen, progress, gender, outlookAt, onStart } = props
   // Reviews become due while this screen is open.
   const [now, setNow] = useState(Date.now)
   useEffect(() => {
     const timer = setInterval(() => setNow(Date.now()), 15_000)
     return () => clearInterval(timer)
   }, [])
+  const { here, elsewhere } = outlookAt(now)
+  const counts = countStatus(words, progress)
   const next = nextDue(words, progress)
-  const started = words.filter((w) => progress[w.id])
-  const known = started.filter((w) => progress[w.id].status === 'known').length
-  const due = dueWords(words, progress, now).length
+  const first = Object.keys(progress).length === 0
+
+  const more = () => onStart('learn', true)
+  const main = here.ready
+    ? { label: first ? 'Start' : 'Practise', go: () => onStart('learn') }
+    : here.canAddMore
+      ? { label: '10 more words', go: more }
+      : { label: 'Practise anyway', go: () => onStart('free') }
+  useKeys({ Enter: main.go })
+
+  const message = () => {
+    if (first) return 'Learn Thai words, one at a time, in full sentences.'
+    const parts = [here.due > 0 && plural(here.due, 'review', 'reviews'), here.fresh > 0 && plural(here.fresh, 'new word', 'new words')].filter(Boolean)
+    if (parts.length > 0) return `Now: ${parts.join(' and ')}.`
+    if (here.ready) return 'One small word to look at.'
+    const later = next === null ? '' : ` Next review ${describeReview(next, now)}.`
+    return (here.canAddMore ? 'You’ve reached today’s new words.' : 'Nothing new or due here.') + later
+  }
+
   return (
     <main className="screen centred">
       <h1>PractiseThai</h1>
-      <p className="quiet">
-        {started.length === 0
-          ? 'Learn Thai words, one at a time, in full sentences.'
-          : due > 0
-            ? `${due} ${due === 1 ? 'word is' : 'words are'} ready to review.`
-            : next !== null && `Next review ${describeReview(next, now)}. You can still practise.`}
-      </p>
-      <button type="button" className="primary" onClick={onStart}>{started.length === 0 ? 'Start' : 'Practise'}</button>
+      <p className="quiet">{message()}</p>
+      <button type="button" className="primary" onClick={main.go}>{main.label}</button>
+      {!here.ready && here.canAddMore && here.canRepeat && (
+        <button type="button" className="secondary" onClick={() => onStart('free')}>Practise anyway</button>
+      )}
+      {elsewhere > 0 && (
+        <button type="button" className="secondary" onClick={props.onElsewhere}>
+          Do {plural(elsewhere, 'review', 'reviews')} due in other lessons
+        </button>
+      )}
+      <button type="button" className="what" onClick={props.onChoose}>
+        <span className="quiet">What to practise</span>
+        <b>{choiceLabel(lessons, chosen)}</b>
+      </button>
       <dl className="counts">
-        <div><dt>New</dt><dd>{words.length - started.length}</dd></div>
-        <div><dt>Learning</dt><dd>{learningCount(words, progress)}</dd></div>
-        <div><dt>Known</dt><dd>{known}</dd></div>
+        <div><dt>New</dt><dd>{counts.new}</dd></div>
+        <div><dt>Learning</dt><dd>{counts.learning}</dd></div>
+        <div><dt>Known</dt><dd>{counts.known}</dd></div>
       </dl>
-      <button type="button" className="secondary" onClick={onGames}>Mini-games</button>
-      <button type="button" className="link" onClick={onProgress}>My progress and backup</button>
-      <button type="button" className="link" onClick={onGender}>Sentences for a {gender === 'male' ? 'man' : 'woman'} · Change</button>
+      <button type="button" className="secondary" onClick={props.onGames}>Mini-games</button>
+      <button type="button" className="link" onClick={props.onProgress}>My progress and backup</button>
+      <button type="button" className="link" onClick={props.onGender}>Sentences for a {gender === 'male' ? 'man' : 'woman'} · Change</button>
     </main>
   )
 }
+

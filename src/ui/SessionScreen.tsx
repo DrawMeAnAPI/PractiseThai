@@ -4,8 +4,9 @@ import { makeChoices } from '../domain/choices'
 import { orderedWords, sentencesOf } from '../domain/course'
 import { introduce, recordAnswer, type WordProgress } from '../domain/progress'
 import { resolveSentence, speakerOf, thaiText } from '../domain/sentence'
+import type { Outlook } from '../domain/practice'
 import { describeReview, nextDue } from '../domain/stats'
-import { afterAnswer, afterCard, nextStep, SESSION_QUESTIONS, startSession, type Progress } from '../domain/session'
+import { afterAnswer, afterCard, nextStep, SESSION_QUESTIONS, startSession, type Mode, type Progress } from '../domain/session'
 import type { Content, Gender, Word } from '../domain/types'
 import { PlayButton, SentenceView, Thai } from './Thai'
 import { useKeys } from './useKeys'
@@ -15,16 +16,23 @@ type Speak = ((text: string) => void) | null
 interface Props {
   content: Content
   words: Word[]
+  mode: Mode
   gender: Gender
   progress: Progress
+  /** How many new words may still come today. */
+  newLeft: () => number
   speak: Speak
-  onProgress: (word: string, progress: WordProgress) => void
+  onProgress: (word: Word, progress: WordProgress) => void
+  outlookAt: (now: number) => { here: Outlook; elsewhere: number }
+  onStart: (mode: Mode, more?: boolean) => void
+  onElsewhere: () => void
   onExit: () => void
 }
 
-export function SessionScreen({ content, words, gender, progress, speak, onProgress, onExit }: Props) {
+export function SessionScreen(props: Props) {
+  const { content, words, mode, gender, progress, speak, onProgress, onExit } = props
   const [session, setSession] = useState(startSession)
-  const [step, setStep] = useState(() => nextStep(startSession(), words, progress, Date.now(), Math.random))
+  const [step, setStep] = useState(() => nextStep(startSession(), words, progress, Date.now(), Math.random, { mode, newLeft: props.newLeft() }))
   const [stepNumber, setStepNumber] = useState(0)
   const [right, setRight] = useState(0)
   const [answered, setAnswered] = useState(false)
@@ -32,21 +40,21 @@ export function SessionScreen({ content, words, gender, progress, speak, onProgr
   useEffect(() => stopSpeech, [])
   useKeys({ Escape: onExit })
 
-  const advance = (state: typeof session, newProgress: Progress) => {
+  const advance = (state: typeof session, newProgress: Progress, newLeft = props.newLeft()) => {
     stopSpeech()
     setAnswered(false)
-    setStep(nextStep(state, words, newProgress, Date.now(), Math.random))
+    setStep(nextStep(state, words, newProgress, Date.now(), Math.random, { mode, newLeft }))
     setStepNumber((n) => n + 1)
   }
 
   const answer = (word: Word, correct: boolean) => {
-    onProgress(word.id, recordAnswer(progress[word.id], correct, Date.now()))
+    onProgress(word, recordAnswer(progress[word.id], correct, Date.now()))
     setSession(afterAnswer(session, word, correct))
     setAnswered(true)
     if (correct) setRight(right + 1)
   }
 
-  if (step.kind === 'done') return <Done right={right} total={session.questions} next={nextDue(words, progress)} onExit={onExit} />
+  if (step.kind === 'done') return <Done {...props} right={right} total={session.questions} />
 
   const introduced = new Set(Object.keys(progress))
   const shared = { content, gender, speak, introduced, word: step.word }
@@ -67,7 +75,7 @@ export function SessionScreen({ content, words, gender, progress, speak, onProgr
           onNext={() => {
             const added = introduce(Date.now())
             const state = afterCard(session, step.word)
-            onProgress(step.word.id, added)
+            onProgress(step.word, added)
             setSession(state)
             advance(state, { ...progress, [step.word.id]: added })
           }}
@@ -109,6 +117,7 @@ function Card({ content, gender, speak, introduced, word, onNext }: StepProps & 
     <>
       <section className="card">
         <p className="label">New word</p>
+        {word.emoji && <p className="card-emoji" aria-hidden="true">{word.emoji}</p>}
         <h1 className="word"><Thai entry={word} /></h1>
         <p className="english-word">{word.english}</p>
         {word.spoken && <p className="quiet">Usually said <b className="pb">{word.spoken}</b></p>}
@@ -198,15 +207,23 @@ function Exercise({ content, gender, speak, introduced, word, shown, answered, o
   )
 }
 
-function Done({ right, total, next, onExit }: { right: number; total: number; next: number | null; onExit: () => void }) {
+function Done({ words, progress, right, total, outlookAt, onStart, onElsewhere, onExit }: Props & { right: number; total: number }) {
   const [now] = useState(Date.now)
-  useKeys({ Enter: onExit })
+  const { here, elsewhere } = outlookAt(now)
+  const next = nextDue(words, progress)
+  // One clear action: go on while something is new or due, otherwise finish.
+  const again = here.ready ? () => onStart('learn') : undefined
+  useKeys({ Enter: again ?? onExit })
   return (
     <main className="screen centred">
       <h1>{total === 0 ? 'Nothing to review' : 'Session done'}</h1>
-      <p className="quiet">{total === 0 ? 'You know all the words so far. Come back later.' : `${right} of ${total} correct.`}</p>
-      {next !== null && <p className="quiet">Next review {describeReview(next, now)}.</p>}
-      <button type="button" className="primary" onClick={onExit}>Finish</button>
+      {total > 0 && <p className="quiet">{right} of {total} correct.</p>}
+      {!here.ready && next !== null && <p className="quiet">Nothing more for now. Next review {describeReview(next, now)}.</p>}
+      {again && <button type="button" className="primary" onClick={again}>Another session</button>}
+      <button type="button" className={again ? 'secondary' : 'primary'} onClick={onExit}>Finish</button>
+      {!here.ready && here.canAddMore && <button type="button" className="secondary" onClick={() => onStart('learn', true)}>10 more words</button>}
+      {!here.ready && here.canRepeat && <button type="button" className="secondary" onClick={() => onStart('free')}>Practise anyway</button>}
+      {elsewhere > 0 && <button type="button" className="secondary" onClick={onElsewhere}>Do {elsewhere} {elsewhere === 1 ? 'review' : 'reviews'} due in other lessons</button>}
     </main>
   )
 }

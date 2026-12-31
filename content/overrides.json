@@ -79,5 +79,6 @@
   "pharmacist": {"status": "approved"},
   "freelancer": {"status": "approved"},
   "hairdresser": {"status": "approved"},
-  "height": {"status": "approved"}
+  "height": {"status": "approved"},
+  "counter-vehicles": {"english": "counts cars, bikes, umbrellas, spoons, forks"}
 }

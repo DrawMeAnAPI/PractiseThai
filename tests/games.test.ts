@@ -78,6 +78,25 @@ describe.each(GAMES.map((g) => g.id))('%s round', (game) => {
     }
   })
 
+  it('never offers the day or month of the question, and always its other neighbour', () => {
+    for (const q of rounds.flat()) {
+      if (q.prompt.kind !== 'neighbour') continue
+      const list = items[game]
+      const { item, next } = q.prompt
+      const ids = q.choices.map((c) => c.id)
+      expect(ids).not.toContain(item.id)
+      expect(ids).toContain(list[(list.indexOf(item) + (next ? list.length - 1 : 1)) % list.length].id)
+    }
+  })
+
+  it('offers the same kind of food when there is enough', () => {
+    if (game !== 'food') return
+    for (const q of rounds.flat()) {
+      const same = items.food.filter((i) => i.kind === q.answer.kind && i !== q.answer && !q.answer.notWith.includes(i.id)).length
+      expect(q.choices.filter((c) => c !== q.answer && c.kind === q.answer.kind).length).toBeGreaterThanOrEqual(Math.min(3, same) - 1)
+    }
+  })
+
   it('finds the right day or month before and after', () => {
     for (const q of rounds.flat()) {
       if (q.prompt.kind !== 'neighbour') continue

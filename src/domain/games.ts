@@ -18,6 +18,8 @@ export type Picture = { kind: 'colour'; hex: string } | { kind: 'emoji'; emoji: 
 export interface GameItem extends Helper {
   picture: Picture | null
   notWith: string[]
+  /** Fruit, drink... Wrong answers of the same kind come first. */
+  kind: string
 }
 
 export type Prompt =
@@ -54,8 +56,9 @@ export function gameItems(game: GameId, content: Content, games: GameContent): G
   }
   const item = (id: string, picture: Picture | null, notWith: string[] = []): GameItem => {
     const { thai, paiboon, spoken, english } = find(id)
-    const confusable = content.words.find((w) => w.id === id)?.confusableWith ?? []
-    return { id, thai, paiboon, spoken, english, picture, notWith: [...notWith, ...confusable] }
+    const word = content.words.find((w) => w.id === id)
+    const kind = word?.group === 'dish' ? 'food' : (word?.group ?? game)
+    return { id, thai, paiboon, spoken, english, picture, notWith: [...notWith, ...(word?.confusableWith ?? [])], kind }
   }
   switch (game) {
     case 'colours':
@@ -76,6 +79,7 @@ export function gameItems(game: GameId, content: Content, games: GameContent): G
           english: `${formatClock(time)} ${partOfDay(time.hour)}`,
           picture: { kind: 'clock', time },
           notWith: [],
+          kind: game,
         }
       })
   }
@@ -94,9 +98,18 @@ function similarTimes(answer: GameItem, items: GameItem[]): GameItem[] {
   })
 }
 
-export function makeGameChoices(answer: GameItem, items: GameItem[], random: Random): GameItem[] {
+/** `include` is always offered, `exclude` never. */
+export function makeGameChoices(
+  answer: GameItem,
+  items: GameItem[],
+  random: Random,
+  { include = [], exclude = [] }: { include?: GameItem[]; exclude?: GameItem[] } = {},
+): GameItem[] {
   const similar = similarTimes(answer, items)
-  const pool = [...shuffle(similar, random), ...shuffle(items.filter((i) => !similar.includes(i)), random)]
+  const others = shuffle(items.filter((i) => !similar.includes(i)), random)
+  const sameKind = (i: GameItem) => i.kind === answer.kind
+  const pool = [...include, ...shuffle(similar, random), ...others.filter(sameKind), ...others.filter((i) => !sameKind(i))]
+    .filter((i) => !exclude.includes(i))
   const picked = [answer]
   for (const i of pool) {
     if (picked.length === 4) break
@@ -118,8 +131,10 @@ export function makeRound(game: GameId, items: GameItem[], random: Random): Ques
   const second = shuffle(items, random).slice(0, half).map((item): Question => {
     if (!calendar) return { answer: item, prompt: { kind: 'thai', item }, choices: makeGameChoices(item, items, random), choicesAre: 'pictures' }
     const next = random() < 0.5
-    const answer = items[(items.indexOf(item) + (next ? 1 : -1) + items.length) % items.length]
-    return { answer, prompt: { kind: 'neighbour', item, next }, choices: makeGameChoices(answer, items, random), choicesAre: 'thai' }
+    const neighbour = (step: number) => items[(items.indexOf(item) + step + items.length) % items.length]
+    const [answer, opposite] = next ? [neighbour(1), neighbour(-1)] : [neighbour(-1), neighbour(1)]
+    const choices = makeGameChoices(answer, items, random, { include: [opposite], exclude: [item] })
+    return { answer, prompt: { kind: 'neighbour', item, next }, choices, choicesAre: 'thai' }
   })
   return spread(shuffle([...first, ...second], random))
 }

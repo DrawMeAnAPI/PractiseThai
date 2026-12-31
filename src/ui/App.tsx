@@ -3,7 +3,10 @@ import { useThaiSpeech } from '../audio/speech'
 import { content, gameContent } from '../content'
 import { releasedWords } from '../domain/course'
 import { gameItems, GAMES, recordGame, type GameId, type GameItem } from '../domain/games'
+import { chosenWords, newLeft, outlook, today, withMoreWords } from '../domain/practice'
+import { dueWords, type Mode } from '../domain/session'
 import type { Store, SaveData } from '../storage/store'
+import { ChooseScreen } from './ChooseScreen'
 import { GamesScreen } from './GamesScreen'
 import { GenderScreen } from './GenderScreen'
 import { HomeScreen } from './HomeScreen'
@@ -14,11 +17,15 @@ const items = Object.fromEntries(GAMES.map((g) => [g.id, gameItems(g.id, content
 
 export function App({ store }: { store: Store }) {
   const [data, setData] = useState(() => store.load())
-  const [screen, setScreen] = useState<'home' | 'session' | 'gender' | 'progress' | 'games'>('home')
+  const [screen, setScreen] = useState<'home' | 'session' | 'gender' | 'progress' | 'games' | 'choose'>('home')
+  const [session, setSession] = useState<{ number: number; mode: Mode; elsewhere: boolean }>({ number: 0, mode: 'learn', elsewhere: false })
   const [saveFailed, setSaveFailed] = useState(false)
   const speak = useThaiSpeech()
   const { gender } = data
   const words = useMemo(() => (gender ? releasedWords(content, gender) : []), [gender])
+
+  const chosen = useMemo(() => chosenWords(words, data.lessons), [words, data.lessons])
+  const others = useMemo(() => words.filter((w) => !chosen.includes(w)), [words, chosen])
 
   const update = (next: SaveData) => {
     setData(next)
@@ -28,6 +35,19 @@ export function App({ store }: { store: Store }) {
     } catch {
       setSaveFailed(true)
     }
+  }
+
+  const dailyAt = (now: number) => today(data.daily, words, data.words, now)
+  const outlookAt = (now: number) => ({
+    here: outlook(chosen, data.words, newLeft(dailyAt(now)), now),
+    elsewhere: dueWords(others, data.words, now).length,
+  })
+  const start = (mode: Mode, { more = false, elsewhere = false } = {}) => {
+    // Saved now, so that the day's limit doesn't change once the reviews are done.
+    const daily = dailyAt(Date.now())
+    update({ ...data, daily: more ? withMoreWords(daily) : daily })
+    setSession({ number: session.number + 1, mode, elsewhere })
+    setScreen('session')
   }
 
   const view = () => {
@@ -42,12 +62,22 @@ export function App({ store }: { store: Store }) {
     if (screen === 'session')
       return (
         <SessionScreen
+          key={session.number}
           content={content}
-          words={words}
+          words={session.elsewhere ? others : chosen}
+          mode={session.mode}
           gender={gender}
           progress={data.words}
+          newLeft={() => newLeft(dailyAt(Date.now()))}
           speak={speak}
-          onProgress={(word, progress) => update({ ...data, words: { ...data.words, [word]: progress } })}
+          onProgress={(word, progress) => {
+            const isNew = !data.words[word.id] && !word.filler
+            const daily = dailyAt(Date.now())
+            update({ ...data, words: { ...data.words, [word.id]: progress }, daily: isNew ? { ...daily, added: daily.added + 1 } : daily })
+          }}
+          outlookAt={outlookAt}
+          onStart={(mode, more) => start(mode, { more })}
+          onElsewhere={() => start('reviews', { elsewhere: true })}
           onExit={() => setScreen('home')}
         />
       )
@@ -58,6 +88,17 @@ export function App({ store }: { store: Store }) {
           results={data.games}
           speak={speak}
           onResult={(game, item, correct) => update({ ...data, games: recordGame(data.games, game, item, correct) })}
+          onBack={() => setScreen('home')}
+        />
+      )
+    if (screen === 'choose')
+      return (
+        <ChooseScreen
+          words={words}
+          lessons={content.lessons}
+          chosen={data.lessons}
+          progress={data.words}
+          onChange={(lessons) => update({ ...data, lessons })}
           onBack={() => setScreen('home')}
         />
       )
@@ -73,10 +114,15 @@ export function App({ store }: { store: Store }) {
       )
     return (
       <HomeScreen
-        words={words}
+        words={chosen}
+        lessons={content.lessons}
+        chosen={data.lessons}
         progress={data.words}
         gender={gender}
-        onStart={() => setScreen('session')}
+        outlookAt={outlookAt}
+        onStart={(mode, more) => start(mode, { more })}
+        onElsewhere={() => start('reviews', { elsewhere: true })}
+        onChoose={() => setScreen('choose')}
         onGames={() => setScreen('games')}
         onProgress={() => setScreen('progress')}
         onGender={() => setScreen('gender')}

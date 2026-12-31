@@ -2,8 +2,7 @@ import type { Random } from './choices'
 import { isDue, type WordProgress } from './progress'
 import type { Word } from './types'
 
-export const SESSION_QUESTIONS = 15
-export const MAX_LEARNING = 5
+export const SESSION_QUESTIONS = 20
 const REVIEWS_BETWEEN_NEW = 2
 const MISSED_GAP = 3
 
@@ -19,6 +18,12 @@ export interface SessionState {
   missed: { word: string; from: number }[]
 }
 
+/**
+ * learn: reviews and new words. reviews: only what is due.
+ * free: any started word, least recently seen first, when nothing is new or due.
+ */
+export type Mode = 'learn' | 'reviews' | 'free'
+
 export type Step = { kind: 'card'; word: Word } | { kind: 'exercise'; word: Word } | { kind: 'done' }
 
 export const startSession = (): SessionState => ({
@@ -29,18 +34,34 @@ export const startSession = (): SessionState => ({
   missed: [],
 })
 
+/** A filler is asked once, right or wrong. */
+export const isFinished = (word: Word, p: WordProgress | undefined) => Boolean(word.filler && p && p.seen > 0)
+
 export function learningCount(words: Word[], progress: Progress): number {
-  return words.filter((w) => progress[w.id]?.status === 'learning').length
+  return words.filter((w) => !w.filler && progress[w.id]?.status === 'learning').length
 }
 
 export function dueWords(words: Word[], progress: Progress, now: number): Word[] {
   return words
-    .filter((w) => progress[w.id] && isDue(progress[w.id], now))
+    .filter((w) => progress[w.id] && !isFinished(w, progress[w.id]) && isDue(progress[w.id], now))
     .sort((a, b) => progress[a.id].due - progress[b.id].due)
 }
 
-/** What to show next. `words` are the released words, in course order. */
-export function nextStep(state: SessionState, words: Word[], progress: Progress, now: number, random: Random): Step {
+/** The next word to teach. Fillers come at their place in the course and don't use up the day's new words. */
+export function nextNewWord(words: Word[], progress: Progress, newLeft: number): Word | undefined {
+  const word = words.find((w) => !progress[w.id])
+  return word && (word.filler || newLeft > 0) ? word : undefined
+}
+
+/** What to show next. `words` are the words to practise, in course order; `newLeft` how many new ones may still come today. */
+export function nextStep(
+  state: SessionState,
+  words: Word[],
+  progress: Progress,
+  now: number,
+  random: Random,
+  { mode, newLeft }: { mode: Mode; newLeft: number },
+): Step {
   const find = (id: string) => words.find((w) => w.id === id)
   const exercise = (word: Word): Step => ({ kind: 'exercise', word })
 
@@ -54,16 +75,20 @@ export function nextStep(state: SessionState, words: Word[], progress: Progress,
 
   if (state.questions < SESSION_QUESTIONS) {
     const due = dueWords(words, progress, now).filter((w) => !missedIds.includes(w.id) && w.id !== state.lastWord)
-    const fresh = learningCount(words, progress) < MAX_LEARNING ? words.find((w) => !progress[w.id]) : undefined
-    if (fresh && (due.length === 0 || state.reviewsSinceNew >= REVIEWS_BETWEEN_NEW)) return { kind: 'card', word: fresh }
+    const fresh = mode === 'learn' ? nextNewWord(words, progress, newLeft) : undefined
+    if (fresh && state.reviewsSinceNew >= REVIEWS_BETWEEN_NEW) return { kind: 'card', word: fresh }
     if (due.length > 0) return exercise(due[0])
 
-    // Nothing due: extra practice on the words being learned, least recently seen first.
-    const learning = words
-      .filter((w) => progress[w.id]?.status === 'learning' && !missedIds.includes(w.id) && w.id !== state.lastWord)
-      .sort((a, b) => progress[a.id].lastSeen - progress[b.id].lastSeen)
-    const pool = learning.slice(0, 2)
-    if (pool.length > 0) return exercise(pool[Math.floor(random() * pool.length)])
+    // Extra practice, least recently seen first: between two new words, or because the learner asked for it.
+    if (fresh || mode === 'free') {
+      const pool = words
+        .filter((w) => progress[w.id] && !w.filler && !missedIds.includes(w.id) && w.id !== state.lastWord)
+        .filter((w) => mode === 'free' || progress[w.id].status === 'learning')
+        .sort((a, b) => progress[a.id].lastSeen - progress[b.id].lastSeen)
+        .slice(0, 2)
+      if (pool.length > 0) return exercise(pool[Math.floor(random() * pool.length)])
+    }
+    if (fresh) return { kind: 'card', word: fresh }
   }
 
   // Missed words always come back before the end, even if it is a bit early.
@@ -79,7 +104,7 @@ export function afterCard(state: SessionState, word: Word): SessionState {
 export function afterAnswer(state: SessionState, word: Word, correct: boolean): SessionState {
   const questions = state.questions + 1
   const missed = state.missed.filter((m) => m.word !== word.id)
-  if (!correct) missed.push({ word: word.id, from: questions + MISSED_GAP })
+  if (!correct && !word.filler) missed.push({ word: word.id, from: questions + MISSED_GAP })
   return {
     questions,
     lastWord: word.id,

@@ -1,5 +1,6 @@
 import type { GameResults } from '../domain/games'
 import type { WordProgress } from '../domain/progress'
+import type { Daily } from '../domain/practice'
 import type { Gender } from '../domain/types'
 
 export interface SaveData {
@@ -8,6 +9,10 @@ export interface SaveData {
   words: Record<string, WordProgress>
   /** Mini-game results, kept apart from the sentence results. */
   games: GameResults
+  /** Optional, so that data saved before these settings, or by an older version of the app, still loads. */
+  daily?: Daily
+  /** Lessons to practise ("1.3"). Missing: everything. */
+  lessons?: string[]
 }
 
 /** Everything the app saves goes through this, so the browser storage can be replaced later. */
@@ -33,6 +38,9 @@ function isSaveData(value: unknown): value is SaveData {
   if (!isRecord(value)) return false
   const d = value
   if (d.version !== 2 || !(d.gender === null || d.gender === 'male' || d.gender === 'female')) return false
+  if (d.lessons !== undefined && !(Array.isArray(d.lessons) && d.lessons.every((l) => typeof l === 'string'))) return false
+  const daily = d.daily
+  if (daily !== undefined && !(isRecord(daily) && typeof daily.day === 'string' && isCount(daily.added) && isCount(daily.limit))) return false
   if (!isRecord(d.words) || !isRecord(d.games)) return false
   const gamesOk = Object.values(d.games).every(
     (game) => isRecord(game) && Object.values(game).every((r) => isRecord(r) && isCount(r.seen) && isCount(r.correct) && r.correct <= r.seen),
