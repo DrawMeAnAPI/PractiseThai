@@ -38,8 +38,8 @@ export function makeChoices(options: {
 
   const excluded = new Set([target.id, ...target.confusableWith, ...used, ...(sentence.alsoFits ?? [])])
   const candidates = words.filter((w) => w.status === 'approved' && w.pos === target.pos && !excluded.has(w.id))
-  const position = words.indexOf(target)
-  const distance = (w: Word) => Math.abs(words.indexOf(w) - position)
+  const position = new Map(words.map((w, i) => [w.id, i]))
+  const distance = (w: Word) => Math.abs(position.get(w.id)! - position.get(target.id)!)
   const sameGroupFirst = (a: Word, b: Word) => Number(b.group === target.group) - Number(a.group === target.group)
 
   const known = shuffle(candidates.filter((w) => introduced.has(w.id)), random).sort(sameGroupFirst)

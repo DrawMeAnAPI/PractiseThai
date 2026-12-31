@@ -2,5 +2,10 @@
   {"id": "sam", "thai": "แซม", "paiboon": "sɛɛm", "spoken": null, "english": "Sam (a name)"},
   {"id": "ing-end", "thai": "อยู่", "paiboon": "yùu", "spoken": null, "english": "-ing (still going on)"},
   {"id": "midnight", "thai": "เที่ยงคืน", "paiboon": "tîang-kʉʉn", "spoken": null, "english": "midnight"},
-  {"id": "evening", "thai": "เย็น", "paiboon": "yen", "spoken": null, "english": "late afternoon, evening"}
+  {"id": "evening", "thai": "เย็น", "paiboon": "yen", "spoken": null, "english": "late afternoon, evening"},
+  {"id": "tv", "thai": "ทีวี", "paiboon": "tii-wii", "spoken": null, "english": "TV"},
+  {"id": "football", "thai": "ฟุตบอล", "paiboon": "fút-bɔn", "spoken": null, "english": "football"},
+  {"id": "piano", "thai": "เปียโน", "paiboon": "bpia-noo", "spoken": null, "english": "piano"},
+  {"id": "inthanon", "thai": "อินทนนท์", "paiboon": "in-tá-non", "spoken": null, "english": "Inthanon (highest mountain in Thailand)"},
+  {"id": "chi", "thai": "ชี", "paiboon": "chii", "spoken": null, "english": "Chi (a river)"}
 ]

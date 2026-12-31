@@ -220,6 +220,7 @@ button.token:hover { background: var(--line); }
 
 @media (max-width: 30rem) {
   .game-words { grid-template-columns: 1fr 1fr; }
+  .words th, .words td { padding-inline: 0.25rem; font-size: 0.9rem; }
   .words .paiboon { font-size: 1.1rem; }
   .words .review { display: none; }
   .paiboon { font-size: 1.35rem; }
