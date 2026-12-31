@@ -4,7 +4,7 @@ import { releasedWords } from '../src/domain/course'
 import { introduce, type WordProgress } from '../src/domain/progress'
 import { accuracy, describeReview, levelTotals, nextDue, weakestWords } from '../src/domain/stats'
 
-const words = releasedWords(content, 'male')
+const words = releasedWords(content, 'male').filter((w) => w.level === 1)
 const now = new Date(2027, 0, 10, 10).getTime()
 const made = (seen: number, correct: number, extra: Partial<WordProgress> = {}): WordProgress => ({ ...introduce(now), seen, correct, ...extra })
 

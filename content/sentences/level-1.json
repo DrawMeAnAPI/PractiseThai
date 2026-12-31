@@ -289,7 +289,7 @@
   {"id": "housework.3", "word": "housework", "tokens": "he-she do housework every day", "english": "He does housework every day.", "source": "original"},
   {"id": "work.1", "word": "work", "tokens": "they ing work ing-end", "english": "They are working.", "source": "original"},
   {"id": "work.2", "word": "work", "tokens": "{I} work at bank", "english": "I work at a bank.", "source": "original"},
-  {"id": "work.3", "word": "work", "tokens": "you work at where {politeQ}", "english": "Where do you work?", "source": "original"},
+  {"id": "work.3", "word": "work", "tokens": "you work where {politeQ}", "english": "Where do you work?", "source": "original"},
   {"id": "cook.1", "word": "cook", "tokens": "{I} like cook", "english": "I like cooking.", "source": "notes"},
   {"id": "cook.2", "word": "cook", "tokens": "he-she cook not can", "english": "He cannot cook.", "source": "notes"},
   {"id": "cook.3", "word": "cook", "tokens": "mother ing cook in kitchen", "english": "Mum is cooking in the kitchen.", "source": "original"},

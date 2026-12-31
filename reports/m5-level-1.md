@@ -294,7 +294,7 @@ Shown for a male learner. "notes" comes from the lessons, corrected with the dic
 | ngaan-bâan | kǎo tam ngaan-bâan túk wan | เขาทำงานบ้านทุกวัน | He does housework every day. | original |
 | tam-ngaan | pûak-kǎo gam-lang tam-ngaan yùu | พวกเขากำลังทำงานอยู่ | They are working. | original |
 | tam-ngaan | pǒm tam-ngaan tîi tá-naa-kaan | ผมทำงานที่ธนาคาร | I work at a bank. | original |
-| tam-ngaan | kun tam-ngaan tîi tîi-nǎi kráp | คุณทำงานที่ที่ไหนครับ | Where do you work? | original |
+| tam-ngaan | kun tam-ngaan tîi-nǎi kráp | คุณทำงานที่ไหนครับ | Where do you work? | original |
 | tam-aa-hǎan | pǒm chɔ̂ɔp tam-aa-hǎan | ผมชอบทำอาหาร | I like cooking. | notes |
 | tam-aa-hǎan | kǎo tam-aa-hǎan mâi dâai | เขาทำอาหารไม่ได้ | He cannot cook. | notes |
 | tam-aa-hǎan | mɛ̂ɛ gam-lang tam-aa-hǎan nai hɔ̂ng-krua | แม่กำลังทำอาหารในห้องครัว | Mum is cooking in the kitchen. | original |

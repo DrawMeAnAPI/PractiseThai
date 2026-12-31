@@ -18,8 +18,21 @@ function seeded(seed: number) {
 }
 
 describe('sentences', () => {
-  it('teaches every word of Level 1, for a man and for a woman', () => {
-    const first = content.words.filter((w) => w.level === 1).map((w) => w.id).sort()
+  it('never doubles a word by accident', () => {
+    for (const s of content.sentences) {
+      const parts = resolveSentence(s, 'male', content)
+      parts.slice(1).forEach((p, i) => {
+        const before = parts[i]
+        if (p.kind !== 'word' || before.kind !== 'word') return
+        // "ไปไปเที่ยว" and "ที่ที่ไหน". ไปรษณีย์ (post office) only looks like ไป (to go).
+        const doubled = /^(ไป|ที่)$/.test(before.entry.thai) && p.entry.thai.startsWith(before.entry.thai) && p.entry.id !== 'post-office'
+        expect(doubled || p.entry.thai === before.entry.thai, s.id).toBe(false)
+      })
+    }
+  })
+
+  it('teaches every word of Levels 1 and 2, for a man and for a woman', () => {
+    const first = content.words.filter((w) => w.level <= 2).map((w) => w.id).sort()
     for (const gender of genders) expect(releasedWords(content, gender).map((w) => w.id).sort()).toEqual(first)
     expect(releasedWords(content, 'male').slice(0, 2).map((w) => w.id)).toEqual(['i-male', 'polite-male'])
     expect(releasedWords(content, 'female').slice(0, 2).map((w) => w.id)).toEqual(['i-female', 'polite-female'])
