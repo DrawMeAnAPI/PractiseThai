@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { stopSpeech } from '../audio/speech'
 import { GAMES, makeRound, type GameId, type GameItem, type GameResults, type Prompt, type Tint } from '../domain/games'
+import { Feedback } from './Feedback'
 import { Celebration, GameIcon } from './Icons'
 import { PictureView } from './Picture'
 import { PlayButton, Thai } from './Thai'
@@ -238,15 +239,8 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
           )
         })}
       </div>
+      <Feedback answer={question.answer} picked={picked} />
       <footer className="actions">
-        <div className="feedback" aria-live="polite">
-          {picked && (correct
-            ? <p className="good"><b>Correct.</b> <span className="pb">{picked.paiboon}</span>: {picked.english}{picked.tint && ` (${picked.tint.name} day)`}</p>
-            : <>
-                <p className="bad"><b>Not quite.</b> The answer is <span className="pb">{question.answer.paiboon}</span>: {question.answer.english}{question.answer.tint && ` (${question.answer.tint.name} day)`}</p>
-                <p>You picked <span className="pb">{picked.paiboon}</span>: {picked.english}</p>
-              </>)}
-        </div>
         {picked && <button type="button" className="primary" onClick={next}>Next</button>}
       </footer>
     </main>

@@ -38,9 +38,16 @@ describe('clock to Thai', () => {
     expect(ALL_TIMES.length).toBe(46)
   })
 
+  it('says noon and midnight, but only on the hour', () => {
+    expect([say(12), say(0), say(12, 30), say(0, 30), say(8)].map((i) => i!.english))
+      .toEqual(['noon', 'midnight', '12:30 in the afternoon', '12:30 at night', '8:00 in the morning'])
+    expect(partOfDay({ hour: 12, minute: 0 })).toBe('noon')
+    expect(partOfDay({ hour: 0, minute: 0 })).toBe('midnight')
+  })
+
   it('never gives two times the same Thai, or the same clock and part of the day', () => {
     expect(new Set(items.time.map((i) => i.thai)).size).toBe(46)
-    expect(new Set(ALL_TIMES.map((t) => formatClock(t) + partOfDay(t.hour))).size).toBe(46)
+    expect(new Set(ALL_TIMES.map((t) => formatClock(t) + partOfDay(t))).size).toBe(46)
   })
 })
 

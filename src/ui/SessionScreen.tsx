@@ -8,6 +8,7 @@ import type { Outlook } from '../domain/practice'
 import { describeReview, nextDue } from '../domain/stats'
 import { afterAnswer, afterCard, nextStep, SESSION_QUESTIONS, startSession, type Mode, type Progress } from '../domain/session'
 import type { Content, Gender, Word } from '../domain/types'
+import { Feedback } from './Feedback'
 import { Celebration } from './Icons'
 import { PlayButton, SentenceView, Thai } from './Thai'
 import { useKeys } from './useKeys'
@@ -147,11 +148,12 @@ function Exercise({ content, gender, speak, introduced, word, progress, canListe
   onNext: () => void
 }) {
   // Fixed for the whole question: answering changes the progress, not the sentence on screen.
-  const { kind, sentence, parts, choices, hideEnglish } = useMemo(
+  const { kind, sentence, parts, choices } = useMemo(
     () => makeExercise({ word, progress, canListen, content, gender, words: orderedWords(content, gender), introduced, random: Math.random }),
     [],
   )
   const listening = kind === 'listen'
+  const reading = kind === 'meaning'
   const [picked, setPicked] = useState<Word | null>(null)
 
   const pick = (choice: Word | undefined) => {
@@ -159,7 +161,8 @@ function Exercise({ content, gender, speak, introduced, word, progress, canListe
     setPicked(choice)
     onAnswer(choice.id === word.id)
   }
-  const play = !speak ? undefined : answered ? () => speak(thaiText(parts)) : listening ? () => speak(word.thai) : undefined
+  // In a reading question the whole sentence is on screen already, so it can be heard.
+  const play = !speak ? undefined : answered || reading ? () => speak(thaiText(parts)) : listening ? () => speak(word.thai) : undefined
   useEffect(() => { if (listening) speak?.(word.thai) }, [])
   useKeys({
     '1': () => pick(choices[0]),
@@ -174,13 +177,13 @@ function Exercise({ content, gender, speak, introduced, word, progress, canListe
   return (
     <>
       <section className="question">
-        <p className="label">{listening ? 'Listen. What does it mean?' : 'Which word is missing?'}</p>
+        <p className="label">{listening ? 'Listen. What does it mean?' : reading ? 'What does this word mean?' : 'Which word is missing?'}</p>
         {(!listening || answered) && (
           <>
             <Speaker word={word} />
-            <SentenceView parts={parts} target={word.id} blank={!answered} introduced={introduced} />
-            {hideEnglish && !answered
-              ? <p className="quiet">The English comes after your answer.</p>
+            <SentenceView parts={parts} target={word.id} blank={!answered && !reading} introduced={introduced} />
+            {reading && !answered
+              ? <p className="quiet">The translation comes after your answer.</p>
               : <p className="translation">{sentence.english}</p>}
           </>
         )}
@@ -199,20 +202,13 @@ function Exercise({ content, gender, speak, introduced, word, progress, canListe
               onClick={(e) => { e.currentTarget.blur(); pick(choice) }}
             >
               <kbd>{i + 1}</kbd>
-              {listening ? <span className="choice-meaning">{choice.english}</span> : <Thai entry={choice} />}
+              {listening || reading ? <span className="choice-meaning">{choice.english}</span> : <Thai entry={choice} />}
             </button>
           )
         })}
       </div>
+      <Feedback answer={word} picked={picked} />
       <footer className="actions">
-        <div className="feedback" aria-live="polite">
-          {picked && (correct
-            ? <p className="good"><b>Correct.</b> <span className="pb">{word.paiboon}</span>: {word.english}</p>
-            : <>
-                <p className="bad"><b>Not quite.</b> The answer is <span className="pb">{word.paiboon}</span>: {word.english}</p>
-                <p>You picked <span className="pb">{picked.paiboon}</span>: {picked.english}</p>
-              </>)}
-        </div>
         {answered && <button type="button" className="primary" onClick={onNext}>Next</button>}
       </footer>
     </>

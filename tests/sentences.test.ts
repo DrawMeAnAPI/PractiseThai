@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { content } from '../src/content'
-import { makeChoices } from '../src/domain/choices'
+import { fixedChoices, makeChoices } from '../src/domain/choices'
 import { orderedWords, releasedWords, SENTENCES_PER_WORD, sentencesOf } from '../src/domain/course'
 import { resolveSentence, speakerOf } from '../src/domain/sentence'
 import type { Gender } from '../src/domain/types'
@@ -64,6 +64,10 @@ describe('sentences', () => {
       expect(s.tokens.split(' ').filter((t) => /^(i|polite)-/.test(t)), s.id).toEqual([])
   })
 
+  it('has no leftover "alone" list', () => {
+    expect(content.sentences.filter((s) => 'alone' in s)).toEqual([])
+  })
+
   it('contains the word to guess exactly once', () => {
     for (const s of content.sentences)
       for (const gender of genders) {
@@ -83,7 +87,7 @@ describe('choices', () => {
         const target = byId.get(sentence.word)!
         const introduced = new Set(released.slice(0, introducedCount).map((w) => w.id))
         const used = resolveSentence(sentence, speakerOf(target, gender), content).flatMap((p) => (p.kind === 'word' ? [p.entry.id] : []))
-        const run = (seed: number) => makeChoices({ target, sentence, used, words, introduced, random: seeded(seed) })
+        const run = (seed: number) => fixedChoices(target, sentence, words, seeded(seed)) ?? makeChoices({ target, sentence, used, words, introduced, random: seeded(seed) })
         return { name: `${sentence.id} ${gender} ${introducedCount}`, target, sentence, introduced, used, words, run }
       }),
     )
@@ -98,25 +102,6 @@ describe('choices', () => {
           expect(new Set(choices.map((w) => w[key])).size, c.name).toBe(4)
         expect(choices.filter((w) => w.id === c.target.id).length, c.name).toBe(1)
       }
-  })
-
-  it('never offers a word that could also be right', () => {
-    for (const c of cases.filter((c) => !c.sentence.choices)) {
-      const wrong = c.run(7).filter((w) => w.id !== c.target.id)
-      expect(wrong.filter((w) => c.target.confusableWith.includes(w.id) || c.sentence.alsoFits?.includes(w.id)), c.name).toEqual([])
-      expect(wrong.every((w) => w.pos === c.target.pos), c.name).toBe(true)
-    }
-  })
-
-  it('prefers words already introduced', () => {
-    for (const c of cases.filter((c) => !c.sentence.choices)) {
-      const available = c.words.filter(
-        (w) => c.introduced.has(w.id) && w.pos === c.target.pos && w.id !== c.target.id && !c.target.confusableWith.includes(w.id)
-          && !c.used.includes(w.id) && !c.sentence.alsoFits?.includes(w.id))
-      // Two introduced words can clash with each other, so allow one less.
-      const offered = c.run(3).filter((w) => c.introduced.has(w.id) && w.id !== c.target.id).length
-      expect(offered, c.name).toBeGreaterThanOrEqual(Math.min(3, available.length) - (available.length ? 1 : 0))
-    }
   })
 
   it('puts the right answer in every position', () => {

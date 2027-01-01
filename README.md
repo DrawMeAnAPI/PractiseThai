@@ -18,7 +18,8 @@ Pronunciations are partly from Wiktionary (CC BY-SA), through kaikki.org.
 - 20 questions per session. Up to 10 new words a day, all lessons together, then "10 more words" adds more.
 - Reviews come first: with more than 40 due at the start of the day, 5 new words; with more than 80, none.
 - A word is known after 4 correct answers in a row, over at least 2 days.
-- The exercise gets harder with the correct answers in a row: after 2, hear the word and pick its meaning (needs a Thai voice); from 3, the English stays hidden until you answer, for sentences with only one possible answer.
+- The exercise gets harder with the correct answers in a row: after 2, hear the word and pick its meaning (needs a Thai voice); from 3, in turn, pick the meaning of a word in a sentence without English, and find the missing word again.
+- Wrong answers come from the same group (family, food...), learned or not, then from learned words of the same type. Words that would also be right are never offered.
 - "What to practise" limits new words, reviews and extra practice to some levels or lessons.
 
 To see the pace over 30 days with 90% correct answers: `SHOW_PACE=1 npx vitest run tests/session.test.ts --reporter=verbose`
@@ -31,7 +32,7 @@ To see the pace over 30 days with 90% correct answers: `SHOW_PACE=1 npx vitest r
 - `content/emoji.json`: pictures for the word cards. Those of `content/games/food.json` are used too.
 - `content/order.json`: the order of the words when practising everything (`reports/new-order.md` shows it with the meanings). Chosen lessons follow the order of the lessons.
 - `content/overrides.json`: corrections by hand, as `{"word-id": {"paiboon": "..."}}`. They always win.
-- `content/sentences/level-1.json`, `-2`, `-3`: 3 sentences per word, written with word ids, so correcting a word corrects its sentences. `alone` lists 3 wrong words that don't fit even without the English; without it, the English stays visible. `{I}`, `{polite}` and `{politeQ}` follow the speaker's gender, a comma is a pause.
+- `content/sentences/level-1.json`, `-2`, `-3`: 3 sentences per word, written with word ids, so correcting a word corrects its sentences. `alsoFits` lists words that would also be right, `choices` fixes the 3 wrong words. `{I}`, `{polite}` and `{politeQ}` follow the speaker's gender, a comma is a pause.
 - `reports/m5-level-1.md`, `-2`, `-3`: every sentence in Paiboon, Thai and English, for proofreading.
 - `content/helpers.json`: words used in sentences but not taught.
 - `content/games/`: the colours, pictures, days (with their traditional colours) and months of the mini-games.

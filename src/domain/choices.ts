@@ -11,9 +11,19 @@ export function shuffle<T>(items: T[], random: Random): T[] {
   return out
 }
 
+const soundOf = (w: Word) => w.spoken ?? w.paiboon
+
+/** Two words that can't be offered together: same sound, same writing, same or nearly same meaning. */
+export function clash(a: Word, b: Word): boolean {
+  return a.id === b.id || a.thai === b.thai || a.paiboon === b.paiboon || soundOf(a) === soundOf(b) || a.english === b.english
+    || a.confusableWith.includes(b.id) || b.confusableWith.includes(a.id)
+}
+
 /**
  * The right word and 3 wrong ones, in random order.
- * Wrong ones are the same type of word: already introduced first, then the next ones in the course.
+ * Wrong ones come from the same group (family, food...), learned or not. When the group is too small:
+ * learned words of the same type, then the nearest ones in the course. Other types only as a last resort
+ * ("or not" and "yet" have almost no word of their type).
  */
 export function makeChoices(options: {
   target: Word
@@ -26,50 +36,46 @@ export function makeChoices(options: {
   random: Random
 }): Word[] {
   const { target, sentence, used, words, introduced, random } = options
-
-  if (sentence.choices) {
-    const fixed = sentence.choices.map((id) => {
-      const word = words.find((w) => w.id === id)
-      if (!word) throw new Error(`${sentence.id}: unknown choice "${id}"`)
-      return word
-    })
-    return shuffle([target, ...fixed], random)
-  }
-
-  const excluded = new Set([target.id, ...target.confusableWith, ...used, ...(sentence.alsoFits ?? [])])
-  const candidates = words.filter((w) => w.status === 'approved' && w.pos === target.pos && !excluded.has(w.id))
+  const excluded = new Set([...used, ...(sentence.alsoFits ?? [])])
+  const candidates = shuffle(words.filter((w) => w.status === 'approved' && !excluded.has(w.id) && !clash(w, target)), random)
   const position = new Map(words.map((w, i) => [w.id, i]))
   const distance = (w: Word) => Math.abs(position.get(w.id)! - position.get(target.id)!)
-  const sameGroupFirst = (a: Word, b: Word) => Number(b.group === target.group) - Number(a.group === target.group)
+  const sameType = (w: Word) => w.pos === target.pos
+  const known = (w: Word) => introduced.has(w.id)
 
-  const known = shuffle(candidates.filter((w) => introduced.has(w.id)), random).sort(sameGroupFirst)
-  const upcoming = candidates
-    .filter((w) => !introduced.has(w.id))
-    .sort((a, b) => sameGroupFirst(a, b) || distance(a) - distance(b))
+  const group = candidates
+    .filter((w) => w.group === target.group)
+    .sort((a, b) => Number(sameType(b)) - Number(sameType(a)) || Number(known(b)) - Number(known(a)))
+  const others = candidates.filter((w) => w.group !== target.group)
+  const learnedThenNearest = (list: Word[]) => [
+    ...list.filter(known),
+    ...list.filter((w) => !known(w)).sort((a, b) => distance(a) - distance(b)),
+  ]
+  // Each list is only made when the ones before were not enough.
+  const lists = [
+    () => group,
+    () => learnedThenNearest(others.filter(sameType)),
+    () => learnedThenNearest(others.filter((w) => !sameType(w))),
+  ]
 
   const picked: Word[] = [target]
-  for (const w of [...known, ...upcoming]) {
+  for (const list of lists) {
     if (picked.length === 4) break
-    const clashes = picked.some((p) => p.paiboon === w.paiboon || p.english === w.english || p.confusableWith.includes(w.id))
-    if (!clashes) picked.push(w)
+    for (const w of list()) {
+      if (picked.length === 4) break
+      if (!picked.some((p) => clash(p, w))) picked.push(w)
+    }
   }
   if (picked.length < 4) throw new Error(`${sentence.id}: not enough wrong choices`)
   return shuffle(picked, random)
 }
 
-/**
- * For a word that is only heard: 3 other meanings, of the same type of word when possible.
- * Never a word that sounds the same or means nearly the same.
- */
-export function makeMeaningChoices(target: Word, words: Word[], introduced: Set<string>, random: Random): Word[] {
-  const rank = (w: Word) => Number(!introduced.has(w.id)) * 4 + Number(w.pos !== target.pos) * 2 + Number(w.group !== target.group)
-  const sameSound = (a: Word, b: Word) => a.thai === b.thai || a.paiboon === b.paiboon || (a.spoken ?? a.paiboon) === (b.spoken ?? b.paiboon)
-  const candidates = shuffle(words.filter((w) => w.status === 'approved' && !w.filler), random).sort((a, b) => rank(a) - rank(b))
-  const picked: Word[] = [target]
-  for (const w of candidates) {
-    if (picked.length === 4) break
-    const clashes = picked.some((p) => p.id === w.id || p.english === w.english || sameSound(p, w) || p.confusableWith.includes(w.id) || w.confusableWith.includes(p.id))
-    if (!clashes) picked.push(w)
-  }
-  return shuffle(picked, random)
+/** The fixed wrong words of a sentence, for when the English can't settle which word is missing. */
+export function fixedChoices(target: Word, sentence: Sentence, words: Word[], random: Random): Word[] | undefined {
+  const fixed = sentence.choices?.map((id) => {
+    const word = words.find((w) => w.id === id)
+    if (!word) throw new Error(`${sentence.id}: unknown choice "${id}"`)
+    return word
+  })
+  return fixed && shuffle([target, ...fixed], random)
 }

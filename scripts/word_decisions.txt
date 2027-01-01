@@ -844,6 +844,7 @@
 = day-off, weekend
 = since, from
 = polite-male, softener
+= a-little, softener
 = married, get-married
 = have, be-at
 = long, long-time

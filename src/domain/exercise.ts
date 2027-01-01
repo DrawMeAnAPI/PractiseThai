@@ -1,4 +1,4 @@
-import { makeChoices, makeMeaningChoices, shuffle, type Random } from './choices'
+import { fixedChoices, makeChoices, type Random } from './choices'
 import { sentencesOf } from './course'
 import type { WordProgress } from './progress'
 import { resolveSentence, speakerOf, type Part } from './sentence'
@@ -6,15 +6,15 @@ import type { Content, Gender, Sentence, Word } from './types'
 
 /** From this streak: hear the word and pick its meaning. */
 const LISTEN_STREAK = 2
-/** From this streak: the English comes only after the answer. */
-const HIDE_ENGLISH_STREAK = 3
+/** From this streak: pick the meaning of a word in a sentence without English, or the missing word, in turn. */
+const MEANING_STREAK = 3
 
 export interface Exercise {
-  kind: 'blank' | 'listen'
+  /** blank: find the missing word. listen: hear the word, pick its meaning. meaning: read the sentence, pick its meaning. */
+  kind: 'blank' | 'listen' | 'meaning'
   sentence: Sentence
   parts: Part[]
   choices: Word[]
-  hideEnglish: boolean
 }
 
 /** The exercise gets harder as the streak grows. */
@@ -32,32 +32,16 @@ export function makeExercise(options: {
 }): Exercise {
   const { word, progress, canListen, content, gender, words, introduced, random } = options
   const own = sentencesOf(word, content)
-  const nth = (list: Sentence[]) => list[progress.shown % list.length]
-  const parts = (sentence: Sentence) => resolveSentence(sentence, speakerOf(word, gender), content)
+  const sentence = own[progress.shown % own.length]
+  const parts = resolveSentence(sentence, speakerOf(word, gender), content)
+  const used = parts.flatMap((p) => (p.kind === 'word' ? [p.entry.id] : []))
 
-  if (progress.streak === LISTEN_STREAK && canListen) {
-    const sentence = nth(own)
-    return { kind: 'listen', sentence, parts: parts(sentence), choices: makeMeaningChoices(word, words, introduced, random), hideEnglish: true }
-  }
+  // 3 sentences and 2 kinds: over 6 answers, every sentence comes in both.
+  const kind =
+    progress.streak === LISTEN_STREAK && canListen ? 'listen'
+    : progress.streak >= MEANING_STREAK && progress.shown % 2 === 0 ? 'meaning'
+    : 'blank'
 
-  if (progress.streak >= HIDE_ENGLISH_STREAK) {
-    // Only fair when all the choices are words already met.
-    const clear = own.filter((s) => s.alone?.every((id) => introduced.has(id)))
-    if (clear.length > 0) {
-      const sentence = nth(clear)
-      const wrong = words.filter((w) => sentence.alone!.includes(w.id))
-      return { kind: 'blank', sentence, parts: parts(sentence), choices: shuffle([word, ...wrong], random), hideEnglish: true }
-    }
-  }
-
-  const sentence = nth(own)
-  const resolved = parts(sentence)
-  const used = resolved.flatMap((p) => (p.kind === 'word' ? [p.entry.id] : []))
-  return {
-    kind: 'blank',
-    sentence,
-    parts: resolved,
-    choices: makeChoices({ target: word, sentence, used, words, introduced, random }),
-    hideEnglish: false,
-  }
+  const fixed = kind === 'blank' ? fixedChoices(word, sentence, words, random) : undefined
+  return { kind, sentence, parts, choices: fixed ?? makeChoices({ target: word, sentence, used, words, introduced, random }) }
 }

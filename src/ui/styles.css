@@ -158,7 +158,8 @@ button.token:hover { background: var(--line); }
 .choice:hover:enabled, .choice[aria-pressed='true'] { border-color: var(--accent); }
 .choice:disabled { cursor: default; color: inherit; }
 .choice kbd { position: absolute; top: 0.6rem; left: 0.8rem; font: inherit; font-size: 0.9rem; color: var(--quiet); }
-.choice-meaning { font-size: 1.15rem; text-align: center; }
+.choice .thai-pair, .choice-meaning { min-width: 0; text-align: center; overflow-wrap: anywhere; }
+.choice-meaning { font-size: 1.15rem; }
 .choice.faded .choice-meaning { color: var(--quiet); }
 .choice.right { border-color: var(--good); background: var(--good-bg); }
 .choice.wrong { border-color: var(--bad); background: var(--bad-bg); }
@@ -179,7 +180,8 @@ button.token:hover { background: var(--line); }
   padding: 0.75rem 1.25rem 1.25rem;
   background: var(--bg);
 }
-.feedback { min-height: 3.2rem; text-align: center; line-height: 1.6; font-size: 1.05rem; }
+/* The margin is the height of the Next button, for scrolling. */
+.feedback { min-height: 3.4rem; margin-top: -0.75rem; scroll-margin-bottom: 6rem; text-align: center; line-height: 1.6; font-size: 1.05rem; }
 .good { color: var(--good); }
 .bad { color: var(--bad); }
 
@@ -313,7 +315,8 @@ button.token:hover { background: var(--line); }
   .words .review { display: none; }
   .paiboon { font-size: 1.35rem; }
   .word .paiboon { font-size: 2.5rem; }
-  .choice { padding: 0.9rem 0.6rem; }
+  /* The number has its own line, above long words. */
+  .choice { padding: 2rem 0.6rem 0.9rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
