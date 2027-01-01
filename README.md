@@ -20,7 +20,7 @@ Pronunciations are partly from Wiktionary (CC BY-SA), through kaikki.org.
 - A word is known after 4 correct answers in a row, over at least 2 days.
 - The exercise gets harder with the correct answers in a row: after 2, hear the word and pick its meaning (needs a Thai voice); from 3, in turn, pick the meaning of a word in a sentence without English, and find the missing word again.
 - Wrong answers come from the same group (family, food...), learned or not, then from learned words of the same type. Words that would also be right are never offered.
-- "What to practise" limits new words, reviews and extra practice to some levels or lessons.
+- The level is asked on the first launch, and can be changed on the home screen. "What to practise" can also limit new words, reviews and extra practice to single lessons.
 
 To see the pace over 30 days with 90% correct answers: `SHOW_PACE=1 npx vitest run tests/session.test.ts --reporter=verbose`
 
@@ -35,7 +35,7 @@ To see the pace over 30 days with 90% correct answers: `SHOW_PACE=1 npx vitest r
 - `content/sentences/level-1.json`, `-2`, `-3`: 3 sentences per word, written with word ids, so correcting a word corrects its sentences. `alsoFits` lists words that would also be right, `choices` fixes the 3 wrong words. `{I}`, `{polite}` and `{politeQ}` follow the speaker's gender, a comma is a pause.
 - `reports/m5-level-1.md`, `-2`, `-3`: every sentence in Paiboon, Thai and English, for proofreading.
 - `content/helpers.json`: words used in sentences but not taught.
-- `content/games/`: the colours, pictures, days (with their traditional colours) and months of the mini-games.
+- `content/games/`: the colours, pictures, dishes, days (with their traditional colours) and months of the mini-games. Dishes with an `id` are only in the game; those with a `word` come from the word list.
 - `scripts/word_decisions.txt`: which words are taught, in which order.
 - `reports/m1-words.md`: corrections and doubtful words.
 

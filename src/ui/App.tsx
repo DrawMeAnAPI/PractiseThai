@@ -10,6 +10,7 @@ import { ChooseScreen } from './ChooseScreen'
 import { GamesScreen } from './GamesScreen'
 import { GenderScreen } from './GenderScreen'
 import { HomeScreen } from './HomeScreen'
+import { LevelScreen } from './LevelScreen'
 import { ProgressScreen } from './ProgressScreen'
 import { SessionScreen } from './SessionScreen'
 
@@ -17,7 +18,7 @@ const items = Object.fromEntries(GAMES.map((g) => [g.id, gameItems(g.id, content
 
 export function App({ store }: { store: Store }) {
   const [data, setData] = useState(() => store.load())
-  const [screen, setScreen] = useState<'home' | 'session' | 'gender' | 'progress' | 'games' | 'choose'>('home')
+  const [screen, setScreen] = useState<'home' | 'session' | 'gender' | 'progress' | 'games' | 'choose' | 'level'>('home')
   const [session, setSession] = useState<{ number: number; mode: Mode; elsewhere: boolean }>({ number: 0, mode: 'learn', elsewhere: false })
   const [saveFailed, setSaveFailed] = useState(false)
   const speak = useThaiSpeech()
@@ -59,10 +60,12 @@ export function App({ store }: { store: Store }) {
       return (
         <GenderScreen
           current={gender}
-          onChoose={(g) => { update({ ...data, gender: g }); setScreen('home') }}
+          onChoose={(g) => { update({ ...data, gender: g }); setScreen(gender ? 'home' : 'level') }}
           onBack={gender ? () => setScreen('home') : undefined}
         />
       )
+    if (screen === 'level')
+      return <LevelScreen lessons={content.lessons} onChoose={(lessons) => { update({ ...data, lessons }); setScreen('home') }} />
     if (screen === 'session')
       return (
         <SessionScreen
@@ -91,7 +94,7 @@ export function App({ store }: { store: Store }) {
           items={items}
           results={data.games}
           speak={speak}
-          onResult={(game, item, correct) => update({ ...data, games: recordGame(data.games, game, item, correct) })}
+          onResult={(question, picked) => update({ ...data, games: recordGame(data.games, question, picked) })}
           onBack={() => setScreen('home')}
         />
       )
@@ -127,6 +130,7 @@ export function App({ store }: { store: Store }) {
         dailyAt={dailyAt}
         onStart={(mode, more) => start(mode, { more })}
         onElsewhere={() => start('reviews', { elsewhere: true })}
+        onLessons={(lessons) => update({ ...data, lessons })}
         onChoose={() => setScreen('choose')}
         onGames={() => setScreen('games')}
         onProgress={() => setScreen('progress')}

@@ -42,6 +42,8 @@ export function SessionScreen(props: Props) {
   const [silent, setSilent] = useState(false)
 
   useEffect(() => stopSpeech, [])
+  // The result may have scrolled the page: a new question starts at the top.
+  useEffect(() => { window.scrollTo(0, 0) }, [stepNumber])
   useKeys({ Escape: onExit })
 
   const advance = (state: typeof session, newProgress: Progress, newLeft = props.newLeft()) => {

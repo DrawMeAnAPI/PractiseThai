@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import type { Daily, Outlook } from '../domain/practice'
+import { chosenLevel, lessonsOfLevel, levelsOf, type Daily, type Outlook } from '../domain/practice'
 import type { Mode, Progress } from '../domain/session'
 import { countStatus, describeReview, nextDue } from '../domain/stats'
 import type { Gender, Lesson, Word } from '../domain/types'
@@ -17,6 +17,7 @@ interface Props {
   dailyAt: (now: number) => Daily
   onStart: (mode: Mode, more?: boolean) => void
   onElsewhere: () => void
+  onLessons: (lessons: string[] | undefined) => void
   onChoose: () => void
   onGames: () => void
   onGender: () => void
@@ -27,9 +28,8 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 
 function choiceLabel(lessons: Lesson[], chosen: string[] | undefined): string {
   if (!chosen) return 'Everything'
-  const level = chosen[0].split('.')[0]
-  const whole = lessons.filter((l) => l.id.startsWith(level + '.'))
-  if (whole.length === chosen.length && whole.every((l) => chosen.includes(l.id))) return `Level ${level}`
+  const level = chosenLevel(lessons, chosen)
+  if (level) return `Level ${level}`
   if (chosen.length === 1) return `${chosen[0]} ${lessons.find((l) => l.id === chosen[0])?.title}`
   return `${chosen.length} lessons`
 }
@@ -78,6 +78,20 @@ export function HomeScreen(props: Props) {
           Do {plural(elsewhere, 'review', 'reviews')} due in other lessons
         </button>
       )}
+      <div className="levels" role="group" aria-label="Level">
+        <button type="button" aria-pressed={!chosen} onClick={() => props.onLessons(undefined)}>Everything</button>
+        {levelsOf(lessons).map((level) => (
+          <button
+            key={level}
+            type="button"
+            className={`level-${level}`}
+            aria-pressed={chosenLevel(lessons, chosen) === level}
+            onClick={() => props.onLessons(lessonsOfLevel(lessons, level).map((l) => l.id))}
+          >
+            Level {level}
+          </button>
+        ))}
+      </div>
       <button type="button" className="what" onClick={props.onChoose}>
         <span className="quiet">What to practise</span>
         <b>{choiceLabel(lessons, chosen)}</b>

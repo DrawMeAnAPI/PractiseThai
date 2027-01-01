@@ -22,13 +22,14 @@ const drawings: Record<GameId, ReactNode> = {
       <path d="M24 14v10l7 5" />
     </>
   ),
-  days: (
+  dishes: (
     <>
-      <circle cx="24" cy="24" r="8" />
-      <path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.6 10.6l3.5 3.5M33.9 33.9l3.5 3.5M10.6 37.4l3.5-3.5M33.9 14.1l3.5-3.5" />
+      <circle cx="24" cy="24" r="10" />
+      <circle cx="24" cy="24" r="4" />
+      <path d="M6 9v9c0 3 4 3 4 0V9M8 20v19M40 39V9c-3 2-4 7-4 14h4" />
     </>
   ),
-  months: (
+  dates: (
     <>
       <rect x="7" y="10" width="34" height="31" rx="4" />
       <path d="M7 19h34M16 6v8M32 6v8" />

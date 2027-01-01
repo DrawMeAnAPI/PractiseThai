@@ -111,6 +111,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .word { font-weight: 600; }
 .word .paiboon { font-size: 3.25rem; line-height: 1.2; }
 .word .script { font-size: 1.9rem; }
+.word.long .paiboon { font-size: 2.1rem; }
+.word.long .script { font-size: 1.5rem; }
 .english-word { font-size: 1.35rem; }
 .example { padding: 1.5rem 1rem; border-radius: 1rem; background: var(--surface); border: 1px solid var(--line); }
 .translation { font-size: 1.15rem; line-height: 1.4; }
@@ -199,6 +201,15 @@ button.token:hover { background: var(--line); }
 .ring span { font-size: 0.9rem; color: var(--quiet); }
 .due { font-size: 1.15rem; line-height: 1.5; }
 
+/* The level, on the home screen and on the first launch */
+.levels { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
+.levels button { padding: 0.55rem 0.9rem; border: 1px solid var(--line); border-radius: 2rem; background: var(--surface); }
+.levels button:hover { border-color: var(--level-edge, var(--accent)); }
+.levels button[aria-pressed='true'] { border-color: var(--level-edge, var(--accent)); background: var(--level-bg, var(--level-1-bg)); color: var(--level, var(--accent)); font-weight: 600; }
+.start-levels { display: grid; gap: 0.75rem; width: 100%; max-width: 34rem; }
+.start-levels .choice { flex-direction: column; gap: 0.25rem; min-height: 0; padding: 1rem 2.5rem; }
+.start-levels .choice-title { color: var(--level, var(--ink)); }
+
 /* A right answer, and the end of a session */
 .celebration { width: 7.5rem; height: 7.5rem; }
 .badge circle, .spark { fill: var(--mango); }
@@ -261,7 +272,6 @@ button.token:hover { background: var(--line); }
 .menu .choice { flex-direction: column; justify-content: flex-start; padding: 1.5rem 1rem 1.25rem; min-height: 11rem; }
 .game-icon { width: 4.5rem; height: 4.5rem; padding: 0.8rem; margin-bottom: 0.25rem; border-radius: 1.25rem; background: var(--level-2-bg); color: var(--level-2); }
 .day-colour { width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 1px solid var(--quiet); }
-.choice .day-colour { position: absolute; top: 0.7rem; right: 0.8rem; width: 1.2rem; height: 1.2rem; }
 .top.sticky { position: sticky; top: 0; z-index: 2; padding: 0.75rem 0; background: var(--bg); }
 .top.sticky h1 { flex: 1; }
 .top.sticky .primary { min-width: 8rem; }
@@ -280,7 +290,8 @@ button.token:hover { background: var(--line); }
 .big-picture .emoji { font-size: 6.5rem; }
 .big-picture .clock svg { width: 11rem; height: 11rem; }
 .big-picture .clock-part { font-size: 1.2rem; }
-.english-prompt { font-size: 2.5rem; }
+.english-prompt { font-size: 2.5rem; text-wrap: balance; }
+.english-prompt.long { font-size: 1.6rem; line-height: 1.35; }
 .game-words, .missed ul { list-style: none; margin: 0; padding: 0; }
 .game-words { display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); gap: 0.75rem; }
 .game-words li > * {
@@ -317,6 +328,14 @@ button.token:hover { background: var(--line); }
   .word .paiboon { font-size: 2.5rem; }
   /* The number has its own line, above long words. */
   .choice { padding: 2rem 0.6rem 0.9rem; }
+  .word.long .paiboon { font-size: 1.6rem; }
+  .word.long .script { font-size: 1.25rem; }
+  .choices.dates.thai { grid-template-columns: 1fr; gap: 0.5rem; }
+  .choices.dates.thai .choice { min-height: 0; padding: 0.5rem 2rem; }
+  .choices.dates.thai .paiboon { font-size: 1.1rem; }
+  .choices.dates.thai .script { font-size: 1rem; }
+  .levels { gap: 0.35rem; }
+  .levels button { padding: 0.5rem 0.6rem; font-size: 0.9rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
