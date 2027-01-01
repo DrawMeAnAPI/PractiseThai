@@ -1,6 +1,6 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { stopSpeech } from '../audio/speech'
-import { GAMES, makeRound, type GameId, type GameItem, type GameResults, type Prompt, type Tint } from '../domain/games'
+import { GAMES, makeRound, type GameId, type GameItem, type GameResults, type Prompt, type Question, type Tint } from '../domain/games'
 import { Feedback } from './Feedback'
 import { Celebration, GameIcon } from './Icons'
 import { PictureView } from './Picture'
@@ -13,7 +13,7 @@ export function GamesScreen({ items, results, speak, onResult, onBack }: {
   items: Record<GameId, GameItem[]>
   results: GameResults
   speak: Speak
-  onResult: (game: GameId, item: string, correct: boolean) => void
+  onResult: (question: Question, picked: GameItem) => void
   onBack: () => void
 }) {
   const [game, setGame] = useState<GameId | null>(null)
@@ -25,7 +25,7 @@ export function GamesScreen({ items, results, speak, onResult, onBack }: {
       <GameWords
         game={game}
         items={items[game]}
-        results={results[game] ?? {}}
+        results={results}
         speak={speak}
         onPlay={() => { stopSpeech(); setRound(1) }}
         onBack={() => { stopSpeech(); setGame(null) }}
@@ -37,7 +37,7 @@ export function GamesScreen({ items, results, speak, onResult, onBack }: {
       game={game}
       items={items[game]}
       speak={speak}
-      onResult={(item, correct) => onResult(game, item, correct)}
+      onResult={onResult}
       onAgain={() => setRound(round + 1)}
       onExit={() => setRound(0)}
     />
@@ -69,12 +69,15 @@ function GameMenu({ onChoose, onBack }: { onChoose: (game: GameId) => void; onBa
 function GameWords({ game, items, results, speak, onPlay, onBack }: {
   game: GameId
   items: GameItem[]
-  results: GameResults[string]
+  results: GameResults
   speak: Speak
   onPlay: () => void
   onBack: () => void
 }) {
   useKeys({ Enter: onPlay, Escape: onBack })
+  const sections = game === 'dates'
+    ? [['Days', 'weekday'], ['Months', 'month'], ['Numbers', 'number']].map(([title, kind]) => ({ title, items: items.filter((i) => i.kind === kind) }))
+    : [{ title: '', items }]
   return (
     <main className="screen page">
       <header className="top sticky">
@@ -89,14 +92,24 @@ function GameWords({ game, items, results, speak, onPlay, onBack }: {
           <span className="pb">sɔ̌ɔng tûm</span>. 6:30 is left out, because it sounds the same morning and evening.
         </p>
       )}
+      {game === 'dates' && (
+        <p className="quiet">
+          A date is the day, <span className="pb">tîi</span>, the number and the month:{' '}
+          <span className="pb">wan-jan tîi hâa mók-gà-raa-kom</span> is Monday 5 January.
+        </p>
+      )}
+      {sections.map((section) => (
+      <section key={section.title}>
+      {section.title && <h2>{section.title}</h2>}
       <ul className="game-words">
-        {items.map((item) => {
-          const r = results[item.id]
+        {section.items.map((item) => {
+          const r = results[item.saveAs]?.[item.id]
           const body = (
             <>
               {item.tint && <DayColour tint={item.tint} />}
               {item.picture && <PictureView picture={item.picture} label={item.english} />}
               <Thai entry={item} />
+              {item.name && <b>{item.name}</b>}
               {item.picture?.kind !== 'clock' && <span>{item.english}</span>}
               <small>{r ? `${r.correct} of ${r.seen} correct` : 'Not played yet'}</small>
             </>
@@ -104,17 +117,19 @@ function GameWords({ game, items, results, speak, onPlay, onBack }: {
           return (
             <li key={item.id}>
               {speak
-                ? <button type="button" aria-label={`${item.paiboon}, ${item.english}. Listen`} onClick={(e) => { e.currentTarget.blur(); speak(item.thai) }}>{body}</button>
+                ? <button type="button" aria-label={`${item.paiboon}, ${item.name ? `${item.name}, ` : ''}${item.english}. Listen`} onClick={(e) => { e.currentTarget.blur(); speak(item.thai) }}>{body}</button>
                 : <div>{body}</div>}
             </li>
           )
         })}
       </ul>
+      </section>
+      ))}
     </main>
   )
 }
 
-/** The traditional colour of a day. In a game it only shows after the answer. */
+/** The traditional colour of a day. */
 function DayColour({ tint }: { tint: Tint }) {
   return <span className="day-colour" role="img" aria-label={tint.name} title={tint.name} style={{ background: tint.hex }} />
 }
@@ -124,30 +139,22 @@ function PromptView({ game, prompt }: { game: GameId; prompt: Prompt }) {
     case 'picture':
       return (
         <>
-          <p className="label">{{ time: 'What time is it?', colours: 'What colour is this?', food: 'What is this in Thai?', days: '', months: '' }[game]}</p>
+          <p className="label">{{ time: 'What time is it?', colours: 'What colour is this?', food: 'What is this in Thai?', dishes: '', dates: '' }[game]}</p>
           <div className="big-picture"><PictureView picture={prompt.picture} label="Picture to name" /></div>
         </>
       )
     case 'thai':
       return (
         <>
-          <p className="label">{{ time: 'Which clock is it?', colours: 'Which colour is it?', food: 'Which picture is it?', days: '', months: '' }[game]}</p>
-          <h1 className="word"><Thai entry={prompt.item} /></h1>
+          <p className="label">{{ time: 'Which clock is it?', colours: 'Which colour is it?', food: 'Which picture is it?', dishes: 'What is this dish?', dates: 'Which date is it?' }[game]}</p>
+          <h1 className={game === 'dates' ? 'word long' : 'word'}><Thai entry={prompt.item} /></h1>
         </>
       )
     case 'english':
       return (
         <>
-          <p className="label">How do you say this in Thai?</p>
-          <h1 className="english-prompt">{prompt.text}</h1>
-        </>
-      )
-    case 'neighbour':
-      return (
-        <>
-          <p className="label">{game === 'days' ? 'Today is' : `Which month comes ${prompt.next ? 'after' : 'before'}`}</p>
-          <h1 className="word"><Thai entry={prompt.item} /></h1>
-          {game === 'days' && <p className="translation">What {prompt.next ? 'is tomorrow' : 'was yesterday'}?</p>}
+          <p className="label">{game === 'dishes' ? 'Which dish is it?' : 'How do you say this in Thai?'}</p>
+          <h1 className={game === 'dishes' ? 'english-prompt long' : 'english-prompt'}>{prompt.text}</h1>
         </>
       )
   }
@@ -157,7 +164,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
   game: GameId
   items: GameItem[]
   speak: Speak
-  onResult: (item: string, correct: boolean) => void
+  onResult: (question: Question, picked: GameItem) => void
   onAgain: () => void
   onExit: () => void
 }) {
@@ -167,14 +174,16 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
   const [missed, setMissed] = useState<GameItem[]>([])
   const [right, setRight] = useState(0)
   const question = questions[index]
+  // The result may have scrolled the page: a new question starts at the top.
+  useEffect(() => { window.scrollTo(0, 0) }, [index])
 
   const pick = (choice: GameItem | undefined) => {
     if (!question || !choice || picked) return
     const correct = choice.id === question.answer.id
     setPicked(choice)
-    onResult(question.answer.id, correct)
+    onResult(question, choice)
     if (correct) setRight(right + 1)
-    else if (!missed.includes(question.answer)) setMissed([...missed, question.answer])
+    else if (!missed.some((m) => m.id === question.answer.id)) setMissed([...missed, question.answer])
   }
   const next = () => {
     stopSpeech()
@@ -182,7 +191,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
     setIndex(index + 1)
   }
   // Before the answer, only a word already on screen can be heard.
-  const audible = !question ? null : picked ? question.answer : question.prompt.kind === 'thai' || question.prompt.kind === 'neighbour' ? question.prompt.item : null
+  const audible = !question ? null : picked ? question.answer : question.prompt.kind === 'thai' ? question.prompt.item : null
   const play = speak && audible ? () => speak(audible.thai) : undefined
 
   useKeys({
@@ -200,7 +209,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
         {missed.length > 0 && (
           <section className="missed">
             <p className="quiet">To look at again:</p>
-            <ul>{missed.map((m) => <li key={m.id}><Thai entry={m} /><span>{m.english}</span></li>)}</ul>
+            <ul>{missed.map((m) => <li key={m.id}><Thai entry={m} />{m.name && <b>{m.name}</b>}<span>{m.english}</span></li>)}</ul>
           </section>
         )}
         <button type="button" className="primary" onClick={onAgain}>Play again</button>
@@ -219,7 +228,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
         <PromptView game={game} prompt={question.prompt} />
         {play && <PlayButton onPlay={play} />}
       </section>
-      <div className={question.choicesAre === 'pictures' ? 'choices pictures' : 'choices'}>
+      <div className={`choices ${question.choicesAre}${question.answer.parts ? ' dates' : ''}`}>
         {question.choices.map((choice, i) => {
           const state = !picked ? '' : choice.id === question.answer.id ? (correct ? ' right pop' : ' right') : choice.id === picked.id ? ' wrong' : ' faded'
           return (
@@ -231,10 +240,9 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
               onClick={(e) => { e.currentTarget.blur(); pick(choice) }}
             >
               <kbd>{i + 1}</kbd>
-              {picked && choice.tint && <DayColour tint={choice.tint} />}
               {question.choicesAre === 'pictures' && choice.picture
                 ? <PictureView picture={choice.picture} label={choice.english} />
-                : <Thai entry={choice} />}
+                : question.choicesAre === 'english' ? <span className="choice-meaning">{choice.english}</span> : <Thai entry={choice} />}
             </button>
           )
         })}

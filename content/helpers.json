@@ -8,5 +8,6 @@
   {"id": "piano", "thai": "เปียโน", "paiboon": "bpia-noo", "spoken": null, "english": "piano"},
   {"id": "inthanon", "thai": "อินทนนท์", "paiboon": "in-tá-non", "spoken": null, "english": "Inthanon (highest mountain in Thailand)"},
   {"id": "chi", "thai": "ชี", "paiboon": "chii", "spoken": null, "english": "Chi (a river)"},
-  {"id": "medicine", "thai": "ยา", "paiboon": "yaa", "spoken": null, "english": "medicine"}
+  {"id": "medicine", "thai": "ยา", "paiboon": "yaa", "spoken": null, "english": "medicine"},
+  {"id": "one-after-ten", "thai": "เอ็ด", "paiboon": "èt", "spoken": null, "english": "one (after ten, twenty...)"}
 ]

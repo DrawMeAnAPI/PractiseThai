@@ -1,6 +1,6 @@
 import { studyDay } from './progress'
 import { dueWords, nextNewWord, type Progress } from './session'
-import type { Word } from './types'
+import type { Lesson, Word } from './types'
 
 export const NEW_PER_DAY = 10
 
@@ -29,6 +29,18 @@ export const newLeft = (daily: Daily) => Math.max(0, daily.limit - daily.added)
 export const withMoreWords = (daily: Daily): Daily => ({ ...daily, limit: Math.max(daily.limit, daily.added) + NEW_PER_DAY })
 
 export const lessonId = (word: Word) => `${word.level}.${word.lesson}`
+
+export const levelsOf = (lessons: Lesson[]) => [...new Set(lessons.map((l) => l.id.split('.')[0]))]
+
+export const lessonsOfLevel = (lessons: Lesson[], level: string) => lessons.filter((l) => l.id.startsWith(level + '.'))
+
+/** The level, when exactly its lessons are chosen. */
+export function chosenLevel(lessons: Lesson[], chosen: string[] | undefined): string | undefined {
+  return levelsOf(lessons).find((level) => {
+    const own = lessonsOfLevel(lessons, level)
+    return own.length === chosen?.length && own.every((l) => chosen.includes(l.id))
+  })
+}
 
 /** The words of the chosen lessons. No choice means everything. */
 export function chosenWords(words: Word[], lessons: string[] | undefined): Word[] {

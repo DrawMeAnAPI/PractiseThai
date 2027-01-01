@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import emoji from '../content/emoji.json'
 import fillers from '../content/fillers.json'
 import { content, gameContent } from '../src/content'
-import { chosenWords, lessonId, toggleLessons } from '../src/domain/practice'
+import { chosenLevel, chosenWords, lessonId, lessonsOfLevel, levelsOf, toggleLessons } from '../src/domain/practice'
 
 const lessons = content.lessons.map((l) => l.id)
 const ids = new Set(content.words.map((w) => w.id))
@@ -23,6 +23,22 @@ describe('lessons', () => {
     expect(toggleLessons(lessons.slice(1), ['1.1'], lessons)).toBeUndefined()
     expect(chosenWords(content.words, undefined)).toBe(content.words)
     expect(chosenWords(content.words, ['1.3', '2.2']).every((w) => ['1.3', '2.2'].includes(lessonId(w)))).toBe(true)
+  })
+})
+
+describe('levels', () => {
+  it('are the 3 levels, and choosing one practises only its words', () => {
+    expect(levelsOf(content.lessons)).toEqual(['1', '2', '3'])
+    for (const level of ['1', '2', '3']) {
+      const own = lessonsOfLevel(content.lessons, level).map((l) => l.id)
+      expect(chosenLevel(content.lessons, own)).toBe(level)
+      expect(chosenWords(content.words, own)).toEqual(content.words.filter((w) => String(w.level) === level))
+    }
+  })
+
+  it('are not chosen when everything, one lesson or a mix is', () => {
+    const level2 = lessons.filter((l) => l.startsWith('2.'))
+    for (const chosen of [undefined, ['2.1'], [...level2, '1.1']]) expect(chosenLevel(content.lessons, chosen)).toBeUndefined()
   })
 })
 

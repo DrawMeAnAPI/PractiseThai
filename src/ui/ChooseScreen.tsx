@@ -1,4 +1,4 @@
-import { toggleLessons } from '../domain/practice'
+import { lessonsOfLevel, levelsOf, toggleLessons } from '../domain/practice'
 import type { Progress } from '../domain/session'
 import { lessonCounts } from '../domain/stats'
 import type { Lesson, Word } from '../domain/types'
@@ -14,7 +14,7 @@ export function ChooseScreen({ words, lessons, chosen, progress, onChange, onBac
 }) {
   useKeys({ Escape: onBack })
   const all = lessons.map((l) => l.id)
-  const levels = [...new Set(all.map((id) => id.split('.')[0]))]
+  const levels = levelsOf(lessons)
   const toggle = (ids: string[]) => onChange(toggleLessons(chosen, ids, all))
   return (
     <main className="screen page choose">
@@ -27,7 +27,7 @@ export function ChooseScreen({ words, lessons, chosen, progress, onChange, onBac
         <b>Everything</b>
       </label>
       {levels.map((level) => {
-        const own = lessons.filter((l) => l.id.startsWith(level + '.'))
+        const own = lessonsOfLevel(lessons, level)
         const ids = own.map((l) => l.id)
         const count = ids.filter((id) => chosen?.includes(id)).length
         return (

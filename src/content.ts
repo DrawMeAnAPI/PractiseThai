@@ -1,5 +1,6 @@
 import colours from '../content/games/colours.json'
 import days from '../content/games/days.json'
+import dishes from '../content/games/dishes.json'
 import food from '../content/games/food.json'
 import months from '../content/games/months.json'
 import emoji from '../content/emoji.json'
@@ -23,4 +24,4 @@ export const content = {
   sentences: [...level1, ...level2, ...level3],
 } as Content
 
-export const gameContent: GameContent = { colours, food, days, months }
+export const gameContent: GameContent = { colours, food, dishes, days, months }
