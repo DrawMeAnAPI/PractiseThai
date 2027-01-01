@@ -9,7 +9,7 @@ export interface GameContent {
   colours: { word: string; hex: string }[]
   food: { word: string; emoji: string; notWith?: string[] }[]
   /** Dishes of the word list, or only known by this game. The description is the question. */
-  dishes: ({ kind: string; description: string; notWith?: string[] } & ({ word: string } | { id: string; thai: string; paiboon: string }))[]
+  dishes: ({ kind: string; name: string; description: string; notWith?: string[] } & ({ word: string } | { id: string; thai: string; paiboon: string }))[]
   /** Word ids, in calendar order. */
   days: { word: string; hex: string; colour: string }[]
   months: string[]
@@ -20,6 +20,8 @@ export type Picture = { kind: 'colour'; hex: string } | { kind: 'emoji'; emoji: 
 /** One thing to learn in a game: a word, or a time made of several words. */
 export interface GameItem extends Helper {
   picture: Picture | null
+  /** English name of a dish. Not shown in the question: it often sounds like the Thai. */
+  name?: string
   /** The traditional colour of a day of the week. */
   tint?: Tint
   notWith: string[]
@@ -77,9 +79,9 @@ export function gameItems(game: GameId, content: Content, games: GameContent): G
       return games.food.map((f) => item(f.word, { kind: 'emoji', emoji: f.emoji }, f.notWith))
     case 'dishes':
       // The descriptions tell apart words that the sentences can't (green and red curry), so only notWith counts here.
-      return games.dishes.map(({ kind, description, notWith = [], ...dish }) => {
+      return games.dishes.map(({ kind, name, description, notWith = [], ...dish }) => {
         const { id, thai, paiboon } = 'word' in dish ? find(dish.word) : dish
-        return { id, thai, paiboon, spoken: null, english: description, picture: null, notWith, kind, saveAs: game }
+        return { id, thai, paiboon, spoken: null, name, english: description, picture: null, notWith, kind, saveAs: game }
       })
     case 'dates':
       return [

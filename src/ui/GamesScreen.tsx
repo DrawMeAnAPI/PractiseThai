@@ -109,6 +109,7 @@ function GameWords({ game, items, results, speak, onPlay, onBack }: {
               {item.tint && <DayColour tint={item.tint} />}
               {item.picture && <PictureView picture={item.picture} label={item.english} />}
               <Thai entry={item} />
+              {item.name && <b>{item.name}</b>}
               {item.picture?.kind !== 'clock' && <span>{item.english}</span>}
               <small>{r ? `${r.correct} of ${r.seen} correct` : 'Not played yet'}</small>
             </>
@@ -116,7 +117,7 @@ function GameWords({ game, items, results, speak, onPlay, onBack }: {
           return (
             <li key={item.id}>
               {speak
-                ? <button type="button" aria-label={`${item.paiboon}, ${item.english}. Listen`} onClick={(e) => { e.currentTarget.blur(); speak(item.thai) }}>{body}</button>
+                ? <button type="button" aria-label={`${item.paiboon}, ${item.name ? `${item.name}, ` : ''}${item.english}. Listen`} onClick={(e) => { e.currentTarget.blur(); speak(item.thai) }}>{body}</button>
                 : <div>{body}</div>}
             </li>
           )
@@ -208,7 +209,7 @@ function Round({ game, items, speak, onResult, onAgain, onExit }: {
         {missed.length > 0 && (
           <section className="missed">
             <p className="quiet">To look at again:</p>
-            <ul>{missed.map((m) => <li key={m.id}><Thai entry={m} /><span>{m.english}</span></li>)}</ul>
+            <ul>{missed.map((m) => <li key={m.id}><Thai entry={m} />{m.name && <b>{m.name}</b>}<span>{m.english}</span></li>)}</ul>
           </section>
         )}
         <button type="button" className="primary" onClick={onAgain}>Play again</button>

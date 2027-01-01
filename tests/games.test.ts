@@ -150,6 +150,7 @@ describe('dishes', () => {
   it('have different names and descriptions, apart from the Food game', () => {
     expect(items.dishes.length).toBe(22)
     for (const key of ['id', 'thai', 'paiboon', 'english'] as const) expect(new Set(items.dishes.map((d) => d[key])).size, key).toBe(22)
+    expect(new Set(items.dishes.map((d) => d.name)).size).toBe(22)
     const food = new Set(items.food.map((f) => f.thai))
     expect(items.dishes.filter((d) => food.has(d.thai))).toEqual([])
     const ids = new Set(items.dishes.map((d) => d.id))
